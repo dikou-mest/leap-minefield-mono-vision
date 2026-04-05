@@ -48,6 +48,7 @@
 // 全局变量定义区(需发送的数据)
 double real_car_light_delta_x, real_car_light_delta_y; // 灯相对于车的位置(车的方向为x轴正方向，顺时针作y轴正方向)->发送给车(CAN通信)
 double real_car_photo_delta_x, real_car_photo_delta_y; // 摄像头中点相对于车的位置(车的方向为x轴正方向，顺时针作y轴正方向)->发送给飞控(串口)
+char text[30] = {0};                                   // 发送给蓝牙的数据字符串
 // 全局变量定义区
 
 int main(void)
@@ -65,6 +66,8 @@ int main(void)
         tft180_init();
         tft180_show_string(0, 0, "mt9v03x init.");
     }
+    if (BLE_SEND)
+        ble6a20_init();
 
     // ===== 定时器初始化 =====
     timer_init(TC_TIME2_CH0, TIMER_US);
@@ -78,6 +81,11 @@ int main(void)
         {
 
             tft180_show_string(0, 16, "mt9v03x reinit.");
+        }
+        if (BLE_SEND)
+        {
+            sprintf(text, "mt9v03x init false\r\n");
+            ble6a20_send_string(text);
         }
     }
 
@@ -129,86 +137,105 @@ int main(void)
             int current_label = connected_components(bin_image, label, 1); // 连通域检测
             if (DEBUG_MODE == 1)
                 printf("current_label: %d\r\n", current_label);
+            if (BLE_SEND)
+            {
+                printf("current_label: %d\r\n", current_label);
+                ble6a20_send_string(text);
+            }
             memset(rect, 0, sizeof(Rect_t) * MAX_LAB);
 
             rect_num = Get_Rect_from_label(label, current_label, rect, THRESHOLD_AREA, label_area); // 获取框以及面积过滤
             if (DRAW_FLAG)
                 draw_rects(image_copy, rect, rect_num);
             uint8 acount = 0, bcount = 0;
-            if (rect_num >= 1) // 判断两个以上框时才进行处理，避免误处理
+
+            for (uint8 i = 0; i < rect_num; i++)
             {
-                for (uint8 i = 0; i < rect_num; i++)
+                bcount = 0;
+                extract_roi(bin_image, rect[i].min_x, rect[i].min_y, (rect[i].max_y - rect[i].min_y + 1), (rect[i].max_x - rect[i].min_x + 1), mask);
+                // 对掩膜图像(即每个连通域进行处理)
+                if ((rect[i].max_y - rect[i].min_y) * (rect[i].max_x - rect[i].min_x) == 0) // 避免除零错误
                 {
-                    extract_roi(bin_image, rect[i].min_x, rect[i].min_y, (rect[i].max_y - rect[i].min_y + 1), (rect[i].max_x - rect[i].min_x + 1), mask);
-                    // 对掩膜图像(即每个连通域进行处理)
-                    if ((rect[i].max_y - rect[i].min_y) * (rect[i].max_x - rect[i].min_x) == 0) // 避免除零错误
+                    continue;
+                }
+                float fill_ratio = label_area[i] / (float)((rect[i].max_y - rect[i].min_y + 1) * (rect[i].max_x - rect[i].min_x + 1)); // 求图像中占空比
+                float aspect_ratio = (float)(rect[i].max_x - rect[i].min_x) / (rect[i].max_y - rect[i].min_y);                         // 求图像长宽比
+                aspect_ratio = aspect_ratio > 1.00 ? aspect_ratio : 1.00 / aspect_ratio;                                               // 将长宽比调整为大于等于1的数，便于判断(因为长宽比小于1时是长边在竖直方向的情况，此时长宽比的倒数就是长边在水平方向的情况，两者都可以视为直线)
+                // 直线->fill_ratio与aspect_ratio成反比,实心圆->fill_ratio较大且aspect_ratio大
+                if (aspect_ratio / fill_ratio > LINE_DETECT_THRESHOLD) // 判断为箭头(车位置)，此处的阈值可以根据实际情况进行调整
+                {
+                    // 处理箭头(车位置)
+                    car_point.x = rect[i].middle_x;
+                    car_point.y = rect[i].middle_y;
+                    undistort_point(car_point, &car_point); // 对车位置进行去畸变
+                    int8 ret = Get_2Point_from_mask(mask, line_corners, rect[i]);
+                    if (ret == -1)
                     {
-                        continue;
+                        if (DEBUG_MODE == 1)
+                        {
+                            printf("err:找到直线但无法确定点/方向,找到多个连通域:%d\r\n", rect_num);
+                        }
+                        if (BLE_SEND)
+                        {
+                            sprintf(text, "err:找到直线但无法确定点/方向,找到多个连通域:%d\r\n", rect_num);
+                            ble6a20_send_string(text);
+                        }
                     }
-                    float fill_ratio = label_area[i] / (float)((rect[i].max_y - rect[i].min_y + 1) * (rect[i].max_x - rect[i].min_x + 1)); // 求图像中占空比
-                    float aspect_ratio = (float)(rect[i].max_x - rect[i].min_x) / (rect[i].max_y - rect[i].min_y);                         // 求图像长宽比
-                    aspect_ratio = aspect_ratio > 1.00 ? aspect_ratio : 1.00 / aspect_ratio;                                               // 将长宽比调整为大于等于1的数，便于判断(因为长宽比小于1时是长边在竖直方向的情况，此时长宽比的倒数就是长边在水平方向的情况，两者都可以视为直线)
-                    // 直线->fill_ratio与aspect_ratio成反比,实心圆->fill_ratio较大且aspect_ratio大
-                    if (aspect_ratio / fill_ratio > LINE_DETECT_THRESHOLD) // 判断为箭头(车位置)，此处的阈值可以根据实际情况进行调整
+                    else if (ret == 1)
                     {
-                        // 处理箭头(车位置)
-                        car_point.x = rect[i].middle_x;
-                        car_point.y = rect[i].middle_y;
-                        undistort_point(car_point, &car_point); // 对车位置进行去畸变
-                        int8 ret = Get_2Point_from_mask(mask, line_corners, rect[i]);
-                        if (ret == -1)
+                        if (acount >= 1)
                         {
                             if (DEBUG_MODE == 1)
+                                printf("err:找到多个直线:%d\r\n", rect_num);
+                            if (BLE_SEND)
                             {
-                                printf("err:找到直线但无法确定点/方向,找到多个连通域:%d\r\n", rect_num);
+                                sprintf(text, "err:找到多个直线:%d\r\n", rect_num);
+                                ble6a20_send_string(text);
                             }
+                            break; // 如果找到多个箭头直接取索引最前一个实心连通域作为车位置并且报错
                         }
-                        else if (ret == 1)
+                        if (DRAW_FLAG)
                         {
-                            if (acount >= 1)
-                            {
-                                if (DEBUG_MODE == 1)
-                                    printf("err:找到多个直线:%d\r\n", rect_num);
-                                break; // 如果找到多个箭头直接取索引最前一个实心连通域作为车位置并且报错
-                            }
-                            if (DRAW_FLAG)
-                            {
-                                draw_corners(image_copy, line_corners[0]);
-                                draw_corners(image_copy, line_corners[1]);
-                            }
-                            image_copy[(int)line_corners[2].y][(int)line_corners[2].x] = 255; // 在图像上标记箭头顶点位置，便于调试
-                            for (uint8 j = 0; j < 3; j++)
-                                undistort_point(line_corners[(j + 2) % 3], &line_corners[(j + 2) % 3]); // 对顶点去畸变,line_corners[(j + 2) % 3]为箭头顶点
-
-                            if (line_corners[0].y > line_corners[1].y) // 判断箭头指向，确定车的方向
-                            {
-                                delta_x = line_corners[0].x - line_corners[1].x;
-                                delta_y = line_corners[0].y - line_corners[1].y;
-                            }
-                            else if (line_corners[1].y > line_corners[0].y)
-                            {
-                                delta_x = line_corners[1].x - line_corners[0].x;
-                                delta_y = line_corners[1].y - line_corners[0].y;
-                            }
-                            // 求得去畸变后的车方向
-                            printf("delta_x: %.2f, delta_y: %.2f\r\n", delta_x, delta_y);
-                            acount = 1;
+                            draw_corners(image_copy, line_corners[0]);
+                            draw_corners(image_copy, line_corners[1]);
                         }
-                        // 处理箭头(车位置)
+                        image_copy[(int)line_corners[2].y][(int)line_corners[2].x] = 255; // 在图像上标记箭头顶点位置，便于调试
+                        for (uint8 j = 0; j < 3; j++)
+                            undistort_point(line_corners[(j + 2) % 3], &line_corners[(j + 2) % 3]); // 对顶点去畸变,line_corners[(j + 2) % 3]为箭头顶点
+
+                        if (line_corners[0].y > line_corners[1].y) // 判断箭头指向，确定车的方向
+                        {
+                            delta_x = line_corners[0].x - line_corners[1].x;
+                            delta_y = line_corners[0].y - line_corners[1].y;
+                        }
+                        else if (line_corners[1].y > line_corners[0].y)
+                        {
+                            delta_x = line_corners[1].x - line_corners[0].x;
+                            delta_y = line_corners[1].y - line_corners[0].y;
+                        }
+                        // 求得去畸变后的车方向
+                        printf("delta_x: %.2f, delta_y: %.2f\r\n", delta_x, delta_y);
+                        acount = 1;
                     }
-                    else if (aspect_ratio < 1.4 && fill_ratio > 0.7 && bcount <= 29) // 判断为信标，此处的阈值可以根据实际情况进行调整,如果信标数量过多可以适当增加bcount的判断条件
-                    {
-                        // 处理信标
-                        // 此处可进行连通域排查是否为信标连通域
-                        light_point_detect[bcount].x = rect[i].middle_x;
-                        light_point_detect[bcount].y = rect[i].middle_y;
-                        undistort_point(light_point_detect[bcount], &light_point_detect[bcount]); // 信标坐标去畸变
-                        bcount++;
-                        // 处理信标
-                    }
-                    memset(mask, 0, sizeof(mask)); // 处理完毕后重置mask数组
+                    // 处理箭头(车位置)
                 }
+                else if (aspect_ratio < 1.3 && fill_ratio > 0.7 && bcount <= 29) // 判断为信标，此处的阈值可以根据实际情况进行调整,如果信标数量过多可以适当增加bcount的判断条件
+                {
+                    // 处理信标
+                    // 此处可进行连通域排查是否为信标连通域
+                    light_point_detect[bcount].x = rect[i].middle_x;
+                    light_point_detect[bcount].y = rect[i].middle_y;
+
+                    if (DRAW_FLAG)
+                        draw_corners(image_copy, light_point_detect[bcount]); // 在图像上标记信标位置，便于调试
+
+                    undistort_point(light_point_detect[bcount], &light_point_detect[bcount]); // 信标坐标去畸变
+                    bcount++;
+                    // 处理信标
+                }
+                memset(mask, 0, sizeof(mask)); // 处理完毕后重置mask数组
             }
+
             if (acount >= 1 && bcount >= 1) // 程序运行正常,所有坐标均检测到,可以进行数据后续处理
             {
                 // 如果找到多个信标,进行信标处理,寻找最近信标进行距离判断以及路径规划
@@ -224,6 +251,7 @@ int main(void)
                     }
                 }
                 light_point = light_point_detect[index];
+
                 // 如果找到多个信标,进行信标处理,寻找最近信标进行距离判断以及路径规划
 
                 car_light_delta_x = car_point.x - light_point.x;
@@ -237,39 +265,64 @@ int main(void)
                 // 车灯相对于车的位置进行坐标变换,得到在车的坐标系下的坐标,车相对于摄像头位置不进行坐标变换,因为飞控可以根据车相对于摄像头的位置以及车的方向来判断车相对于飞控的位置
                 if (DEBUG_MODE == 1)
                     printf("car_light_delta_x:%.2f, car_light_delta_y:%.2f, car_photo_delta_x:%.2f, car_photo_delta_y:%.2f\n", real_car_light_delta_x, real_car_light_delta_y, real_car_photo_delta_x, real_car_photo_delta_y);
+                if (BLE_SEND)
+                {
+                    sprintf(text, "car_light_delta_x:%.2f, car_light_delta_y:%.2f, car_photo_delta_x:%.2f, car_photo_delta_y:%.2f\r\n", real_car_light_delta_x, real_car_light_delta_y, real_car_photo_delta_x, real_car_photo_delta_y);
+                    ble6a20_send_string(text);
+                }
             }
-            else
-            {
-                // real_car_light_delta_x = real_car_light_delta_y = real_car_photo_delta_x = real_car_photo_delta_y = 0; // 只要全部值均为0，则数据接收方可以认为该帧数据检测失败
-                if (DEBUG_MODE == 1)
-                    printf("detect error\r\n");
-            }
-            // 调试信息
-            for (int i = 0; i < rect_num; i++)
-            {
-                if (DEBUG_MODE == 1)
-                    printf("rect[%d]: (%d, %d, %d, %d)\r\n", i, rect[i].min_x, rect[i].min_y, rect[i].max_x, rect[i].max_y);
-            }
+        }
+        else
+        {
+            // real_car_light_delta_x = real_car_light_delta_y = real_car_photo_delta_x = real_car_photo_delta_y = 0; // 只要全部值均为0，则数据接收方可以认为该帧数据检测失败
             if (DEBUG_MODE == 1)
-                printf("rect_num = %d\r\n", rect_num);
-            // 调试信息
+                printf("detect error\r\n");
+            if (BLE_SEND)
+            {
+                sprintf(text, "detect error\r\n");
+                ble6a20_send_string(text);
+            }
+        }
+        // 调试信息
+        for (int i = 0; i < rect_num; i++)
+        {
+            if (DEBUG_MODE == 1)
+                printf("rect[%d]: (%d, %d, %d, %d)\r\n", i, rect[i].min_x, rect[i].min_y, rect[i].max_x, rect[i].max_y);
+            if (BLE_SEND)
+            {
+                sprintf(text, "rect[%d]: (%d, %d, %d, %d)\r\n", i, rect[i].min_x, rect[i].min_y, rect[i].max_x, rect[i].max_y);
+                ble6a20_send_string(text);
+            }
+        }
+        if (DEBUG_MODE == 1)
+            printf("rect_num = %d\r\n", rect_num);
+        if (BLE_SEND)
+        {
+            sprintf(text, "rect_num = %d\r\n", rect_num);
+            ble6a20_send_string(text);
+        }
+        // 调试信息
 
-            // 图像处理部分
-            // 发送图像
-            if (DEBUG_MODE == 0)
-            {
-                seekfree_assistant_camera_information_config(SEEKFREE_ASSISTANT_MT9V03X, image_copy[0], MT9V03X_W, MT9V03X_H);
-                seekfree_assistant_camera_send();
-            }
-            if (DEBUG_MODE == 2)
-            {
-                tft180_show_gray_image(0, 0, (const uint8 *)image_copy, MT9V03X_W, MT9V03X_H, 160, 128, THRESHOLD_BIN);
-            }
-            time = timer_get(TC_TIME2_CH0);
-            temp_time = last_time;
-            last_time = time;
-            if (DEBUG_MODE == 1)
-                printf("run_fps: %d\r\n\r\n", 1000000 / (time - temp_time));
+        // 图像处理部分
+        // 发送图像
+        if (DEBUG_MODE == 0)
+        {
+            seekfree_assistant_camera_information_config(SEEKFREE_ASSISTANT_MT9V03X, image_copy[0], MT9V03X_W, MT9V03X_H);
+            seekfree_assistant_camera_send();
+        }
+        if (DEBUG_MODE == 2)
+        {
+            tft180_show_gray_image(0, 0, (const uint8 *)image_copy, MT9V03X_W, MT9V03X_H, 160, 128, THRESHOLD_BIN);
+        }
+        time = timer_get(TC_TIME2_CH0);
+        temp_time = last_time;
+        last_time = time;
+        if (DEBUG_MODE == 1)
+            printf("run_fps: %d\r\n\r\n", 1000000 / (time - temp_time));
+        if (BLE_SEND)
+        {
+            sprintf(text, "run_fps: %d\r\n\r\n", 1000000 / (time - temp_time));
+            ble6a20_send_string(text);
         }
         // else if (DEBUG_MODE == 1 && !mt9v03x_finish_flag)
         // {
