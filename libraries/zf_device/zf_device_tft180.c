@@ -758,7 +758,7 @@ void tft180_show_gray_image (uint16 x, uint16 y, const uint8 *image, uint16 widt
 
     uint32 i = 0, j = 0;
     uint16 color = 0,temp = 0;
-    uint16 data_buffer[tft180_width_max];
+    uint16 data_buffer[160];
     const uint8 *image_temp;
 
     TFT180_CS(0);

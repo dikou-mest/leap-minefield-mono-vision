@@ -1,6 +1,6 @@
 #include "camera.h"
 
-uint8 image_copy[MT9V03X_H][MT9V03X_W];
+uint8 image_copy[MT9V03X_H][MT9V03X_W] = {0}; // 图像数据副本数组，存储从摄像头获取的图像数据的副本，以便后续处理使用
 uint8 bin_image[MT9V03X_H][MT9V03X_W];
 
 int dx[8] = {-1, 0, 1, -1, 1, -1, 0, 1};
@@ -714,30 +714,27 @@ int extract_roi(uint8 Image_In[MT9V03X_H][MT9V03X_W], int roi_x, int roi_y, int 
  *              维度：[all_label][6]
  * @param threshold_area 最小面积阈值，只有像素数量 大于等于 此值的标签才会被保留
  *
+ * @param area 输出数组，返回每个标签的像素数量
+ *
  * @return i 满足面积阈值的标签数量
  *
  * @note 返回值 i 表示实际满足条件的标签数量，同时作为 value 数组的有效索引数
  *       不满足面积条件的标签会被重置为无效坐标值
  *       value 数组的索引相较于标签值小于1，即标签值为 lab+1 对应 value 的索引 i
  */
-uint8 Get_Rect_from_label(int label[MT9V03X_H][MT9V03X_W], uint32 all_label, Rect_t *value, uint32 threshold_area)
+uint8 Get_Rect_from_label(int label[MT9V03X_H][MT9V03X_W], uint32 all_label, Rect_t *value, uint32 threshold_area, uint32 *area)
 {
-    if (all_label == 0)
-        return 0; // 没有标签，直接返回
-    // 利用变量申请数组大小需要malloc动态申请内存
-    // uint8 *min_x = (uint8 *)malloc(sizeof(uint8) * all_label);
-    // uint8 *max_x = (uint8 *)malloc(sizeof(uint8) * all_label);
-    // uint8 *min_y = (uint8 *)malloc(sizeof(uint8) * all_label);
-    // uint8 *max_y = (uint8 *)malloc(sizeof(uint8) * all_label);
+    if (all_label == 0 || all_label > MAX_LAB)
+        return 0; // 没有标签或标签数量过大,直接返回
     uint8 min_x[MAX_LAB], max_x[MAX_LAB], max_y[MAX_LAB], min_y[MAX_LAB];
 
     // uint8 min_x[all_label], max_x[all_label], min_y[all_label], max_y[all_label];
 
-    uint8 i = 0, area;
+    uint32 i = 0, temp_area = 0;
 
     for (int lab = 0; lab < all_label; lab++) // 遍历所有标签
     {
-        area = 0;
+        temp_area = 0;
         memset(min_x, MT9V03X_W - 1, sizeof(uint8) * all_label);
         memset(max_x, 0, sizeof(uint8) * all_label);
         memset(min_y, MT9V03X_H - 1, sizeof(uint8) * all_label);
@@ -764,11 +761,11 @@ uint8 Get_Rect_from_label(int label[MT9V03X_H][MT9V03X_W], uint32 all_label, Rec
                     {
                         max_y[i] = y;
                     }
-                    area++;
+                    temp_area++;
                 }
             }
         }
-        if (area >= threshold_area)
+        if (temp_area >= threshold_area)
         {
             value[i].min_x = min_x[i];
             value[i].min_y = min_y[i];
@@ -776,7 +773,7 @@ uint8 Get_Rect_from_label(int label[MT9V03X_H][MT9V03X_W], uint32 all_label, Rec
             value[i].max_y = max_y[i];
             value[i].middle_x = (min_x[i] + max_x[i]) / 2.00;
             value[i].middle_y = (min_y[i] + max_y[i]) / 2.00;
-
+            area[i] = temp_area;
             i++;
         }
         else
@@ -1058,149 +1055,132 @@ void draw_rects(unsigned char Image_In[MT9V03X_H][MT9V03X_W], Rect_t *rects, uin
 }
 
 /**
- * @brief 从掩码图像中提取三个角点
+ * @brief 从掩码图像中提取线段两端点
  *
- * 该函数在指定的矩形区域内扫描二值化图像，检测并提取三个关键角点。
- * 通过识别矩形的四个顶点位置以及四条边上的像素点，计算边的平均位置作为角点。
- * 使用非极大值抑制的思想，将同一条边上的多个候选点合并为一个平均点。
+ * 在 rect 指定的 ROI 内，直接将所有非零像素视为目标点集，
+ * 通过目标包围盒的长边方向，提取该方向上的两个极值端点。
+ * 该实现仅需一次扫描、无需三角函数，计算量更低。
  *
- * @param Image_In 输入的二值化图像数组，维度为 [MT9V03X_H][MT9V03X_W]，像素值为 255 表示目标点
- * @param corners 输出参数，用于存储提取的角点坐标数组，至少需要容纳 3 个 Corner_df 结构体
- * @param rect 搜索区域矩形定义，指定最小/最大的 x 和 y 坐标范围
+ * @param Image_In 输入掩码图像，支持二值掩码(0/255)与标签掩码(0/1/2/3...)
+ * @param corners 输出角点数组：corners[0]/corners[1] 为两端点，corners[2] 为中点(兼容位)
+ * @param rect 搜索区域矩形定义
  *
- * @return int 成功提取的角点数量
- *         - 3: 成功提取 3 个角点
- *         - -1: 未能提取到足够的角点
- *         - 0: 在提取过程中途超过 3 个角点而提前返回
+ * @return int
+ *         - 1: 成功提取两端点
+ *         - -1: ROI 无有效点或点集退化，无法提取
  */
-int Get_3Point_from_mask(uint8 Image_In[MT9V03X_H][MT9V03X_W], Corner_df corners[3], Rect_t rect)
+int Get_2Point_from_mask(uint8 Image_In[MT9V03X_H][MT9V03X_W], Corner_df corners[3], Rect_t rect)
 {
-    Corner_t points_may[10], points_max[10], points_miy[10], points_mix[10]; // 储存同一条线上不同角点,用于非极大值抑制
-    uint8 p_may = 0, p_max = 0, p_miy = 0, p_mix = 0, courner_num = 0;
-    for (uint8 y = rect.min_y; y <= rect.max_y; y++)
+    // 利用传入的紧凑外接矩形(bounding box)，直接求两端点
+    int min_x = (int)rect.min_x;
+    int min_y = (int)rect.min_y;
+    int max_x = (int)rect.max_x;
+    int max_y = (int)rect.max_y;
+
+    // ROI 与图像边界对齐，避免越界访问
+    if (min_x < 0)
+        min_x = 0;
+    if (min_y < 0)
+        min_y = 0;
+    if (max_x >= MT9V03X_W)
+        max_x = MT9V03X_W - 1;
+    if (max_y >= MT9V03X_H)
+        max_y = MT9V03X_H - 1;
+    if (min_x > max_x || min_y > max_y)
+        return -1;
+
+    int span_x = max_x - min_x;
+    int span_y = max_y - min_y;
+
+    // 当矩形完全是一个点时，无法构成线段
+    if (span_x <= 0 && span_y <= 0)
+        return -1;
+
+    float end1_x, end1_y, end2_x, end2_y;
+
+    // 横向跨度大，说明直线的主体偏向水平：直线的两端点一定在左、右两条竖边上
+    if (span_x >= span_y)
     {
-        for (uint8 x = rect.min_x; x <= rect.max_x; x++)
+        uint32 sum_y_min = 0, cnt_min = 0;
+        uint32 sum_y_max = 0, cnt_max = 0;
+
+        // 仅遍历最左列和最右列
+        for (int y = min_y; y <= max_y; y++)
         {
-            if (Image_In[y][x] == 255)
+            if (Image_In[y][min_x] != 0)
             {
-                if (x == rect.min_x && y == rect.min_y)
-                {
-                    corners[courner_num].x = (double)x;
-                    corners[courner_num].y = (double)y;
-                    courner_num++;
-                }
-                if (x == rect.max_x && y == rect.min_y)
-                {
-
-                    corners[courner_num].x = (double)x;
-                    corners[courner_num].y = (double)y;
-                    courner_num++;
-                }
-                if (x == rect.min_x && y == rect.max_y)
-                {
-
-                    corners[courner_num].x = (double)x;
-                    corners[courner_num].y = (double)y;
-                    courner_num++;
-                }
-                if (x == rect.max_x && y == rect.max_y)
-                {
-                    if (courner_num >= 3)
-                        return 0;
-                    corners[courner_num].x = (double)x;
-                    corners[courner_num].y = (double)y;
-                    courner_num++;
-                }
-
-                // 边判断
-                if (y == rect.max_y && x != rect.min_x && x != rect.max_x)
-                {
-                    points_may[p_may].x = x;
-                    points_may[p_may].y = y;
-                    p_may++;
-                }
-                if (x == rect.max_x && y != rect.min_y && y != rect.max_y)
-                {
-                    points_max[p_max].x = x;
-                    points_max[p_max].y = y;
-                    p_max++;
-                }
-                if (y == rect.min_y && x != rect.min_x && x != rect.max_x)
-                {
-                    points_miy[p_miy].x = x;
-                    points_miy[p_miy].y = y;
-                    p_miy++;
-                }
-                if (x == rect.min_x && y != rect.min_y && y != rect.max_y)
-                {
-                    points_mix[p_mix].x = x;
-                    points_mix[p_mix].y = y;
-                    p_mix++;
-                }
-
-                // 角点判断
-                if (p_may != 0)
-                {
-                    uint8 ave_may_x = 0, ave_may_y = 0;
-                    for (uint8 i = 0; i < p_may; i++)
-                    {
-                        ave_may_x += points_may[i].x;
-                        ave_may_y += points_may[i].y;
-                    }
-                    if (courner_num >= 3)
-                        return 0;
-                    corners[courner_num].x = (ave_may_x) * 1.00 / p_may;
-                    corners[courner_num].y = (ave_may_y) * 1.00 / p_may;
-                    courner_num++;
-                }
-                if (p_max != 0)
-                {
-                    uint8 ave_max_x = 0, ave_max_y = 0;
-                    for (uint8 i = 0; i < p_max; i++)
-                    {
-                        ave_max_x += points_max[i].x;
-                        ave_max_y += points_max[i].y;
-                    }
-                    if (courner_num >= 3)
-                        return 0;
-                    corners[courner_num].x = (ave_max_x) * 1.00 / p_max;
-                    corners[courner_num].y = (ave_max_y) * 1.00 / p_max;
-                    courner_num++;
-                }
-                if (p_mix != 0)
-                {
-                    uint8 ave_mix_x = 0, ave_mix_y = 0;
-                    for (uint8 i = 0; i < p_mix; i++)
-                    {
-                        ave_mix_x += points_mix[i].x;
-                        ave_mix_y += points_mix[i].y;
-                    }
-                    if (courner_num >= 3)
-                        return 0;
-                    corners[courner_num].x = (ave_mix_x) * 1.00 / p_mix;
-                    corners[courner_num].y = (ave_mix_y) * 1.00 / p_mix;
-                    courner_num++;
-                }
-                if (p_miy != 0)
-                {
-                    uint8 ave_miy_x = 0, ave_miy_y = 0;
-                    for (uint8 i = 0; i < p_miy; i++)
-                    {
-                        ave_miy_x += points_miy[i].x;
-                        ave_miy_y += points_miy[i].y;
-                    }
-                    if (courner_num >= 3)
-                        return 0;
-                    corners[courner_num].x = (ave_miy_x) * 1.00 / p_miy;
-                    corners[courner_num].y = (ave_miy_y) * 1.00 / p_miy;
-                    courner_num++;
-                }
+                sum_y_min += y;
+                cnt_min++;
+            }
+            if (Image_In[y][max_x] != 0)
+            {
+                sum_y_max += y;
+                cnt_max++;
             }
         }
+
+        if (cnt_min == 0 || cnt_max == 0)
+            return -1;
+
+        end1_x = (float)min_x;
+        end1_y = (float)sum_y_min / cnt_min;
+        end2_x = (float)max_x;
+        end2_y = (float)sum_y_max / cnt_max;
     }
-    return courner_num == 3 ? 3 : -1;
+    // 纵向跨度大，说明直线的主体偏向垂直：直线的两端点一定在上、下两条横边上
+    else
+    {
+        uint32 sum_x_min = 0, cnt_min = 0;
+        uint32 sum_x_max = 0, cnt_max = 0;
+
+        // 仅遍历最上行和最下行
+        for (int x = min_x; x <= max_x; x++)
+        {
+            if (Image_In[min_y][x] != 0)
+            {
+                sum_x_min += x;
+                cnt_min++;
+            }
+            if (Image_In[max_y][x] != 0)
+            {
+                sum_x_max += x;
+                cnt_max++;
+            }
+        }
+
+        if (cnt_min == 0 || cnt_max == 0)
+            return -1;
+
+        end1_x = (float)sum_x_min / cnt_min;
+        end1_y = (float)min_y;
+        end2_x = (float)sum_x_max / cnt_max;
+        end2_y = (float)max_y;
+    }
+
+    // 输出: 两端点 + 中点(兼容旧接口保留第三个点)
+    corners[0].x = end1_x;
+    corners[0].y = end1_y;
+    corners[1].x = end2_x;
+    corners[1].y = end2_y;
+    corners[2].x = (end1_x + end2_x) * 0.5;
+    corners[2].y = (end1_y + end2_y) * 0.5;
+    return 1;
 }
 
+/**
+ * @brief 将坐标变换为实际距离
+ *
+ * 该函数通过计算两个向量之间的几何关系，将输入的坐标差值转换为实际的距离分量
+ * 使用叉积和点积来确定目标点相对于参考方向的位置
+ *
+ * @param delta_x 车的方向向量x轴分量（即目标方向的x轴偏移量）
+ * @param delta_y 车的方向向量y轴分量（即目标方向的y轴偏移量）
+ * @param car_light_delta_x 车灯相对于目标的x轴距离分量
+ * @param car_light_delta_y 车灯相对于目标的y轴距离分量
+ * @param[out] real_delta_x 输出的在方向向量投影后的实际x轴距离分量
+ * @param[out] real_delta_y 输出的在方向向量投影后的实际y轴距离分量
+ * @return 返回1表示正常处理，返回-1表示输入向量接近零向量（即车信标方向未检测到）
+ */
 int8 transform_distance(double delta_x, double delta_y, double car_light_delta_x, double car_light_delta_y, double *real_delta_x, double *real_delta_y)
 {
     double LA = hypot(delta_x, delta_y);                     // 方向模长
@@ -1217,4 +1197,24 @@ int8 transform_distance(double delta_x, double delta_y, double car_light_delta_x
     *real_delta_y = cross / LA;                                               // 计算垂直距离，并四舍五入
     *real_delta_x = dot / LA;                                                 // 计算平行距离，并四舍五入
     return 1;
+}
+
+/**
+ * 在图像上绘制角点标记
+ * 该函数通过在给定坐标处绘制水平线和垂直线来标记角点位置
+ *
+ * @param Image_In 输入图像数组，大小为 MT9V03X_H x MT9V03X_W
+ * @param corners 角点坐标结构体，包含 x 和 y 坐标值
+ */
+void draw_corners(unsigned char Image_In[MT9V03X_H][MT9V03X_W], Corner_df corners)
+{
+    for (uint8 x = 0; x < MT9V03X_W; x++)
+    {
+        Image_In[(int)corners.y][x] = 255;
+    }
+    for (uint8 y = 0; y < MT9V03X_H; y++)
+    {
+        Image_In[y][(int)corners.x] = 255;
+    }
+    return;
 }

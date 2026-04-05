@@ -49,11 +49,11 @@ C:\Users\chenqi\Desktop\camera_v1.0\project\iar\project_config\..\..\user
 -I
 C:\Users\chenqi\Desktop\camera_v1.0\project\iar\project_config\..\..\code
 -I
-D:\IAR for ARM\arm\inc\c\aarch32
+d:\IAR for ARM\arm\inc\c\aarch32
 -I
-D:\IAR for ARM\arm\inc
+d:\IAR for ARM\arm\inc
 -I
-D:\IAR for ARM\arm\inc\c
+d:\IAR for ARM\arm\inc\c
 -I
 C:\Users\chenqi\Desktop\camera_v1.0\libraries\sdk\common\hdr
 -I
@@ -480,8 +480,8 @@ C:\Users\chenqi\Desktop\camera_v1.0\project\code
 -DCY_CORE_CM7_1=1
 -D__ICACHE_PRESENT=1
 -D__DCACHE_PRESENT=1
--D_DLIB_CONFIG_FILE_HEADER_NAME="D:\IAR for ARM\arm\inc\c\DLib_Config_Normal.h"
--D_DLIB_CONFIG_FILE_STRING="D:\\IAR for ARM\\arm\\inc\\c\\DLib_Config_Normal.h"
+-D_DLIB_CONFIG_FILE_HEADER_NAME="d:\IAR for ARM\arm\inc\c\DLib_Config_Normal.h"
+-D_DLIB_CONFIG_FILE_STRING="d:\\IAR for ARM\\arm\\inc\\c\\DLib_Config_Normal.h"
 -D__VERSION__="IAR ANSI C/C++ Compiler V9.60.3.422/W64 for ARM"
 -D_VA_DEFINED=
 -D_VA_LIST=struct __va_list

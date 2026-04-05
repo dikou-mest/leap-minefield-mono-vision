@@ -1,6 +1,6 @@
 ###############################################################################
 #
-# IAR ELF Linker V9.60.3.422/W64 for ARM                  20/Mar/2026  23:57:42
+# IAR ELF Linker V9.60.3.422/W64 for ARM                  05/Apr/2026  19:11:34
 # Copyright 2007-2024 IAR Systems AB.
 #
 #    Output file  =
@@ -191,166 +191,166 @@ No sections matched the following patterns:
   .intvec            ro code  0x1008'0000        128      0x80  startup_cm7.o [31]
                             - 0x1008'0080                 0x80
 
-"P1":                                                   0x9071
-  .text              ro code  0x1008'0080          4    0x16dc  camera.o [5]
-  .text              ro code  0x1008'175c          2       0x8  abs.o [50]
-  .text              ro code  0x1008'1764          4      0x66  ABImemset.o [52]
-  .text              ro code  0x1008'17ca          2      0x26  hypot64.o [51]
-  .text              ro code  0x1008'17f0          4     0x208  iar_Hypot64.o [51]
-  .text              ro code  0x1008'19f8          4     0x104  ldexp.o [51]
-  .text              ro code  0x1008'1afc          4      0x88  frexp.o [51]
-  .text              ro code  0x1008'1b84          4      0x1e  sqrt.o [51]
-  .text              ro code  0x1008'1ba2          2      0x7e  lz77_init_single.o [52]
-  .text              ro code  0x1008'1c20          4     0xeb6  xprintffull_nomb.o [50]
-  .text              ro code  0x1008'2ad6          2       0xa  xsprout.o [50]
-  .text              ro code  0x1008'2ae0          4      0x16  strchr.o [52]
-  .text              ro code  0x1008'2af8          4      0x40  xfail_s.o [50]
-  .text              ro code  0x1008'2b38          4      0x36  strlen.o [52]
-  .text              ro code  0x1008'2b70          4      0x58  memchr.o [52]
-  .text              ro code  0x1008'2bc8          4      0xa6  ABImemcpy.o [52]
-  .text              ro code  0x1008'2c70          4      0x34  DblCmpLe.o [51]
-  .text              ro code  0x1008'2ca4          4      0x34  DblCmpGe.o [51]
-  .text              ro code  0x1008'2cd8          2       0xe  DblToS32.o [51]
-  .text              ro code  0x1008'2ce6          2       0xe  S32ToDbl.o [51]
-  .text              ro code  0x1008'2cf4          2      0x12  DblSub.o [51]
-  .text              ro code  0x1008'2d06          2      0x12  DblDiv.o [51]
-  .text              ro code  0x1008'2d18          2       0xe  DblToU32.o [51]
-  .text              ro code  0x1008'2d26          2       0xe  U32ToDbl.o [51]
-  .text              ro code  0x1008'2d34          2      0x12  DblMul.o [51]
-  .text              ro code  0x1008'2d48          4     0x230  I64DivMod.o [52]
-  .text              ro code  0x1008'2f78          2       0x6  abort.o [50]
-  .text              ro code  0x1008'2f80          4       0x2  I64DivZer.o [52]
-  .text              ro code  0x1008'2f84          4      0x14  exit.o [53]
-  .text              ro code  0x1008'2f98          4     0x9a0  zf_driver_uart.o [49]
-  .text              ro code  0x1008'3938          4     0x444  zf_common_debug.o [46]
-  .text              ro code  0x1008'3d7c          4       0x6  ABImemclr4.o [52]
-  .text              ro code  0x1008'3d84          4     0x194  cy_gpio.o [14]
-  .text              ro code  0x1008'3f18          4     0x2e8  cy_scb_uart.o [24]
-  .text              ro code  0x1008'4200          4      0xe2  zf_common_interrupt.o [46]
-  .text              ro code  0x1008'42e4          4      0x40  sprintf.o [50]
-  .text              ro code  0x1008'4324          4     0x610  zf_common_fifo.o [46]
-  .text              ro code  0x1008'4934          4      0x32  ABImemset48.o [52]
-  .text              ro code  0x1008'4968          4      0x28  zf_driver_pwm.o [49]
-  .text              ro code  0x1008'4990          4      0xa8  cy_sysint.o [35]
-  .text              ro code  0x1008'4a38          4     0x8e8  cy_sysclk.o [33]
-  .text              ro code  0x1008'5320          4      0x70  strncpy.o [52]
-  .text              ro code  0x1008'5390          4      0xa8  cy_syslib.o [36]
-  .text              ro code  0x1008'5438          2       0x2  cy_syslib.o [36]
-  .text              ro code  0x1008'543c          4     0x858  zf_device_config_mt9v03x.o [54]
-  .text              ro code  0x1008'5c94          4     0x62c  zf_driver_soft_iic.o [49]
-  .text              ro code  0x1008'62c0          4     0x188  zf_driver_gpio.o [49]
-  .text              ro code  0x1008'6448          4     0x4b0  main_cm7_0.o [45]
-  .text              ro code  0x1008'68f8          4     0x2d0  zf_driver_timer.o [49]
-  .text              ro code  0x1008'6bc8          4      0x94  seekfree_assistant_interface.o [47]
-  .text              ro code  0x1008'6c5c          4     0x458  zf_device_mt9v03x.o [48]
-  .text              ro code  0x1008'70b4          4      0x1c  zf_common_clock.o [46]
-  .text              ro code  0x1008'70d0          4     0x16c  seekfree_assistant.o [47]
-  .text              ro code  0x1008'723c          4      0x62  round.o [51]
-  .text              ro code  0x1008'72a0          4     0x1b0  cy_tcpwm_counter.o [43]
-  .text              ro code  0x1008'7450          2       0xc  cy_tcpwm.o [43]
-  .text              ro code  0x1008'745c          4     0x154  system_tviibh4m_cm7.o [22]
-  .text              ro code  0x1008'75b0          4     0x334  zf_driver_delay.o [49]
-  .text              ro code  0x1008'78e4          4       0x8  startup_cm7.o [31]
-  .text              ro code  0x1008'78ec          4       0x6  startup_cm7.o [31]
-  .text              ro code  0x1008'78f4          4     0x380  zf_driver_spi.o [49]
-  .text              ro code  0x1008'7c74          4     0x240  zf_device_wifi_spi.o [48]
-  .text              ro code  0x1008'7eb4          4     0x208  startup.o [31]
-  .text              ro code  0x1008'80bc          4     0x1cc  zf_device_wifi_uart.o [48]
-  .text              ro code  0x1008'8288          2      0x2c  strstr.o [50]
-  .text              ro code  0x1008'82b4          4      0x8c  zf_common_function.o [46]
-  .text              ro code  0x1008'8340          4     0x198  cy_interrupt_map.o [23]
-  .text              ro code  0x1008'84d8          4     0x114  zf_device_gnss.o [48]
-  .text              ro code  0x1008'85ec          2      0x2a  strncmp.o [50]
-  .text              ro code  0x1008'8618          4      0xb0  startup_cm7.o [31]
-  .text              ro code  0x1008'86c8          4      0x98  zf_device_ble6a20.o [48]
-  .text              ro code  0x1008'8760          4      0x98  zf_device_wireless_uart.o [48]
-  .text              ro code  0x1008'87f8          4      0x74  cm7_0_isr.o [45]
-  .rodata            const    0x1008'886c          4      0x5c  cy_sysclk.o [33]
-  .rodata            const    0x1008'88c8          4      0x5c  cy_sysclk.o [33]
-  .rodata            const    0x1008'8924          4      0x5c  system_tviibh4m_cm7.o [22]
-  .rodata            const    0x1008'8980          4      0x54  seekfree_assistant.o [47]
-  .rodata            const    0x1008'89d4          4      0x54  zf_device_wireless_uart.o [48]
-  .rodata            const    0x1008'8a28          4      0x50  zf_common_function.o [46]
-  .rodata            const    0x1008'8a78          4      0x50  zf_device_wifi_spi.o [48]
-  .rodata            const    0x1008'8ac8          4      0x50  zf_device_wifi_uart.o [48]
-  .rodata            const    0x1008'8b18          4      0x50  zf_driver_soft_iic.o [49]
-  .rodata            const    0x1008'8b68          4      0x4c  zf_common_fifo.o [46]
-  .rodata            const    0x1008'8bb4          4      0x4c  zf_device_ble6a20.o [48]
-  .rodata            const    0x1008'8c00          4      0x4c  zf_driver_uart.o [49]
-  .text              ro code  0x1008'8c4c          2      0x38  zero_init3.o [52]
-  .rodata            const    0x1008'8c84          4      0x28  zf_device_mt9v03x.o [48]
-  .text              ro code  0x1008'8cac          4      0x28  data_init.o [52]
-  .text              ro code  0x1008'8cd4          4      0x22  fpinit_M.o [51]
-  .iar.init_table    const    0x1008'8cf8          4      0x20  - Linker created -
-  .text              ro code  0x1008'8d18          4      0x20  startup_cm7.o [31]
-  .text              ro code  0x1008'8d40         16      0x1e  cy_syslib_iar.o [36]
-  .text              ro code  0x1008'8d60          4      0x1e  cmain.o [52]
-  .text              ro code  0x1008'8d80          4       0x4  startup_cm7.o [31]
-  .text              ro code  0x1008'8d84          2       0x4  exit.o [50]
-  .text              ro code  0x1008'8d88          4       0xa  cexit.o [52]
-  .rodata            const    0x1008'8d94          4      0x1c  zf_common_debug.o [46]
-  .text              ro code  0x1008'8db0          4      0x1c  startup_cm7.o [31]
-  .text              ro code  0x1008'8dcc          4      0x1c  cstartup_M.o [52]
-  .rodata            const    0x1008'8de8          4      0x18  startup.o [31]
-  .rodata            const    0x1008'8e00          4      0x18  system_tviibh4m_cm7.o [22]
-  .rodata            const    0x1008'8e18          4      0x18  zf_common_debug.o [46]
-  .rodata            const    0x1008'8e30          4      0x10  zf_common_debug.o [46]
-  .rodata            const    0x1008'8e40          4      0x10  zf_common_debug.o [46]
-  .rodata            const    0x1008'8e50          4      0x10  zf_device_wifi_uart.o [48]
-  .rodata            const    0x1008'8e60          4       0xc  zf_common_debug.o [46]
-  .rodata            const    0x1008'8e6c          4       0xc  zf_common_debug.o [46]
-  .rodata            const    0x1008'8e78          4       0xc  zf_device_wifi_uart.o [48]
-  .text              ro code  0x1008'8e84          2       0xc  cy_syslib.o [36]
-  .rodata            const    0x1008'8e90          4       0x8  cy_sysclk.o [33]
-  .rodata            const    0x1008'8e98          4       0x8  zf_device_wifi_uart.o [48]
-  .rodata            const    0x1008'8ea0          4       0x8  zf_device_wifi_uart.o [48]
-  .rodata            const    0x1008'8ea8          4       0x4  cy_interrupt_map.o [23]
-  .rodata            const    0x1008'8eac          4       0x4  cy_interrupt_map.o [23]
-  .rodata            const    0x1008'8eb0          4       0x4  cy_interrupt_map.o [23]
-  .rodata            const    0x1008'8eb4          4       0x4  cy_interrupt_map.o [23]
-  .rodata            const    0x1008'8eb8          4       0x4  cy_interrupt_map.o [23]
-  .rodata            const    0x1008'8ebc          4       0x4  cy_interrupt_map.o [23]
-  .rodata            const    0x1008'8ec0          4       0x4  cy_interrupt_map.o [23]
-  .rodata            const    0x1008'8ec4          4       0x4  cy_interrupt_map.o [23]
-  .rodata            const    0x1008'8ec8          4       0x4  cy_scb_uart.o [24]
-  .rodata            const    0x1008'8ecc          4       0x4  cy_scb_uart.o [24]
-  .rodata            const    0x1008'8ed0          4       0x4  cy_scb_uart.o [24]
-  .rodata            const    0x1008'8ed4          4       0x4  cy_scb_uart.o [24]
-  .rodata            const    0x1008'8ed8          4       0x4  cy_scb_uart.o [24]
-  .rodata            const    0x1008'8edc          4       0x4  cy_scb_uart.o [24]
-  .rodata            const    0x1008'8ee0          4       0x4  cy_scb_uart.o [24]
-  .rodata            const    0x1008'8ee4          4       0x4  cy_scb_uart.o [24]
-  .rodata            const    0x1008'8ee8          4       0x4  cy_scb_uart.o [24]
-  .rodata            const    0x1008'8eec          4       0x4  cy_scb_uart.o [24]
-  .rodata            const    0x1008'8ef0          4       0x4  cy_sysint.o [35]
-  .rodata            const    0x1008'8ef4          4       0x4  cy_sysint.o [35]
-  .rodata            const    0x1008'8ef8          4       0x4  cy_tcpwm_counter.o [43]
-  .rodata            const    0x1008'8efc          4       0x4  cy_tcpwm_counter.o [43]
-  .rodata            const    0x1008'8f00          4       0x4  cy_tcpwm_counter.o [43]
-  .rodata            const    0x1008'8f04          4       0x4  cy_tcpwm_counter.o [43]
-  .rodata            const    0x1008'8f08          4       0x4  cy_tcpwm_counter.o [43]
-  .text              ro code  0x1008'8f0c          2       0x4  seekfree_assistant_interface.o [47]
-  .text              ro code  0x1008'8f10          2       0x4  seekfree_assistant_interface.o [47]
-  .text              ro code  0x1008'8f14          4       0x4  startup_cm7.o [31]
-  .text              ro code  0x1008'8f18          4       0x4  startup_cm7.o [31]
-  .text              ro code  0x1008'8f1c          4       0x4  startup_cm7.o [31]
-  .text              ro code  0x1008'8f20          4       0x4  startup_cm7.o [31]
-  .text              ro code  0x1008'8f24          4       0x4  startup_cm7.o [31]
-  .text              ro code  0x1008'8f28          4       0x4  startup_cm7.o [31]
-  .text              ro code  0x1008'8f2c          4       0x4  startup_cm7.o [31]
-  .text              ro code  0x1008'8f30          4       0x4  startup_cm7.o [31]
-  .text              ro code  0x1008'8f34          4       0x4  startup_cm7.o [31]
-  .text              ro code  0x1008'8f38          4       0x4  startup_cm7.o [31]
-  .text              ro code  0x1008'8f3c          4       0x4  startup_cm7.o [31]
-  .text              ro code  0x1008'8f40          4       0x4  startup_cm7.o [31]
-  .text              ro code  0x1008'8f44          4       0x4  startup_cm7.o [31]
-  .text              ro code  0x1008'8f48          4       0x4  startup_cm7.o [31]
-  .text              ro code  0x1008'8f4c          4       0x4  startup_cm7.o [31]
-  .text              ro code  0x1008'8f50          4       0x2  zf_device_type.o [48]
-  .rodata            const    0x1008'8f52                  0x0  zero_init3.o [52]
-  .rodata            const    0x1008'8f52                  0x0  lz77_init_single.o [52]
-  Initializer bytes  const    0x1008'8f52                 0xcc  <for P2-1>
-                            - 0x1008'901e               0x8f9e
+"P1":                                                   0x9ebb
+  .text              ro code  0x1008'0080          4    0x131e  camera.o [5]
+  .text              ro code  0x1008'139e          2       0x8  abs.o [50]
+  .text              ro code  0x1008'13a6          2      0x7e  lz77_init_single.o [52]
+  .text              ro code  0x1008'1424          4      0x66  ABImemset.o [52]
+  .text              ro code  0x1008'148a          2      0x26  hypot64.o [51]
+  .text              ro code  0x1008'14b0          4     0x208  iar_Hypot64.o [51]
+  .text              ro code  0x1008'16b8          4     0x104  ldexp.o [51]
+  .text              ro code  0x1008'17bc          4      0x88  frexp.o [51]
+  .text              ro code  0x1008'1844          4      0x1e  sqrt.o [51]
+  .text              ro code  0x1008'1862          2       0xa  xsprout.o [50]
+  .text              ro code  0x1008'186c          4     0xeb6  xprintffull_nomb.o [50]
+  .text              ro code  0x1008'2724          4      0x16  strchr.o [52]
+  .text              ro code  0x1008'273c          4      0x40  xfail_s.o [50]
+  .text              ro code  0x1008'277c          4      0x36  strlen.o [52]
+  .text              ro code  0x1008'27b4          4      0x58  memchr.o [52]
+  .text              ro code  0x1008'280c          4      0xa6  ABImemcpy.o [52]
+  .text              ro code  0x1008'28b4          4      0x34  DblCmpLe.o [51]
+  .text              ro code  0x1008'28e8          4      0x34  DblCmpGe.o [51]
+  .text              ro code  0x1008'291c          2       0xe  DblToS32.o [51]
+  .text              ro code  0x1008'292a          2       0xe  S32ToDbl.o [51]
+  .text              ro code  0x1008'2938          2      0x12  DblSub.o [51]
+  .text              ro code  0x1008'294a          2      0x12  DblDiv.o [51]
+  .text              ro code  0x1008'295c          2       0xe  DblToU32.o [51]
+  .text              ro code  0x1008'296a          2       0xe  U32ToDbl.o [51]
+  .text              ro code  0x1008'2978          2      0x12  DblMul.o [51]
+  .text              ro code  0x1008'298c          4     0x230  I64DivMod.o [52]
+  .text              ro code  0x1008'2bbc          2       0x6  abort.o [50]
+  .text              ro code  0x1008'2bc4          4       0x2  I64DivZer.o [52]
+  .text              ro code  0x1008'2bc8          4      0x14  exit.o [53]
+  .text              ro code  0x1008'2bdc          4     0xa4c  zf_device_tft180.o [48]
+  .text              ro code  0x1008'3628          4     0x948  zf_driver_spi.o [49]
+  .text              ro code  0x1008'3f70          4     0x434  zf_common_debug.o [46]
+  .text              ro code  0x1008'43a4          2      0x16  vla_alloc.o [50]
+  .text              ro code  0x1008'43bc          4     0x188  zf_driver_gpio.o [49]
+  .text              ro code  0x1008'4544          4     0x2cc  zf_driver_delay.o [49]
+  .text              ro code  0x1008'4810          4     0x194  cy_gpio.o [14]
+  .text              ro code  0x1008'49a4          4     0x1dc  cy_scb_spi.o [24]
+  .text              ro code  0x1008'4b80          4     0x9a0  zf_driver_uart.o [49]
+  .text              ro code  0x1008'5520          4      0x40  sprintf.o [50]
+  .text              ro code  0x1008'5560          4     0x448  zf_common_fifo.o [46]
+  .text              ro code  0x1008'59a8          4      0xe2  zf_common_interrupt.o [46]
+  .text              ro code  0x1008'5a8c          4     0x13c  heap0.o [50]
+  .text              ro code  0x1008'5bc8          2       0x4  heaptramp0.o [50]
+  .text              ro code  0x1008'5bcc          4     0x1b0  cy_tcpwm_counter.o [43]
+  .text              ro code  0x1008'5d7c          2       0xc  cy_tcpwm.o [43]
+  .text              ro code  0x1008'5d88          4       0x6  ABImemclr4.o [52]
+  .text              ro code  0x1008'5d90          4     0x2e8  cy_scb_uart.o [24]
+  .text              ro code  0x1008'6078          4      0x28  zf_driver_pwm.o [49]
+  .text              ro code  0x1008'60a0          4      0xa8  cy_sysint.o [35]
+  .text              ro code  0x1008'6148          4      0x2c  xgetmemchunk.o [50]
+  .text              ro code  0x1008'6174          4      0x32  ABImemset48.o [52]
+  .text              ro code  0x1008'61a8          4     0x8e8  cy_sysclk.o [33]
+  .text              ro code  0x1008'6a90          4      0x70  strncpy.o [52]
+  .text              ro code  0x1008'6b00          4      0xa8  cy_syslib.o [36]
+  .text              ro code  0x1008'6ba8          2       0x2  cy_syslib.o [36]
+  .text              ro code  0x1008'6bac          4     0x858  zf_device_config_mt9v03x.o [54]
+  .text              ro code  0x1008'7404          4     0x62c  zf_driver_soft_iic.o [49]
+  .text              ro code  0x1008'7a30          4     0x688  main_cm7_0.o [45]
+  .text              ro code  0x1008'80b8          4      0x1c  zf_common_clock.o [46]
+  .text              ro code  0x1008'80d4          4     0x2d0  zf_driver_timer.o [49]
+  .text              ro code  0x1008'83a4          4     0x458  zf_device_mt9v03x.o [48]
+  .text              ro code  0x1008'87fc          4      0x28  printf.o [50]
+  .text              ro code  0x1008'8824          4     0x154  system_tviibh4m_cm7.o [22]
+  .text              ro code  0x1008'8978          4       0x8  startup_cm7.o [31]
+  .text              ro code  0x1008'8980          4       0x6  startup_cm7.o [31]
+  .rodata            const    0x1008'8988          4     0x5f0  zf_common_font.o [46]
+  .rodata            const    0x1008'8f78          4     0x228  zf_common_font.o [46]
+  .text              ro code  0x1008'91a0          4     0x208  startup.o [31]
+  .text              ro code  0x1008'93a8          4     0x198  cy_interrupt_map.o [23]
+  .text              ro code  0x1008'9540          4     0x114  zf_device_gnss.o [48]
+  .text              ro code  0x1008'9654          2      0x2a  strncmp.o [50]
+  .text              ro code  0x1008'9680          4      0xb0  startup_cm7.o [31]
+  .text              ro code  0x1008'9730          4      0x74  cm7_0_isr.o [45]
+  .rodata            const    0x1008'97a4          4      0x5c  cy_sysclk.o [33]
+  .rodata            const    0x1008'9800          4      0x5c  cy_sysclk.o [33]
+  .rodata            const    0x1008'985c          4      0x5c  system_tviibh4m_cm7.o [22]
+  .rodata            const    0x1008'98b8          4      0x50  zf_driver_soft_iic.o [49]
+  .rodata            const    0x1008'9908          4      0x4c  zf_common_fifo.o [46]
+  .rodata            const    0x1008'9954          4      0x4c  zf_device_tft180.o [48]
+  .rodata            const    0x1008'99a0          4      0x4c  zf_driver_uart.o [49]
+  .rodata            const    0x1008'99ec          4      0x48  zf_driver_spi.o [49]
+  .text              ro code  0x1008'9a34          2      0x38  zero_init3.o [52]
+  .rodata            const    0x1008'9a6c          4      0x28  zf_device_mt9v03x.o [48]
+  .text              ro code  0x1008'9a94          4      0x28  data_init.o [52]
+  .text              ro code  0x1008'9abc          4      0x22  fpinit_M.o [51]
+  .iar.init_table    const    0x1008'9ae0          4      0x20  - Linker created -
+  .rodata            const    0x1008'9b00          4      0x20  main_cm7_0.o [45]
+  .text              ro code  0x1008'9b20          4      0x20  startup_cm7.o [31]
+  .text              ro code  0x1008'9b40          2      0x20  putchar.o [50]
+  .text              ro code  0x1008'9b60         16      0x1e  cy_syslib_iar.o [36]
+  .text              ro code  0x1008'9b80          4      0x1e  cmain.o [52]
+  .text              ro code  0x1008'9ba0          4       0x4  startup_cm7.o [31]
+  .text              ro code  0x1008'9ba4          2       0x4  exit.o [50]
+  .text              ro code  0x1008'9ba8          4       0xa  cexit.o [52]
+  .rodata            const    0x1008'9bb4          4      0x1c  zf_common_debug.o [46]
+  .text              ro code  0x1008'9bd0          4      0x1c  startup_cm7.o [31]
+  .text              ro code  0x1008'9bec          4      0x1c  cstartup_M.o [52]
+  .rodata            const    0x1008'9c08          4      0x18  startup.o [31]
+  .rodata            const    0x1008'9c20          4      0x18  system_tviibh4m_cm7.o [22]
+  .rodata            const    0x1008'9c38          4      0x18  zf_common_debug.o [46]
+  .text              ro code  0x1008'9c50          2      0x16  xprout.o [50]
+  .rodata            const    0x1008'9c68          4      0x10  main_cm7_0.o [45]
+  .rodata            const    0x1008'9c78          4      0x10  main_cm7_0.o [45]
+  .rodata            const    0x1008'9c88          4      0x10  main_cm7_0.o [45]
+  .rodata            const    0x1008'9c98          4      0x10  zf_common_debug.o [46]
+  .rodata            const    0x1008'9ca8          4      0x10  zf_common_debug.o [46]
+  .rodata            const    0x1008'9cb8          4       0xc  zf_common_debug.o [46]
+  .rodata            const    0x1008'9cc4          4       0xc  zf_common_debug.o [46]
+  .text              ro code  0x1008'9cd0          2       0xc  cy_syslib.o [36]
+  .rodata            const    0x1008'9cdc          4       0x8  cy_sysclk.o [33]
+  .rodata            const    0x1008'9ce4          4       0x4  cy_interrupt_map.o [23]
+  .rodata            const    0x1008'9ce8          4       0x4  cy_interrupt_map.o [23]
+  .rodata            const    0x1008'9cec          4       0x4  cy_interrupt_map.o [23]
+  .rodata            const    0x1008'9cf0          4       0x4  cy_interrupt_map.o [23]
+  .rodata            const    0x1008'9cf4          4       0x4  cy_interrupt_map.o [23]
+  .rodata            const    0x1008'9cf8          4       0x4  cy_interrupt_map.o [23]
+  .rodata            const    0x1008'9cfc          4       0x4  cy_interrupt_map.o [23]
+  .rodata            const    0x1008'9d00          4       0x4  cy_interrupt_map.o [23]
+  .rodata            const    0x1008'9d04          4       0x4  cy_scb_spi.o [24]
+  .rodata            const    0x1008'9d08          4       0x4  cy_scb_spi.o [24]
+  .rodata            const    0x1008'9d0c          4       0x4  cy_scb_spi.o [24]
+  .rodata            const    0x1008'9d10          4       0x4  cy_scb_spi.o [24]
+  .rodata            const    0x1008'9d14          4       0x4  cy_scb_uart.o [24]
+  .rodata            const    0x1008'9d18          4       0x4  cy_scb_uart.o [24]
+  .rodata            const    0x1008'9d1c          4       0x4  cy_scb_uart.o [24]
+  .rodata            const    0x1008'9d20          4       0x4  cy_scb_uart.o [24]
+  .rodata            const    0x1008'9d24          4       0x4  cy_scb_uart.o [24]
+  .rodata            const    0x1008'9d28          4       0x4  cy_scb_uart.o [24]
+  .rodata            const    0x1008'9d2c          4       0x4  cy_scb_uart.o [24]
+  .rodata            const    0x1008'9d30          4       0x4  cy_scb_uart.o [24]
+  .rodata            const    0x1008'9d34          4       0x4  cy_scb_uart.o [24]
+  .rodata            const    0x1008'9d38          4       0x4  cy_scb_uart.o [24]
+  .rodata            const    0x1008'9d3c          4       0x4  cy_sysint.o [35]
+  .rodata            const    0x1008'9d40          4       0x4  cy_sysint.o [35]
+  .rodata            const    0x1008'9d44          4       0x4  cy_tcpwm_counter.o [43]
+  .rodata            const    0x1008'9d48          4       0x4  cy_tcpwm_counter.o [43]
+  .rodata            const    0x1008'9d4c          4       0x4  cy_tcpwm_counter.o [43]
+  .rodata            const    0x1008'9d50          4       0x4  cy_tcpwm_counter.o [43]
+  .rodata            const    0x1008'9d54          4       0x4  cy_tcpwm_counter.o [43]
+  .text              ro code  0x1008'9d58          4       0x4  startup_cm7.o [31]
+  .text              ro code  0x1008'9d5c          4       0x4  startup_cm7.o [31]
+  .text              ro code  0x1008'9d60          4       0x4  startup_cm7.o [31]
+  .text              ro code  0x1008'9d64          4       0x4  startup_cm7.o [31]
+  .text              ro code  0x1008'9d68          4       0x4  startup_cm7.o [31]
+  .text              ro code  0x1008'9d6c          4       0x4  startup_cm7.o [31]
+  .text              ro code  0x1008'9d70          4       0x4  startup_cm7.o [31]
+  .text              ro code  0x1008'9d74          4       0x4  startup_cm7.o [31]
+  .text              ro code  0x1008'9d78          4       0x4  startup_cm7.o [31]
+  .text              ro code  0x1008'9d7c          4       0x4  startup_cm7.o [31]
+  .text              ro code  0x1008'9d80          4       0x4  startup_cm7.o [31]
+  .text              ro code  0x1008'9d84          4       0x4  startup_cm7.o [31]
+  .text              ro code  0x1008'9d88          4       0x4  startup_cm7.o [31]
+  .text              ro code  0x1008'9d8c          4       0x4  startup_cm7.o [31]
+  .text              ro code  0x1008'9d90          4       0x4  startup_cm7.o [31]
+  .text              ro code  0x1008'9d94          4       0x2  zf_device_type.o [48]
+  .rodata            const    0x1008'9d96                  0x0  zero_init3.o [52]
+  .rodata            const    0x1008'9d96                  0x0  lz77_init_single.o [52]
+  Initializer bytes  const    0x1008'9d96                 0xd0  <for P2-1>
+                            - 0x1008'9e66               0x9de6
 
 Absolute sections, part 1 of 2:                            0x4
   .noinit            uninit   0x2800'6bf0                  0x2  zf_device_mt9v03x.o [48]
@@ -361,104 +361,104 @@ Absolute sections, part 2 of 2:                         0x5820
   .noinit            uninit   0x2802'6024               0x5820  zf_device_mt9v03x.o [48]
                             - 0x2802'b844               0x5820
 
-"P2", part 1 of 3:                                       0x7d4
-  P2-1                        0x2802'b848                0x7d4  <Init block>
+"P2", part 1 of 3:                                       0x7d5
+  P2-1                        0x2802'b848                0x7d5  <Init block>
     .data            inited   0x2802'b848          8      0x48  camera.o [5]
     .data            inited   0x2802'b890          4      0x20  camera.o [5]
     .data            inited   0x2802'b8b0          4      0x20  camera.o [5]
     .data            inited   0x2802'b8d0          4     0x6ec  cy_interrupt_map.o [23]
     .data            inited   0x2802'bfbc          4       0x4  cy_interrupt_map.o [23]
-    .data            inited   0x2802'bfc0          4       0x4  seekfree_assistant.o [47]
-    .data            inited   0x2802'bfc4          4       0x4  seekfree_assistant.o [47]
-    .data            inited   0x2802'bfc8          4       0x4  zf_device_type.o [48]
-    .data            inited   0x2802'bfcc          4       0x4  zf_device_type.o [48]
-    .data            inited   0x2802'bfd0          4      0x10  zf_driver_spi.o [49]
-    .data            inited   0x2802'bfe0          4      0x1c  zf_driver_uart.o [49]
-    .data            inited   0x2802'bffc          4      0x1c  zf_driver_uart.o [49]
+    .data            inited   0x2802'bfc0          4       0x4  zf_device_type.o [48]
+    .data            inited   0x2802'bfc4          4       0x4  zf_device_type.o [48]
+    .data            inited   0x2802'bfc8          4      0x10  zf_driver_spi.o [49]
+    .data            inited   0x2802'bfd8          4      0x1c  zf_driver_uart.o [49]
+    .data            inited   0x2802'bff4          4      0x1c  zf_driver_uart.o [49]
+    .data            inited   0x2802'c010          2       0x2  zf_device_tft180.o [48]
+    .data            inited   0x2802'c012          2       0x2  zf_device_tft180.o [48]
+    .data            inited   0x2802'c014          2       0x2  zf_device_tft180.o [48]
+    .data            inited   0x2802'c016          2       0x2  zf_device_tft180.o [48]
     .data            inited   0x2802'c018          2       0x2  zf_driver_delay.o [49]
     .data            inited   0x2802'c01a                  0x1  zf_common_debug.o [46]
-    .data            inited   0x2802'c01b                  0x1  zf_driver_delay.o [49]
-                            - 0x2802'c01c                0x7d4
+    .data            inited   0x2802'c01b                  0x1  zf_device_tft180.o [48]
+    .data            inited   0x2802'c01c                  0x1  zf_driver_delay.o [49]
+                            - 0x2802'c01d                0x7d5
 
-"P2", part 2 of 3:                                    0x1'0e6c
-  .bss               zero     0x2802'c01c          4    0x5820  camera.o [5]
-  .bss               zero     0x2803'183c          4    0x5820  camera.o [5]
-  .bss               zero     0x2803'705c          4    0x5820  zf_device_mt9v03x.o [48]
-  .bss               zero     0x2803'c87c          4     0x188  zf_driver_uart.o [49]
-  .bss               zero     0x2803'ca04          4      0x94  zf_device_wifi_uart.o [48]
-  .bss               zero     0x2803'ca98          4      0x80  zf_device_gnss.o [48]
-  .bss               zero     0x2803'cb18          4      0x80  zf_device_gnss.o [48]
-  .bss               zero     0x2803'cb98          4      0x80  zf_device_gnss.o [48]
-  .bss               zero     0x2803'cc18          4      0x70  cy_syslib.o [36]
-  .bss               zero     0x2803'cc88          4      0x4c  seekfree_assistant.o [47]
-  .bss               zero     0x2803'ccd4          4      0x40  zf_common_debug.o [46]
-  .bss               zero     0x2803'cd14          4      0x18  cy_sysclk.o [33]
-  .bss               zero     0x2803'cd2c          4      0x18  cy_syslib.o [36]
-  .bss               zero     0x2803'cd44          4      0x18  zf_common_debug.o [46]
-  .bss               zero     0x2803'cd5c          4      0x18  zf_device_ble6a20.o [48]
-  .bss               zero     0x2803'cd74          4      0x18  zf_device_gnss.o [48]
-  .bss               zero     0x2803'cd8c          4      0x18  zf_device_wifi_spi.o [48]
-  .bss               zero     0x2803'cda4          4      0x18  zf_device_wifi_uart.o [48]
-  .bss               zero     0x2803'cdbc          4      0x18  zf_device_wireless_uart.o [48]
-  .bss               zero     0x2803'cdd4          4      0x14  zf_common_debug.o [46]
-  .bss               zero     0x2803'cde8          4      0x10  zf_device_config_mt9v03x.o [54]
-  .bss               zero     0x2803'cdf8          4       0x4  cy_syslib.o [36]
-  .bss               zero     0x2803'ce00          8       0x8  main_cm7_0.o [45]
-  .bss               zero     0x2803'ce08          8       0x8  main_cm7_0.o [45]
-  .bss               zero     0x2803'ce10          8       0x8  main_cm7_0.o [45]
-  .bss               zero     0x2803'ce18          8       0x8  main_cm7_0.o [45]
-  .bss               zero     0x2803'ce20          4       0x8  seekfree_assistant.o [47]
-  .bss               zero     0x2803'ce28          4       0x8  seekfree_assistant.o [47]
-  .bss               zero     0x2803'ce30          4       0x8  zf_driver_uart.o [49]
-  .bss               zero     0x2803'ce38          4       0x8  zf_driver_uart.o [49]
-  .bss               zero     0x2803'ce40          4       0x4  system_tviibh4m_cm7.o [22]
-  .bss               zero     0x2803'ce44          4       0x4  system_tviibh4m_cm7.o [22]
-  .bss               zero     0x2803'ce48          4       0x4  system_tviibh4m_cm7.o [22]
-  .bss               zero     0x2803'ce4c          4       0x4  system_tviibh4m_cm7.o [22]
-  .bss               zero     0x2803'ce50          4       0x4  system_tviibh4m_cm7.o [22]
-  .bss               zero     0x2803'ce54          4       0x4  zf_common_clock.o [46]
-  .bss               zero     0x2803'ce58          4       0x4  zf_common_interrupt.o [46]
-  .bss               zero     0x2803'ce5c          4       0x4  zf_driver_spi.o [49]
-  .bss               zero     0x2803'ce60          4       0x4  zf_driver_timer.o [49]
-  .bss               zero     0x2803'ce64          4       0x4  zf_device_config_mt9v03x.o [54]
-  .bss               zero     0x2803'ce68          4       0x4  zf_device_config_mt9v03x.o [54]
-  .bss               zero     0x2803'ce6c          4       0x4  zf_device_config_mt9v03x.o [54]
-  .bss               zero     0x2803'ce70          4       0x4  zf_device_config_mt9v03x.o [54]
-  .bss               zero     0x2803'ce74          4       0x4  zf_device_config_mt9v03x.o [54]
-  .bss               zero     0x2803'ce78          4       0x4  xfail_s.o [50]
-  .bss               zero     0x2803'ce7c                  0x1  cy_sysclk.o [33]
-  .bss               zero     0x2803'ce7d                  0x1  zf_common_debug.o [46]
-  .bss               zero     0x2803'ce7e                  0x1  zf_common_debug.o [46]
-  .bss               zero     0x2803'ce7f                  0x1  zf_common_debug.o [46]
-  .bss               zero     0x2803'ce80                  0x1  zf_device_gnss.o [48]
-  .bss               zero     0x2803'ce81                  0x1  zf_device_gnss.o [48]
-  .bss               zero     0x2803'ce82                  0x1  zf_device_gnss.o [48]
-  .bss               zero     0x2803'ce83                  0x1  zf_device_gnss.o [48]
-  .bss               zero     0x2803'ce84                  0x1  zf_device_gnss.o [48]
-  .bss               zero     0x2803'ce85                  0x1  zf_device_mt9v03x.o [48]
-  .bss               zero     0x2803'ce86                  0x1  zf_device_mt9v03x.o [48]
-  .bss               zero     0x2803'ce87                  0x1  zf_device_wifi_spi.o [48]
-                            - 0x2803'ce88             0x1'0e6c
+"P2", part 2 of 3:                                    0x1'0d24
+  .bss               zero     0x2802'c020          4    0x5820  camera.o [5]
+  .bss               zero     0x2803'1840          4    0x5820  camera.o [5]
+  .bss               zero     0x2803'7060          4    0x5820  zf_device_mt9v03x.o [48]
+  .bss               zero     0x2803'c880          4     0x188  zf_driver_uart.o [49]
+  .bss               zero     0x2803'ca08          4      0x80  zf_device_gnss.o [48]
+  .bss               zero     0x2803'ca88          4      0x80  zf_device_gnss.o [48]
+  .bss               zero     0x2803'cb08          4      0x80  zf_device_gnss.o [48]
+  .bss               zero     0x2803'cb88          4      0x70  cy_syslib.o [36]
+  .bss               zero     0x2803'cbf8          4      0x40  zf_common_debug.o [46]
+  .bss               zero     0x2803'cc38          4      0x18  cy_sysclk.o [33]
+  .bss               zero     0x2803'cc50          4      0x18  cy_syslib.o [36]
+  .bss               zero     0x2803'cc68          4      0x18  zf_common_debug.o [46]
+  .bss               zero     0x2803'cc80          4      0x18  zf_device_gnss.o [48]
+  .bss               zero     0x2803'cc98          4      0x14  zf_common_debug.o [46]
+  .bss               zero     0x2803'ccac          4      0x10  zf_device_config_mt9v03x.o [54]
+  .bss               zero     0x2803'ccbc          4       0x4  cy_syslib.o [36]
+  .bss               zero     0x2803'ccc0          8       0x8  main_cm7_0.o [45]
+  .bss               zero     0x2803'ccc8          8       0x8  main_cm7_0.o [45]
+  .bss               zero     0x2803'ccd0          8       0x8  main_cm7_0.o [45]
+  .bss               zero     0x2803'ccd8          8       0x8  main_cm7_0.o [45]
+  .bss               zero     0x2803'cce0          4       0x8  zf_driver_uart.o [49]
+  .bss               zero     0x2803'cce8          4       0x8  zf_driver_uart.o [49]
+  .bss               zero     0x2803'ccf0          4       0x8  heap0.o [50]
+  .bss               zero     0x2803'ccf8          4       0x4  system_tviibh4m_cm7.o [22]
+  .bss               zero     0x2803'ccfc          4       0x4  system_tviibh4m_cm7.o [22]
+  .bss               zero     0x2803'cd00          4       0x4  system_tviibh4m_cm7.o [22]
+  .bss               zero     0x2803'cd04          4       0x4  system_tviibh4m_cm7.o [22]
+  .bss               zero     0x2803'cd08          4       0x4  system_tviibh4m_cm7.o [22]
+  .bss               zero     0x2803'cd0c          4       0x4  zf_common_clock.o [46]
+  .bss               zero     0x2803'cd10          4       0x4  zf_common_interrupt.o [46]
+  .bss               zero     0x2803'cd14          4       0x4  zf_driver_spi.o [49]
+  .bss               zero     0x2803'cd18          4       0x4  zf_driver_timer.o [49]
+  .bss               zero     0x2803'cd1c          4       0x4  zf_device_config_mt9v03x.o [54]
+  .bss               zero     0x2803'cd20          4       0x4  zf_device_config_mt9v03x.o [54]
+  .bss               zero     0x2803'cd24          4       0x4  zf_device_config_mt9v03x.o [54]
+  .bss               zero     0x2803'cd28          4       0x4  zf_device_config_mt9v03x.o [54]
+  .bss               zero     0x2803'cd2c          4       0x4  zf_device_config_mt9v03x.o [54]
+  .bss               zero     0x2803'cd30          4       0x4  xgetmemchunk.o [50]
+  .bss               zero     0x2803'cd34          4       0x4  xfail_s.o [50]
+  .bss               zero     0x2803'cd38                  0x1  cy_sysclk.o [33]
+  .bss               zero     0x2803'cd39                  0x1  zf_common_debug.o [46]
+  .bss               zero     0x2803'cd3a                  0x1  zf_common_debug.o [46]
+  .bss               zero     0x2803'cd3b                  0x1  zf_common_debug.o [46]
+  .bss               zero     0x2803'cd3c                  0x1  zf_device_gnss.o [48]
+  .bss               zero     0x2803'cd3d                  0x1  zf_device_gnss.o [48]
+  .bss               zero     0x2803'cd3e                  0x1  zf_device_gnss.o [48]
+  .bss               zero     0x2803'cd3f                  0x1  zf_device_gnss.o [48]
+  .bss               zero     0x2803'cd40                  0x1  zf_device_gnss.o [48]
+  .bss               zero     0x2803'cd41                  0x1  zf_device_mt9v03x.o [48]
+  .bss               zero     0x2803'cd42                  0x1  zf_device_mt9v03x.o [48]
+  .bss               zero     0x2803'cd43                  0x1  zf_device_tft180.o [48]
+                            - 0x2803'cd44             0x1'0d24
 
 "P2", part 3 of 3:                                        0x80
-  .intvec_ram        uninit   0x2803'cf00        128      0x80  startup_cm7.o [31]
-                            - 0x2803'cf80                 0x80
+  .intvec_ram        uninit   0x2803'cd80        128      0x80  startup_cm7.o [31]
+                            - 0x2803'ce00                 0x80
 
-"A1":                                                   0x2000
-  HEAP_STACK                  0x2807'e000               0x2000  <Block>
+"A1":                                                   0x2400
+  HEAP_STACK                  0x2807'dc00               0x2400  <Block>
+    HEAP                      0x2807'dc00          8     0x400  <Block>
+      HEAP           uninit   0x2807'dc00                0x400  <Block tail>
     CSTACK                    0x2807'e000          8    0x2000  <Block>
       CSTACK         uninit   0x2807'e000               0x2000  <Block tail>
-                            - 0x2808'0000               0x2000
+                            - 0x2808'0000               0x2400
 
 Unused ranges:
 
          From           To       Size
          ----           --       ----
-  0x1008'90f1  0x1027'ffff  0x1f'6f0f
+  0x1008'9f3b  0x1027'ffff  0x1f'60c5
   0x2802'0000  0x2802'6023     0x6024
   0x2802'b844  0x2802'b847        0x4
-  0x2803'ce88  0x2803'ceff       0x78
-  0x2803'cf80  0x2807'dfff   0x4'1080
+  0x2802'c01d  0x2802'c01f        0x3
+  0x2803'cd44  0x2803'cd7f       0x3c
+  0x2803'ce00  0x2807'dbff   0x4'0e00
 
 
 *******************************************************************************
@@ -468,14 +468,14 @@ Unused ranges:
           Address      Size
           -------      ----
 Zero (__iar_zero_init3)
-    1 destination range, total size 0x1'0e6c:
-          0x2802'c01c  0x1'0e6c
+    1 destination range, total size 0x1'0d24:
+          0x2802'c020  0x1'0d24
 
 Copy/lz77 (__iar_lz77_init_single3)
-    1 source range, total size 0xcc (10% of destination):
-          0x1008'8f52      0xcc
-    1 destination range, total size 0x7d4:
-          0x2802'b848     0x7d4
+    1 source range, total size 0xd0 (10% of destination):
+          0x1008'9d96      0xd0
+    1 destination range, total size 0x7d5:
+          0x2802'b848     0x7d5
 
 
 
@@ -483,312 +483,313 @@ Copy/lz77 (__iar_lz77_init_single3)
 *** MODULE SUMMARY
 ***
 
-    Module                          ro code  ro data  rw data  rw data
-                                                                (abs)
-    ------                          -------  -------  -------  -------
+    Module                      ro code  ro data  rw data  rw data
+                                                            (abs)
+    ------                      -------  -------  -------  -------
 command line/config:
-    ------------------------------------------------------------------
+    --------------------------------------------------------------
     Total:
 
 C:\Users\chenqi\Desktop\camera_v1.0\project\iar\Debug_m7_0\Obj\adc_11722776235721520015.dir: [1]
-    ------------------------------------------------------------------
+    --------------------------------------------------------------
     Total:
 
 C:\Users\chenqi\Desktop\camera_v1.0\project\iar\Debug_m7_0\Obj\audioss_1346650047966882938.dir: [2]
-    ------------------------------------------------------------------
+    --------------------------------------------------------------
     Total:
 
 C:\Users\chenqi\Desktop\camera_v1.0\project\iar\Debug_m7_0\Obj\button_4990804375159372270.dir: [3]
-    ------------------------------------------------------------------
+    --------------------------------------------------------------
     Total:
 
 C:\Users\chenqi\Desktop\camera_v1.0\project\iar\Debug_m7_0\Obj\canfd_1800690984773873875.dir: [4]
-    ------------------------------------------------------------------
+    --------------------------------------------------------------
     Total:
 
 C:\Users\chenqi\Desktop\camera_v1.0\project\iar\Debug_m7_0\Obj\code_17896468042025673432.dir: [5]
-    camera.o                          5'852       13   45'256
-    ------------------------------------------------------------------
-    Total:                            5'852       13   45'256
+    camera.o                      4'894       14   45'256
+    --------------------------------------------------------------
+    Total:                        4'894       14   45'256
 
 C:\Users\chenqi\Desktop\camera_v1.0\project\iar\Debug_m7_0\Obj\cpu_15938736945165268644.dir: [6]
-    ------------------------------------------------------------------
+    --------------------------------------------------------------
     Total:
 
 C:\Users\chenqi\Desktop\camera_v1.0\project\iar\Debug_m7_0\Obj\crypto_1190170608956581615.dir: [7]
-    ------------------------------------------------------------------
+    --------------------------------------------------------------
     Total:
 
 C:\Users\chenqi\Desktop\camera_v1.0\project\iar\Debug_m7_0\Obj\dma_12106025507578611576.dir: [8]
-    ------------------------------------------------------------------
+    --------------------------------------------------------------
     Total:
 
 C:\Users\chenqi\Desktop\camera_v1.0\project\iar\Debug_m7_0\Obj\eth_phy_18133017486186456677.dir: [9]
-    ------------------------------------------------------------------
+    --------------------------------------------------------------
     Total:
 
 C:\Users\chenqi\Desktop\camera_v1.0\project\iar\Debug_m7_0\Obj\ethernet_6029839089178797009.dir: [10]
-    ------------------------------------------------------------------
+    --------------------------------------------------------------
     Total:
 
 C:\Users\chenqi\Desktop\camera_v1.0\project\iar\Debug_m7_0\Obj\evtgen_3404189088603873129.dir: [11]
-    ------------------------------------------------------------------
+    --------------------------------------------------------------
     Total:
 
 C:\Users\chenqi\Desktop\camera_v1.0\project\iar\Debug_m7_0\Obj\flash_8529866181315662935.dir: [12]
-    ------------------------------------------------------------------
+    --------------------------------------------------------------
     Total:
 
 C:\Users\chenqi\Desktop\camera_v1.0\project\iar\Debug_m7_0\Obj\flash_864493325053435817.dir: [13]
-    ------------------------------------------------------------------
+    --------------------------------------------------------------
     Total:
 
 C:\Users\chenqi\Desktop\camera_v1.0\project\iar\Debug_m7_0\Obj\gpio_3999404635324069351.dir: [14]
-    cy_gpio.o                           404
-    ------------------------------------------------------------------
-    Total:                              404
+    cy_gpio.o                       404
+    --------------------------------------------------------------
+    Total:                          404
 
 C:\Users\chenqi\Desktop\camera_v1.0\project\iar\Debug_m7_0\Obj\ipc_10145506163450686023.dir: [15]
-    ------------------------------------------------------------------
+    --------------------------------------------------------------
     Total:
 
 C:\Users\chenqi\Desktop\camera_v1.0\project\iar\Debug_m7_0\Obj\lin_18429031207028094880.dir: [16]
-    ------------------------------------------------------------------
+    --------------------------------------------------------------
     Total:
 
 C:\Users\chenqi\Desktop\camera_v1.0\project\iar\Debug_m7_0\Obj\lvd_6353935867039560245.dir: [17]
-    ------------------------------------------------------------------
+    --------------------------------------------------------------
     Total:
 
 C:\Users\chenqi\Desktop\camera_v1.0\project\iar\Debug_m7_0\Obj\mcwdt_4052485907822033969.dir: [18]
-    ------------------------------------------------------------------
+    --------------------------------------------------------------
     Total:
 
 C:\Users\chenqi\Desktop\camera_v1.0\project\iar\Debug_m7_0\Obj\mpu_5663187252346826382.dir: [19]
-    ------------------------------------------------------------------
+    --------------------------------------------------------------
     Total:
 
 C:\Users\chenqi\Desktop\camera_v1.0\project\iar\Debug_m7_0\Obj\power_14453085144426420577.dir: [20]
-    ------------------------------------------------------------------
+    --------------------------------------------------------------
     Total:
 
 C:\Users\chenqi\Desktop\camera_v1.0\project\iar\Debug_m7_0\Obj\prot_10722960861768657883.dir: [21]
-    ------------------------------------------------------------------
+    --------------------------------------------------------------
     Total:
 
 C:\Users\chenqi\Desktop\camera_v1.0\project\iar\Debug_m7_0\Obj\rev_b_4986922561640112550.dir: [22]
-    system_tviibh4m_cm7.o               340      116       20
-    ------------------------------------------------------------------
-    Total:                              340      116       20
+    system_tviibh4m_cm7.o           340      116       20
+    --------------------------------------------------------------
+    Total:                          340      116       20
 
 C:\Users\chenqi\Desktop\camera_v1.0\project\iar\Debug_m7_0\Obj\rev_b_6162237342861132223.dir: [23]
-    cy_interrupt_map.o                  408      213    1'776
-    ------------------------------------------------------------------
-    Total:                              408      213    1'776
+    cy_interrupt_map.o              408      216    1'776
+    --------------------------------------------------------------
+    Total:                          408      216    1'776
 
 C:\Users\chenqi\Desktop\camera_v1.0\project\iar\Debug_m7_0\Obj\scb_15490842639181808494.dir: [24]
-    cy_scb_uart.o                       744       40
-    ------------------------------------------------------------------
-    Total:                              744       40
+    cy_scb_spi.o                    476       16
+    cy_scb_uart.o                   744       40
+    --------------------------------------------------------------
+    Total:                        1'220       56
 
 C:\Users\chenqi\Desktop\camera_v1.0\project\iar\Debug_m7_0\Obj\sd_host_2982766354293506895.dir: [25]
-    ------------------------------------------------------------------
+    --------------------------------------------------------------
     Total:
 
 C:\Users\chenqi\Desktop\camera_v1.0\project\iar\Debug_m7_0\Obj\semihosting_143864889731838620.dir: [26]
-    ------------------------------------------------------------------
+    --------------------------------------------------------------
     Total:
 
 C:\Users\chenqi\Desktop\camera_v1.0\project\iar\Debug_m7_0\Obj\smartio_5451710003740070188.dir: [27]
-    ------------------------------------------------------------------
+    --------------------------------------------------------------
     Total:
 
 C:\Users\chenqi\Desktop\camera_v1.0\project\iar\Debug_m7_0\Obj\smif_427648126384146252.dir: [28]
-    ------------------------------------------------------------------
+    --------------------------------------------------------------
     Total:
 
 C:\Users\chenqi\Desktop\camera_v1.0\project\iar\Debug_m7_0\Obj\smif_mem_6470536964353725183.dir: [29]
-    ------------------------------------------------------------------
+    --------------------------------------------------------------
     Total:
 
 C:\Users\chenqi\Desktop\camera_v1.0\project\iar\Debug_m7_0\Obj\srom_13018798572330080582.dir: [30]
-    ------------------------------------------------------------------
+    --------------------------------------------------------------
     Total:
 
 C:\Users\chenqi\Desktop\camera_v1.0\project\iar\Debug_m7_0\Obj\startup_479057977785470282.dir: [31]
-    startup.o                           520       24
-    startup_cm7.o                       442               128
-    ------------------------------------------------------------------
-    Total:                              962       24      128
+    startup.o                       520       24
+    startup_cm7.o                   442               128
+    --------------------------------------------------------------
+    Total:                          962       24      128
 
 C:\Users\chenqi\Desktop\camera_v1.0\project\iar\Debug_m7_0\Obj\sw_timer_4215635015939382130.dir: [32]
-    ------------------------------------------------------------------
+    --------------------------------------------------------------
     Total:
 
 C:\Users\chenqi\Desktop\camera_v1.0\project\iar\Debug_m7_0\Obj\sysclk_16149231235676103872.dir: [33]
-    cy_sysclk.o                       2'280      192       25
-    ------------------------------------------------------------------
-    Total:                            2'280      192       25
+    cy_sysclk.o                   2'280      192       25
+    --------------------------------------------------------------
+    Total:                        2'280      192       25
 
 C:\Users\chenqi\Desktop\camera_v1.0\project\iar\Debug_m7_0\Obj\sysflt_12293435975120599261.dir: [34]
-    ------------------------------------------------------------------
+    --------------------------------------------------------------
     Total:
 
 C:\Users\chenqi\Desktop\camera_v1.0\project\iar\Debug_m7_0\Obj\sysint_7435970359207984181.dir: [35]
-    cy_sysint.o                         168        8
-    ------------------------------------------------------------------
-    Total:                              168        8
+    cy_sysint.o                     168        8
+    --------------------------------------------------------------
+    Total:                          168        8
 
 C:\Users\chenqi\Desktop\camera_v1.0\project\iar\Debug_m7_0\Obj\syslib_16330585751512546975.dir: [36]
-    cy_syslib.o                         182               140
-    cy_syslib_iar.o                      30
-    ------------------------------------------------------------------
-    Total:                              212               140
+    cy_syslib.o                     182               140
+    cy_syslib_iar.o                  30
+    --------------------------------------------------------------
+    Total:                          212               140
 
 C:\Users\chenqi\Desktop\camera_v1.0\project\iar\Debug_m7_0\Obj\syspm_10887939769544754770.dir: [37]
-    ------------------------------------------------------------------
+    --------------------------------------------------------------
     Total:
 
 C:\Users\chenqi\Desktop\camera_v1.0\project\iar\Debug_m7_0\Obj\sysreghc_17676636058511625587.dir: [38]
-    ------------------------------------------------------------------
+    --------------------------------------------------------------
     Total:
 
 C:\Users\chenqi\Desktop\camera_v1.0\project\iar\Debug_m7_0\Obj\sysreset_14586141425677365288.dir: [39]
-    ------------------------------------------------------------------
+    --------------------------------------------------------------
     Total:
 
 C:\Users\chenqi\Desktop\camera_v1.0\project\iar\Debug_m7_0\Obj\sysrtc_10747768817563771611.dir: [40]
-    ------------------------------------------------------------------
+    --------------------------------------------------------------
     Total:
 
 C:\Users\chenqi\Desktop\camera_v1.0\project\iar\Debug_m7_0\Obj\systick_16016591671695740695.dir: [41]
-    ------------------------------------------------------------------
+    --------------------------------------------------------------
     Total:
 
 C:\Users\chenqi\Desktop\camera_v1.0\project\iar\Debug_m7_0\Obj\syswdt_9118657615806274156.dir: [42]
-    ------------------------------------------------------------------
+    --------------------------------------------------------------
     Total:
 
 C:\Users\chenqi\Desktop\camera_v1.0\project\iar\Debug_m7_0\Obj\tcpwm_422923530147891246.dir: [43]
-    cy_tcpwm.o                           12
-    cy_tcpwm_counter.o                  432       20
-    ------------------------------------------------------------------
-    Total:                              444       20
+    cy_tcpwm.o                       12
+    cy_tcpwm_counter.o              432       20
+    --------------------------------------------------------------
+    Total:                          444       20
 
 C:\Users\chenqi\Desktop\camera_v1.0\project\iar\Debug_m7_0\Obj\trigmux_9729677290734583340.dir: [44]
-    ------------------------------------------------------------------
+    --------------------------------------------------------------
     Total:
 
 C:\Users\chenqi\Desktop\camera_v1.0\project\iar\Debug_m7_0\Obj\user_8514941877209965082.dir: [45]
-    cm7_0_isr.o                         116
-    main_cm7_0.o                      1'200                32
-    ------------------------------------------------------------------
-    Total:                            1'316                32
+    cm7_0_isr.o                     116
+    main_cm7_0.o                  1'672       80       32
+    --------------------------------------------------------------
+    Total:                        1'788       80       32
 
 C:\Users\chenqi\Desktop\camera_v1.0\project\iar\Debug_m7_0\Obj\zf_common_1201165462030747823.dir: [46]
-    zf_common_clock.o                    28                 4
-    zf_common_debug.o                 1'092      108      112
-    zf_common_fifo.o                  1'552       76
-    zf_common_function.o                140       80
-    zf_common_interrupt.o               226                 4
-    ------------------------------------------------------------------
-    Total:                            3'038      264      120
+    zf_common_clock.o                28                 4
+    zf_common_debug.o             1'076      108      112
+    zf_common_fifo.o              1'096       76
+    zf_common_font.o                       2'072
+    zf_common_interrupt.o           226                 4
+    --------------------------------------------------------------
+    Total:                        2'426    2'256      120
 
 C:\Users\chenqi\Desktop\camera_v1.0\project\iar\Debug_m7_0\Obj\zf_components_14936052685886095442.dir: [47]
-    seekfree_assistant.o                364       85      100
-    seekfree_assistant_interface.o      156
-    ------------------------------------------------------------------
-    Total:                              520       85      100
+    --------------------------------------------------------------
+    Total:
 
 C:\Users\chenqi\Desktop\camera_v1.0\project\iar\Debug_m7_0\Obj\zf_device_6570275422786408770.dir: [48]
-    zf_device_ble6a20.o                 152       76       24
-    zf_device_gnss.o                    276               413
-    zf_device_mt9v03x.o               1'112       40   22'562   22'564
-    zf_device_type.o                      2        1        8
-    zf_device_wifi_spi.o                576       80       25
-    zf_device_wifi_uart.o               460      124      172
-    zf_device_wireless_uart.o           152       84       24
-    ------------------------------------------------------------------
-    Total:                            2'730      405   23'228   22'564
+    zf_device_gnss.o                276               413
+    zf_device_mt9v03x.o           1'112       40   22'562   22'564
+    zf_device_tft180.o            2'636       77       10
+    zf_device_type.o                  2        1        8
+    --------------------------------------------------------------
+    Total:                        4'026      118   22'993   22'564
 
 C:\Users\chenqi\Desktop\camera_v1.0\project\iar\Debug_m7_0\Obj\zf_driver_11922370083829174090.dir: [49]
-    zf_driver_delay.o                   820        1        3
-    zf_driver_gpio.o                    392
-    zf_driver_pwm.o                      40
-    zf_driver_soft_iic.o              1'580       80
-    zf_driver_spi.o                     896        1       20
-    zf_driver_timer.o                   720                 4
-    zf_driver_uart.o                  2'464       82      464
-    ------------------------------------------------------------------
-    Total:                            6'912      164      491
+    zf_driver_delay.o               716        1        3
+    zf_driver_gpio.o                392
+    zf_driver_pwm.o                  40
+    zf_driver_soft_iic.o          1'580       80
+    zf_driver_spi.o               2'376       73       20
+    zf_driver_timer.o               720                 4
+    zf_driver_uart.o              2'464       82      464
+    --------------------------------------------------------------
+    Total:                        8'288      236      491
 
 dl7M_tln.a: [50]
-    abort.o                               6
-    abs.o                                 8
-    exit.o                                4
-    sprintf.o                            64
-    strncmp.o                            42
-    strstr.o                             44
-    xfail_s.o                            64                 4
-    xprintffull_nomb.o                3'766
-    xsprout.o                            10
-    ------------------------------------------------------------------
-    Total:                            4'008                 4
+    abort.o                           6
+    abs.o                             8
+    exit.o                            4
+    heap0.o                         316                 8
+    heaptramp0.o                      4
+    printf.o                         40
+    putchar.o                        32
+    sprintf.o                        64
+    strncmp.o                        42
+    vla_alloc.o                      22
+    xfail_s.o                        64                 4
+    xgetmemchunk.o                   44                 4
+    xprintffull_nomb.o            3'766
+    xprout.o                         22
+    xsprout.o                        10
+    --------------------------------------------------------------
+    Total:                        4'444                16
 
 m7M_tlv.a: [51]
-    DblCmpGe.o                           52
-    DblCmpLe.o                           52
-    DblDiv.o                             18
-    DblMul.o                             18
-    DblSub.o                             18
-    DblToS32.o                           14
-    DblToU32.o                           14
-    S32ToDbl.o                           14
-    U32ToDbl.o                           14
-    fpinit_M.o                           34
-    frexp.o                             136
-    hypot64.o                            38
-    iar_Hypot64.o                       520
-    ldexp.o                             260
-    round.o                              98
-    sqrt.o                               30
-    ------------------------------------------------------------------
-    Total:                            1'330
+    DblCmpGe.o                       52
+    DblCmpLe.o                       52
+    DblDiv.o                         18
+    DblMul.o                         18
+    DblSub.o                         18
+    DblToS32.o                       14
+    DblToU32.o                       14
+    S32ToDbl.o                       14
+    U32ToDbl.o                       14
+    fpinit_M.o                       34
+    frexp.o                         136
+    hypot64.o                        38
+    iar_Hypot64.o                   520
+    ldexp.o                         260
+    sqrt.o                           30
+    --------------------------------------------------------------
+    Total:                        1'232
 
 rt7M_tl.a: [52]
-    ABImemclr4.o                          6
-    ABImemcpy.o                         166
-    ABImemset.o                         102
-    ABImemset48.o                        50
-    I64DivMod.o                         560
-    I64DivZer.o                           2
-    cexit.o                              10
-    cmain.o                              30
-    cstartup_M.o                         28
-    data_init.o                          40
-    lz77_init_single.o                  126
-    memchr.o                             88
-    strchr.o                             22
-    strlen.o                             54
-    strncpy.o                           112
-    zero_init3.o                         56
-    ------------------------------------------------------------------
-    Total:                            1'452
+    ABImemclr4.o                      6
+    ABImemcpy.o                     166
+    ABImemset.o                     102
+    ABImemset48.o                    50
+    I64DivMod.o                     560
+    I64DivZer.o                       2
+    cexit.o                          10
+    cmain.o                          30
+    cstartup_M.o                     28
+    data_init.o                      40
+    lz77_init_single.o              126
+    memchr.o                         88
+    strchr.o                         22
+    strlen.o                         54
+    strncpy.o                       112
+    zero_init3.o                     56
+    --------------------------------------------------------------
+    Total:                        1'452
 
 shb_l.a: [53]
-    exit.o                               20
-    ------------------------------------------------------------------
-    Total:                               20
+    exit.o                           20
+    --------------------------------------------------------------
+    Total:                           20
 
 zf_device_config.a: [54]
-    zf_device_config_mt9v03x.o        2'136                36
-    ------------------------------------------------------------------
-    Total:                            2'136                36
+    zf_device_config_mt9v03x.o    2'136                36
+    --------------------------------------------------------------
+    Total:                        2'136                36
 
-    Gaps                                 38        4        4
-    Linker created                                32    8'192
-----------------------------------------------------------------------
-    Grand Total:                     35'314    1'580   79'552   22'564
+    Gaps                             30        8
+    Linker created                            32    9'216
+------------------------------------------------------------------
+    Grand Total:                 37'174    3'376   80'249   22'564
 
 
 *******************************************************************************
@@ -797,266 +798,286 @@ zf_device_config.a: [54]
 
 Entry                       Address    Size  Type      Object
 -----                       -------    ----  ----      ------
-.iar.init_table$$Base   0x1008'8cf8           --   Gb  - Linker created -
-.iar.init_table$$Limit  0x1008'8d18           --   Gb  - Linker created -
-?main                   0x1008'8d61          Code  Gb  cmain.o [52]
-BusFault_Handler        0x1008'8f1d          Code  Wk  startup_cm7.o [31]
+.iar.init_table$$Base   0x1008'9ae0           --   Gb  - Linker created -
+.iar.init_table$$Limit  0x1008'9b00           --   Gb  - Linker created -
+?main                   0x1008'9b81          Code  Gb  cmain.o [52]
+Aldata                  0x2803'ccf0     0x8  Data  Lc  heap0.o [50]
+BusFault_Handler        0x1008'9d61          Code  Wk  startup_cm7.o [31]
 CSTACK$$Base            0x2807'e000           --   Gb  - Linker created -
 CSTACK$$Limit           0x2808'0000           --   Gb  - Linker created -
-CopyVectorTable         0x1008'8057    0x34  Code  Lc  startup.o [31]
-CpuUserInt0_Handler     0x1008'835f    0x26  Code  Gb  cy_interrupt_map.o [23]
-CpuUserInt10_Handler    0x1008'8f39          Code  Wk  startup_cm7.o [31]
-CpuUserInt11_Handler    0x1008'8f3d          Code  Wk  startup_cm7.o [31]
-CpuUserInt12_Handler    0x1008'8f41          Code  Wk  startup_cm7.o [31]
-CpuUserInt13_Handler    0x1008'8f45          Code  Wk  startup_cm7.o [31]
-CpuUserInt14_Handler    0x1008'8f49          Code  Wk  startup_cm7.o [31]
-CpuUserInt15_Handler    0x1008'8f4d          Code  Wk  startup_cm7.o [31]
-CpuUserInt1_Handler     0x1008'8385    0x26  Code  Gb  cy_interrupt_map.o [23]
-CpuUserInt2_Handler     0x1008'83ab    0x26  Code  Gb  cy_interrupt_map.o [23]
-CpuUserInt3_Handler     0x1008'83d1    0x26  Code  Gb  cy_interrupt_map.o [23]
-CpuUserInt4_Handler     0x1008'83f7    0x26  Code  Gb  cy_interrupt_map.o [23]
-CpuUserInt5_Handler     0x1008'841d    0x26  Code  Gb  cy_interrupt_map.o [23]
-CpuUserInt6_Handler     0x1008'8443    0x26  Code  Gb  cy_interrupt_map.o [23]
-CpuUserInt7_Handler     0x1008'8469    0x26  Code  Gb  cy_interrupt_map.o [23]
-CpuUserInt8_Handler     0x1008'8f31          Code  Wk  startup_cm7.o [31]
-CpuUserInt9_Handler     0x1008'8f35          Code  Wk  startup_cm7.o [31]
-Cy_DefaultUserHandler   0x1008'835d     0x2  Code  Gb  cy_interrupt_map.o [23]
-Cy_GPIO_ClearInterrupt  0x1008'3e57     0xe  Code  Lc  cy_gpio.o [14]
-Cy_GPIO_Clr             0x1008'62d5     0xa  Code  Lc  zf_driver_gpio.o [49]
-Cy_GPIO_Pin_Init        0x1008'3e9b    0x72  Code  Gb  cy_gpio.o [14]
-Cy_GPIO_Read            0x1008'62c1     0xa  Code  Lc  zf_driver_gpio.o [49]
-Cy_GPIO_Set             0x1008'62cb     0xa  Code  Lc  zf_driver_gpio.o [49]
-Cy_GPIO_SetDriveSel     0x1008'3e39    0x1e  Code  Lc  cy_gpio.o [14]
-Cy_GPIO_SetDrivemode    0x1008'3de9    0x1c  Code  Lc  cy_gpio.o [14]
-Cy_GPIO_SetDrivemode    0x1008'62df    0x1c  Code  Lc  zf_driver_gpio.o [49]
-Cy_GPIO_SetHSIOM        0x1008'3d85    0x4c  Code  Lc  cy_gpio.o [14]
+CopyVectorTable         0x1008'9343    0x34  Code  Lc  startup.o [31]
+CpuUserInt0_Handler     0x1008'93c7    0x26  Code  Gb  cy_interrupt_map.o [23]
+CpuUserInt10_Handler    0x1008'9d7d          Code  Wk  startup_cm7.o [31]
+CpuUserInt11_Handler    0x1008'9d81          Code  Wk  startup_cm7.o [31]
+CpuUserInt12_Handler    0x1008'9d85          Code  Wk  startup_cm7.o [31]
+CpuUserInt13_Handler    0x1008'9d89          Code  Wk  startup_cm7.o [31]
+CpuUserInt14_Handler    0x1008'9d8d          Code  Wk  startup_cm7.o [31]
+CpuUserInt15_Handler    0x1008'9d91          Code  Wk  startup_cm7.o [31]
+CpuUserInt1_Handler     0x1008'93ed    0x26  Code  Gb  cy_interrupt_map.o [23]
+CpuUserInt2_Handler     0x1008'9413    0x26  Code  Gb  cy_interrupt_map.o [23]
+CpuUserInt3_Handler     0x1008'9439    0x26  Code  Gb  cy_interrupt_map.o [23]
+CpuUserInt4_Handler     0x1008'945f    0x26  Code  Gb  cy_interrupt_map.o [23]
+CpuUserInt5_Handler     0x1008'9485    0x26  Code  Gb  cy_interrupt_map.o [23]
+CpuUserInt6_Handler     0x1008'94ab    0x26  Code  Gb  cy_interrupt_map.o [23]
+CpuUserInt7_Handler     0x1008'94d1    0x26  Code  Gb  cy_interrupt_map.o [23]
+CpuUserInt8_Handler     0x1008'9d75          Code  Wk  startup_cm7.o [31]
+CpuUserInt9_Handler     0x1008'9d79          Code  Wk  startup_cm7.o [31]
+Cy_DefaultUserHandler   0x1008'93c5     0x2  Code  Gb  cy_interrupt_map.o [23]
+Cy_GPIO_ClearInterrupt  0x1008'48e3     0xe  Code  Lc  cy_gpio.o [14]
+Cy_GPIO_Clr             0x1008'43d1     0xa  Code  Lc  zf_driver_gpio.o [49]
+Cy_GPIO_Pin_Init        0x1008'4927    0x72  Code  Gb  cy_gpio.o [14]
+Cy_GPIO_Read            0x1008'43bd     0xa  Code  Lc  zf_driver_gpio.o [49]
+Cy_GPIO_Set             0x1008'43c7     0xa  Code  Lc  zf_driver_gpio.o [49]
+Cy_GPIO_SetDriveSel     0x1008'48c5    0x1e  Code  Lc  cy_gpio.o [14]
+Cy_GPIO_SetDrivemode    0x1008'4875    0x1c  Code  Lc  cy_gpio.o [14]
+Cy_GPIO_SetDrivemode    0x1008'43db    0x1c  Code  Lc  zf_driver_gpio.o [49]
+Cy_GPIO_SetHSIOM        0x1008'4811    0x4c  Code  Lc  cy_gpio.o [14]
 Cy_GPIO_SetInterruptEdge
-                        0x1008'3e7f    0x1c  Code  Lc  cy_gpio.o [14]
+                        0x1008'490b    0x1c  Code  Lc  cy_gpio.o [14]
 Cy_GPIO_SetInterruptMask
-                        0x1008'3e65    0x1a  Code  Lc  cy_gpio.o [14]
-Cy_GPIO_SetSlewRate     0x1008'3e1f    0x1a  Code  Lc  cy_gpio.o [14]
-Cy_GPIO_SetVtrip        0x1008'3e05    0x1a  Code  Lc  cy_gpio.o [14]
-Cy_GPIO_Write           0x1008'3dd1    0x18  Code  Lc  cy_gpio.o [14]
-Cy_RestoreIRQ           0x1008'78ed          Code  Gb  startup_cm7.o [31]
-Cy_SCB_ClearRxFifo      0x1008'78ff    0x1e  Code  Lc  zf_driver_spi.o [49]
+                        0x1008'48f1    0x1a  Code  Lc  cy_gpio.o [14]
+Cy_GPIO_SetSlewRate     0x1008'48ab    0x1a  Code  Lc  cy_gpio.o [14]
+Cy_GPIO_SetVtrip        0x1008'4891    0x1a  Code  Lc  cy_gpio.o [14]
+Cy_GPIO_Write           0x1008'485d    0x18  Code  Lc  cy_gpio.o [14]
+Cy_RestoreIRQ           0x1008'8981          Code  Gb  startup_cm7.o [31]
 Cy_SCB_ClearRxInterrupt
-                        0x1008'31c9     0xa  Code  Lc  zf_driver_uart.o [49]
+                        0x1008'4db1     0xa  Code  Lc  zf_driver_uart.o [49]
 Cy_SCB_ClearTxInterrupt
-                        0x1008'31df     0xa  Code  Lc  zf_driver_uart.o [49]
-Cy_SCB_GetFifoSize      0x1008'7959    0x12  Code  Lc  zf_driver_spi.o [49]
-Cy_SCB_GetNumInRxFifo   0x1008'78f5     0xa  Code  Lc  zf_driver_spi.o [49]
-Cy_SCB_GetNumInRxFifo   0x1008'3177     0xa  Code  Lc  zf_driver_uart.o [49]
-Cy_SCB_GetNumInTxFifo   0x1008'7923     0xa  Code  Lc  zf_driver_spi.o [49]
-Cy_SCB_GetNumInTxFifo   0x1008'3187     0xa  Code  Lc  zf_driver_uart.o [49]
+                        0x1008'4dc7     0xa  Code  Lc  zf_driver_uart.o [49]
+Cy_SCB_GetFifoSize      0x1008'3665    0x12  Code  Lc  zf_driver_spi.o [49]
+Cy_SCB_GetNumInRxFifo   0x1008'4d5f     0xa  Code  Lc  zf_driver_uart.o [49]
+Cy_SCB_GetNumInTxFifo   0x1008'362f     0xa  Code  Lc  zf_driver_spi.o [49]
+Cy_SCB_GetNumInTxFifo   0x1008'4d6f     0xa  Code  Lc  zf_driver_uart.o [49]
 Cy_SCB_GetRxInterruptMask
-                        0x1008'31c3     0x6  Code  Lc  zf_driver_uart.o [49]
+                        0x1008'4dab     0x6  Code  Lc  zf_driver_uart.o [49]
 Cy_SCB_GetTxInterruptMask
-                        0x1008'31d9     0x6  Code  Lc  zf_driver_uart.o [49]
-Cy_SCB_GetTxSrValid     0x1008'792d     0xa  Code  Lc  zf_driver_spi.o [49]
-Cy_SCB_GetTxSrValid     0x1008'3191     0xa  Code  Lc  zf_driver_uart.o [49]
-Cy_SCB_IsTxComplete     0x1008'7937    0x22  Code  Lc  zf_driver_spi.o [49]
-Cy_SCB_IsTxComplete     0x1008'319b    0x22  Code  Lc  zf_driver_uart.o [49]
-Cy_SCB_ReadRxFifo       0x1008'3171     0x6  Code  Lc  zf_driver_uart.o [49]
-Cy_SCB_SPI_ClearRxFifo  0x1008'7973     0x8  Code  Lc  zf_driver_spi.o [49]
-Cy_SCB_SPI_GetNumInRxFifo
-                        0x1008'796b     0x8  Code  Lc  zf_driver_spi.o [49]
+                        0x1008'4dc1     0x6  Code  Lc  zf_driver_uart.o [49]
+Cy_SCB_GetTxSrValid     0x1008'3639     0xa  Code  Lc  zf_driver_spi.o [49]
+Cy_SCB_GetTxSrValid     0x1008'4d79     0xa  Code  Lc  zf_driver_uart.o [49]
+Cy_SCB_IsTxComplete     0x1008'3643    0x22  Code  Lc  zf_driver_spi.o [49]
+Cy_SCB_IsTxComplete     0x1008'4d83    0x22  Code  Lc  zf_driver_uart.o [49]
+Cy_SCB_ReadRxFifo       0x1008'4d59     0x6  Code  Lc  zf_driver_uart.o [49]
+Cy_SCB_SPI_Enable       0x1008'3677     0xa  Code  Lc  zf_driver_spi.o [49]
+Cy_SCB_SPI_Init         0x1008'49a5   0x1c2  Code  Gb  cy_scb_spi.o [24]
+Cy_SCB_SPI_SetActiveSlaveSelect
+                        0x1008'3681     0xc  Code  Lc  zf_driver_spi.o [49]
 Cy_SCB_SetRxInterruptMask
-                        0x1008'31bd     0x6  Code  Lc  zf_driver_uart.o [49]
+                        0x1008'4da5     0x6  Code  Lc  zf_driver_uart.o [49]
 Cy_SCB_SetTxInterruptMask
-                        0x1008'31d3     0x6  Code  Lc  zf_driver_uart.o [49]
-Cy_SCB_UART_DeInit      0x1008'416f    0x5c  Code  Gb  cy_scb_uart.o [24]
-Cy_SCB_UART_Enable      0x1008'31e9     0xa  Code  Lc  zf_driver_uart.o [49]
-Cy_SCB_UART_Init        0x1008'3f19   0x256  Code  Gb  cy_scb_uart.o [24]
-Cy_SCB_WriteTxFifo      0x1008'791d     0x6  Code  Lc  zf_driver_spi.o [49]
-Cy_SCB_WriteTxFifo      0x1008'3181     0x6  Code  Lc  zf_driver_uart.o [49]
-Cy_SaveIRQ              0x1008'78e5          Code  Gb  startup_cm7.o [31]
+                        0x1008'4dbb     0x6  Code  Lc  zf_driver_uart.o [49]
+Cy_SCB_UART_DeInit      0x1008'5fe7    0x5c  Code  Gb  cy_scb_uart.o [24]
+Cy_SCB_UART_Enable      0x1008'4dd1     0xa  Code  Lc  zf_driver_uart.o [49]
+Cy_SCB_UART_Init        0x1008'5d91   0x256  Code  Gb  cy_scb_uart.o [24]
+Cy_SCB_WriteTxFifo      0x1008'3629     0x6  Code  Lc  zf_driver_spi.o [49]
+Cy_SCB_WriteTxFifo      0x1008'4d69     0x6  Code  Lc  zf_driver_uart.o [49]
+Cy_SaveIRQ              0x1008'8979          Code  Gb  startup_cm7.o [31]
 Cy_SysClk_CheckDividerExisting
-                        0x1008'6c5d    0x2c  Code  Lc  zf_device_mt9v03x.o [48]
+                        0x1008'83a5    0x2c  Code  Lc  zf_device_mt9v03x.o [48]
 Cy_SysClk_CheckDividerExisting
-                        0x1008'75b1    0x2a  Code  Lc  zf_driver_delay.o [49]
+                        0x1008'4545    0x2a  Code  Lc  zf_driver_delay.o [49]
 Cy_SysClk_CheckDividerExisting
-                        0x1008'68f9    0x2a  Code  Lc  zf_driver_timer.o [49]
+                        0x1008'368d    0x2c  Code  Lc  zf_driver_spi.o [49]
 Cy_SysClk_CheckDividerExisting
-                        0x1008'2f99    0x2c  Code  Lc  zf_driver_uart.o [49]
+                        0x1008'80d5    0x2a  Code  Lc  zf_driver_timer.o [49]
+Cy_SysClk_CheckDividerExisting
+                        0x1008'4b81    0x2c  Code  Lc  zf_driver_uart.o [49]
 Cy_SysClk_ClkPathGetSource
-                        0x1008'4bad    0x54  Code  Gb  cy_sysclk.o [33]
-Cy_SysClk_EcoGetStatus  0x1008'4a39    0x1a  Code  Lc  cy_sysclk.o [33]
+                        0x1008'631d    0x54  Code  Gb  cy_sysclk.o [33]
+Cy_SysClk_EcoGetStatus  0x1008'61a9    0x1a  Code  Lc  cy_sysclk.o [33]
 Cy_SysClk_Fast0ClkGetDivider
-                        0x1008'4b81    0x16  Code  Lc  cy_sysclk.o [33]
+                        0x1008'62f1    0x16  Code  Lc  cy_sysclk.o [33]
 Cy_SysClk_Fast1ClkGetDivider
-                        0x1008'4b97    0x16  Code  Lc  cy_sysclk.o [33]
+                        0x1008'6307    0x16  Code  Lc  cy_sysclk.o [33]
 Cy_SysClk_FllGetConfiguration
-                        0x1008'4c0d    0x7e  Code  Gb  cy_sysclk.o [33]
+                        0x1008'637d    0x7e  Code  Gb  cy_sysclk.o [33]
 Cy_SysClk_FllGetLockStatus
-                        0x1008'4a53     0xc  Code  Lc  cy_sysclk.o [33]
+                        0x1008'61c3     0xc  Code  Lc  cy_sysclk.o [33]
 Cy_SysClk_GetClockGroup
-                        0x1008'6d17     0x8  Code  Lc  zf_device_mt9v03x.o [48]
+                        0x1008'845f     0x8  Code  Lc  zf_device_mt9v03x.o [48]
 Cy_SysClk_GetClockGroup
-                        0x1008'7665     0x8  Code  Lc  zf_driver_delay.o [49]
+                        0x1008'45f9     0x8  Code  Lc  zf_driver_delay.o [49]
 Cy_SysClk_GetClockGroup
-                        0x1008'69ad     0x8  Code  Lc  zf_driver_timer.o [49]
+                        0x1008'3789     0x8  Code  Lc  zf_driver_spi.o [49]
 Cy_SysClk_GetClockGroup
-                        0x1008'3095     0x8  Code  Lc  zf_driver_uart.o [49]
+                        0x1008'8189     0x8  Code  Lc  zf_driver_timer.o [49]
+Cy_SysClk_GetClockGroup
+                        0x1008'4c7d     0x8  Code  Lc  zf_driver_uart.o [49]
 Cy_SysClk_GetCoreFrequency
-                        0x1008'52cd    0x2a  Code  Gb  cy_sysclk.o [33]
+                        0x1008'6a3d    0x2a  Code  Gb  cy_sysclk.o [33]
 Cy_SysClk_GetEcoFrequency
-                        0x1008'4dd5    0x32  Code  Gb  cy_sysclk.o [33]
+                        0x1008'6545    0x32  Code  Gb  cy_sysclk.o [33]
 Cy_SysClk_GetExtFrequency
-                        0x1008'4e09    0x1e  Code  Gb  cy_sysclk.o [33]
+                        0x1008'6579    0x1e  Code  Gb  cy_sysclk.o [33]
 Cy_SysClk_GetFast0Frequency
-                        0x1008'5221    0x56  Code  Gb  cy_sysclk.o [33]
+                        0x1008'6991    0x56  Code  Gb  cy_sysclk.o [33]
 Cy_SysClk_GetFast1Frequency
-                        0x1008'5277    0x56  Code  Gb  cy_sysclk.o [33]
+                        0x1008'69e7    0x56  Code  Gb  cy_sysclk.o [33]
 Cy_SysClk_GetFllInputFrequency
-                        0x1008'4f29     0xc  Code  Gb  cy_sysclk.o [33]
+                        0x1008'6699     0xc  Code  Gb  cy_sysclk.o [33]
 Cy_SysClk_GetFllOutputFrequency
-                        0x1008'4f51    0x78  Code  Gb  cy_sysclk.o [33]
+                        0x1008'66c1    0x78  Code  Gb  cy_sysclk.o [33]
 Cy_SysClk_GetHfClkFrequency
-                        0x1008'51a3    0x7a  Code  Gb  cy_sysclk.o [33]
+                        0x1008'6913    0x7a  Code  Gb  cy_sysclk.o [33]
 Cy_SysClk_GetIlo0Frequency
-                        0x1008'4e27    0x32  Code  Gb  cy_sysclk.o [33]
+                        0x1008'6597    0x32  Code  Gb  cy_sysclk.o [33]
 Cy_SysClk_GetIlo1Frequency
-                        0x1008'4e59    0x32  Code  Gb  cy_sysclk.o [33]
+                        0x1008'65c9    0x32  Code  Gb  cy_sysclk.o [33]
 Cy_SysClk_GetImoFrequency
-                        0x1008'4da3    0x32  Code  Gb  cy_sysclk.o [33]
+                        0x1008'6513    0x32  Code  Gb  cy_sysclk.o [33]
 Cy_SysClk_GetPathFrequency
-                        0x1008'5171    0x32  Code  Gb  cy_sysclk.o [33]
+                        0x1008'68e1    0x32  Code  Gb  cy_sysclk.o [33]
 Cy_SysClk_GetPathSourceFrequency
-                        0x1008'4ec5    0x64  Code  Gb  cy_sysclk.o [33]
-Cy_SysClk_GetPll400MNo  0x1008'4a9d    0x14  Code  Lc  cy_sysclk.o [33]
+                        0x1008'6635    0x64  Code  Gb  cy_sysclk.o [33]
+Cy_SysClk_GetPll400MNo  0x1008'620d    0x14  Code  Lc  cy_sysclk.o [33]
 Cy_SysClk_GetPllInputFrequency
-                        0x1008'4f35    0x1c  Code  Gb  cy_sysclk.o [33]
-Cy_SysClk_GetPllNo      0x1008'4a61    0x12  Code  Lc  cy_sysclk.o [33]
+                        0x1008'66a5    0x1c  Code  Gb  cy_sysclk.o [33]
+Cy_SysClk_GetPllNo      0x1008'61d1    0x12  Code  Lc  cy_sysclk.o [33]
 Cy_SysClk_GetPllOutputFrequency
-                        0x1008'4fcd   0x1a0  Code  Gb  cy_sysclk.o [33]
+                        0x1008'673d   0x1a0  Code  Gb  cy_sysclk.o [33]
 Cy_SysClk_GetWcoFrequency
-                        0x1008'4e8b    0x32  Code  Gb  cy_sysclk.o [33]
+                        0x1008'65fb    0x32  Code  Gb  cy_sysclk.o [33]
 Cy_SysClk_HfClockGetDivider
-                        0x1008'4b3f    0x42  Code  Lc  cy_sysclk.o [33]
+                        0x1008'62af    0x42  Code  Lc  cy_sysclk.o [33]
 Cy_SysClk_HfClockGetSource
-                        0x1008'4aeb    0x54  Code  Lc  cy_sysclk.o [33]
+                        0x1008'625b    0x54  Code  Lc  cy_sysclk.o [33]
 Cy_SysClk_InitGetFreqParams
-                        0x1008'4d89    0x1a  Code  Gb  cy_sysclk.o [33]
+                        0x1008'64f9    0x1a  Code  Gb  cy_sysclk.o [33]
 Cy_SysClk_PeriphAssignDivider
-                        0x1008'6d1f    0x74  Code  Lc  zf_device_mt9v03x.o [48]
+                        0x1008'8467    0x74  Code  Lc  zf_device_mt9v03x.o [48]
 Cy_SysClk_PeriphAssignDivider
-                        0x1008'766d    0x74  Code  Lc  zf_driver_delay.o [49]
+                        0x1008'4601    0x74  Code  Lc  zf_driver_delay.o [49]
 Cy_SysClk_PeriphAssignDivider
-                        0x1008'69b5    0x74  Code  Lc  zf_driver_timer.o [49]
+                        0x1008'3791    0x76  Code  Lc  zf_driver_spi.o [49]
 Cy_SysClk_PeriphAssignDivider
-                        0x1008'309d    0x76  Code  Lc  zf_driver_uart.o [49]
+                        0x1008'8191    0x74  Code  Lc  zf_driver_timer.o [49]
+Cy_SysClk_PeriphAssignDivider
+                        0x1008'4c85    0x76  Code  Lc  zf_driver_uart.o [49]
 Cy_SysClk_PeriphEnableDivider
-                        0x1008'6d93    0x5c  Code  Lc  zf_device_mt9v03x.o [48]
+                        0x1008'84db    0x5c  Code  Lc  zf_device_mt9v03x.o [48]
 Cy_SysClk_PeriphEnableDivider
-                        0x1008'76e1    0x5c  Code  Lc  zf_driver_delay.o [49]
+                        0x1008'4675    0x5c  Code  Lc  zf_driver_delay.o [49]
 Cy_SysClk_PeriphEnableDivider
-                        0x1008'6a29    0x5c  Code  Lc  zf_driver_timer.o [49]
+                        0x1008'3807    0x5e  Code  Lc  zf_driver_spi.o [49]
 Cy_SysClk_PeriphEnableDivider
-                        0x1008'3113    0x5e  Code  Lc  zf_driver_uart.o [49]
+                        0x1008'8205    0x5c  Code  Lc  zf_driver_timer.o [49]
+Cy_SysClk_PeriphEnableDivider
+                        0x1008'4cfb    0x5e  Code  Lc  zf_driver_uart.o [49]
 Cy_SysClk_PeriphSetDivider
-                        0x1008'6c89    0x8e  Code  Lc  zf_device_mt9v03x.o [48]
+                        0x1008'83d1    0x8e  Code  Lc  zf_device_mt9v03x.o [48]
 Cy_SysClk_PeriphSetDivider
-                        0x1008'75db    0x8a  Code  Lc  zf_driver_delay.o [49]
+                        0x1008'456f    0x8a  Code  Lc  zf_driver_delay.o [49]
 Cy_SysClk_PeriphSetDivider
-                        0x1008'6923    0x8a  Code  Lc  zf_driver_timer.o [49]
+                        0x1008'80ff    0x8a  Code  Lc  zf_driver_timer.o [49]
 Cy_SysClk_PeriphSetFracDivider
-                        0x1008'2fc5    0xd0  Code  Lc  zf_driver_uart.o [49]
+                        0x1008'36b9    0xd0  Code  Lc  zf_driver_spi.o [49]
+Cy_SysClk_PeriphSetFracDivider
+                        0x1008'4bad    0xd0  Code  Lc  zf_driver_uart.o [49]
 Cy_SysClk_Pll400MGetConfiguration
-                        0x1008'4cf5    0x84  Code  Gb  cy_sysclk.o [33]
+                        0x1008'6465    0x84  Code  Gb  cy_sysclk.o [33]
 Cy_SysClk_Pll400MGetLockStatus
-                        0x1008'4ab1    0x2a  Code  Lc  cy_sysclk.o [33]
+                        0x1008'6221    0x2a  Code  Lc  cy_sysclk.o [33]
 Cy_SysClk_PllGetConfiguration
-                        0x1008'4ca1    0x48  Code  Gb  cy_sysclk.o [33]
+                        0x1008'6411    0x48  Code  Gb  cy_sysclk.o [33]
 Cy_SysClk_PllGetLockStatus
-                        0x1008'4a73    0x28  Code  Lc  cy_sysclk.o [33]
-Cy_SysClk_WcoOkay       0x1008'4add     0xe  Code  Lc  cy_sysclk.o [33]
-Cy_SysInt_InitIRQ       0x1008'4991    0x7a  Code  Gb  cy_sysint.o [35]
+                        0x1008'61e3    0x28  Code  Lc  cy_sysclk.o [33]
+Cy_SysClk_WcoOkay       0x1008'624d     0xe  Code  Lc  cy_sysclk.o [33]
+Cy_SysInt_InitIRQ       0x1008'60a1    0x7a  Code  Gb  cy_sysint.o [35]
 Cy_SysInt_SetSystemIrqVector
-                        0x1008'4a0b    0x12  Code  Gb  cy_sysint.o [35]
+                        0x1008'611b    0x12  Code  Gb  cy_sysint.o [35]
 Cy_SysInt_SystemIrqUserTableRamPointer
                         0x2802'bfbc     0x4  Data  Gb  cy_interrupt_map.o [23]
-Cy_SysLib_DelayCycles   0x1008'8d41          Code  Gb  cy_syslib_iar.o [36]
+Cy_SysLib_DelayCycles   0x1008'9b61          Code  Gb  cy_syslib_iar.o [36]
 Cy_SysLib_EnterCriticalSection
-                        0x1008'8d51          Code  Gb  cy_syslib_iar.o [36]
+                        0x1008'9b71          Code  Gb  cy_syslib_iar.o [36]
 Cy_SysLib_ExitCriticalSection
-                        0x1008'8d59          Code  Gb  cy_syslib_iar.o [36]
-Cy_SysLib_FaultHandler  0x1008'5395    0x90  Code  Gb  cy_syslib.o [36]
-Cy_SysLib_Halt          0x1008'5391     0x4  Code  Gb  cy_syslib.o [36]
+                        0x1008'9b79          Code  Gb  cy_syslib_iar.o [36]
+Cy_SysLib_FaultHandler  0x1008'6b05    0x90  Code  Gb  cy_syslib.o [36]
+Cy_SysLib_Halt          0x1008'6b01     0x4  Code  Gb  cy_syslib.o [36]
 Cy_SysLib_ProcessingFault
-                        0x1008'5439     0x2  Code  Wk  cy_syslib.o [36]
-Cy_SysLib_SvcHandler    0x1008'8e85     0xc  Code  Wk  cy_syslib.o [36]
-Cy_SystemInitFpuEnable  0x1008'7551    0x1e  Code  Gb  system_tviibh4m_cm7.o [22]
+                        0x1008'6ba9     0x2  Code  Wk  cy_syslib.o [36]
+Cy_SysLib_SvcHandler    0x1008'9cd1     0xc  Code  Wk  cy_syslib.o [36]
+Cy_SystemInitFpuEnable  0x1008'8919    0x1e  Code  Gb  system_tviibh4m_cm7.o [22]
 Cy_SystemIrqUserTable   0x2802'b8d0   0x6ec  Data  Gb  cy_interrupt_map.o [23]
 Cy_Tcpwm_Counter_ClearTC_Intr
-                        0x1008'7441    0x10  Code  Gb  cy_tcpwm_counter.o [43]
+                        0x1008'5d6d    0x10  Code  Gb  cy_tcpwm_counter.o [43]
 Cy_Tcpwm_Counter_Disable
-                        0x1008'7423     0xa  Code  Gb  cy_tcpwm_counter.o [43]
+                        0x1008'5d4f     0xa  Code  Gb  cy_tcpwm_counter.o [43]
 Cy_Tcpwm_Counter_Enable
-                        0x1008'7419     0xa  Code  Gb  cy_tcpwm_counter.o [43]
+                        0x1008'5d45     0xa  Code  Gb  cy_tcpwm_counter.o [43]
 Cy_Tcpwm_Counter_GetCounter
-                        0x1008'7431     0x4  Code  Gb  cy_tcpwm_counter.o [43]
-Cy_Tcpwm_Counter_Init   0x1008'72a1   0x164  Code  Gb  cy_tcpwm_counter.o [43]
+                        0x1008'5d5d     0x4  Code  Gb  cy_tcpwm_counter.o [43]
+Cy_Tcpwm_Counter_Init   0x1008'5bcd   0x164  Code  Gb  cy_tcpwm_counter.o [43]
 Cy_Tcpwm_Counter_SetCounter
-                        0x1008'742d     0x4  Code  Gb  cy_tcpwm_counter.o [43]
+                        0x1008'5d59     0x4  Code  Gb  cy_tcpwm_counter.o [43]
 Cy_Tcpwm_Counter_SetTC_IntrMask
-                        0x1008'7435     0xc  Code  Gb  cy_tcpwm_counter.o [43]
-Cy_Tcpwm_TriggerStart   0x1008'7451     0xc  Code  Gb  cy_tcpwm.o [43]
+                        0x1008'5d61     0xc  Code  Gb  cy_tcpwm_counter.o [43]
+Cy_Tcpwm_TriggerStart   0x1008'5d7d     0xc  Code  Gb  cy_tcpwm.o [43]
 Cy_u32StartupStackEndAddress
-                        0x1008'86c4          Data  Gb  startup_cm7.o [31]
+                        0x1008'972c          Data  Gb  startup_cm7.o [31]
 Cy_u32StartupStackStartAddress
-                        0x1008'86c0          Data  Gb  startup_cm7.o [31]
-DebugMon_Handler        0x1008'8f25          Code  Wk  startup_cm7.o [31]
+                        0x1008'9728          Data  Gb  startup_cm7.o [31]
+DebugMon_Handler        0x1008'9d69          Code  Wk  startup_cm7.o [31]
 GetOSTU                 0x1008'014b   0x1e8  Code  Gb  camera.o [5]
-Get_3Point_from_mask    0x1008'1169   0x55e  Code  Gb  camera.o [5]
+Get_2Point_from_mask    0x1008'10fd   0x1bc  Code  Gb  camera.o [5]
 Get_Bin_Image           0x1008'0081    0xca  Code  Gb  camera.o [5]
-Get_Rect_from_label     0x1008'0d5b   0x202  Code  Gb  camera.o [5]
-HEAP_STACK$$Base        0x2807'e000           --   Gb  - Linker created -
+Get_Rect_from_label     0x1008'0d5b   0x196  Code  Gb  camera.o [5]
+HEAP$$Base              0x2807'dc00           --   Gb  - Linker created -
+HEAP$$Limit             0x2807'e000           --   Gb  - Linker created -
+HEAP_STACK$$Base        0x2807'dc00           --   Gb  - Linker created -
 HEAP_STACK$$Limit       0x2808'0000           --   Gb  - Linker created -
-HardFault_Handler       0x1008'8d19          Code  Wk  startup_cm7.o [31]
-InitRamEcc              0x1008'7f45   0x100  Code  Lc  startup.o [31]
-InitRamEccClearArea     0x1008'8045    0x12  Code  Lc  startup.o [31]
-MemManage_Handler       0x1008'8f19          Code  Wk  startup_cm7.o [31]
-NMI_Handler             0x1008'8f15          Code  Wk  startup_cm7.o [31]
-PendSV_Handler          0x1008'8f29          Code  Wk  startup_cm7.o [31]
-Region$$Table$$Base     0x1008'8cf8           --   Gb  - Linker created -
-Region$$Table$$Limit    0x1008'8d18           --   Gb  - Linker created -
-Reset_Handler           0x1008'8619          Code  Wk  startup_cm7.o [31]
-SVC_Handler             0x1008'8db1          Code  Wk  startup_cm7.o [31]
-Startup_Init            0x1008'7eb5    0x90  Code  Gb  startup.o [31]
-SysTick_Handler         0x1008'8f2d          Code  Wk  startup_cm7.o [31]
-SystemCoreClock         0x2803'ce40     0x4  Data  Gb  system_tviibh4m_cm7.o [22]
-SystemCoreClockUpdate   0x1008'74b9    0x98  Code  Gb  system_tviibh4m_cm7.o [22]
-SystemInit              0x1008'745d    0x5c  Code  Gb  system_tviibh4m_cm7.o [22]
-UsageFault_Handler      0x1008'8f21          Code  Wk  startup_cm7.o [31]
-_LC                     0x1008'1c21     0x6  Code  Lc  xprintffull_nomb.o [50]
-_LitobFullNoMb          0x1008'28f5   0x114  Code  Lc  xprintffull_nomb.o [50]
-_PrintfFullNoMb         0x1008'1c27   0xc9e  Code  Gb  xprintffull_nomb.o [50]
-_PutcharsFullNoMb       0x1008'2a61    0x2e  Code  Lc  xprintffull_nomb.o [50]
-_SProut                 0x1008'2ad7     0xa  Code  Gb  xsprout.o [50]
-__NVIC_ClearPendingIRQ  0x1008'8341    0x1c  Code  Lc  cy_interrupt_map.o [23]
-__NVIC_ClearPendingIRQ  0x1008'421d    0x1c  Code  Lc  zf_common_interrupt.o [46]
-__NVIC_EnableIRQ        0x1008'4201    0x1c  Code  Lc  zf_common_interrupt.o [46]
-__NVIC_SetPriority      0x1008'4239    0x24  Code  Lc  zf_common_interrupt.o [46]
+HardFault_Handler       0x1008'9b21          Code  Wk  startup_cm7.o [31]
+InitRamEcc              0x1008'9231   0x100  Code  Lc  startup.o [31]
+InitRamEccClearArea     0x1008'9331    0x12  Code  Lc  startup.o [31]
+MemManage_Handler       0x1008'9d5d          Code  Wk  startup_cm7.o [31]
+NMI_Handler             0x1008'9d59          Code  Wk  startup_cm7.o [31]
+PendSV_Handler          0x1008'9d6d          Code  Wk  startup_cm7.o [31]
+Region$$Table$$Base     0x1008'9ae0           --   Gb  - Linker created -
+Region$$Table$$Limit    0x1008'9b00           --   Gb  - Linker created -
+Reset_Handler           0x1008'9681          Code  Wk  startup_cm7.o [31]
+SVC_Handler             0x1008'9bd1          Code  Wk  startup_cm7.o [31]
+Startup_Init            0x1008'91a1    0x90  Code  Gb  startup.o [31]
+SysTick_Handler         0x1008'9d71          Code  Wk  startup_cm7.o [31]
+SystemCoreClock         0x2803'ccf8     0x4  Data  Gb  system_tviibh4m_cm7.o [22]
+SystemCoreClockUpdate   0x1008'8881    0x98  Code  Gb  system_tviibh4m_cm7.o [22]
+SystemInit              0x1008'8825    0x5c  Code  Gb  system_tviibh4m_cm7.o [22]
+UsageFault_Handler      0x1008'9d65          Code  Wk  startup_cm7.o [31]
+_LC                     0x1008'186d     0x6  Code  Lc  xprintffull_nomb.o [50]
+_LitobFullNoMb          0x1008'2541   0x114  Code  Lc  xprintffull_nomb.o [50]
+_PrintfFullNoMb         0x1008'1873   0xc9e  Code  Gb  xprintffull_nomb.o [50]
+_Prout                  0x1008'9c51    0x16  Code  Gb  xprout.o [50]
+_PutcharsFullNoMb       0x1008'26ad    0x2e  Code  Lc  xprintffull_nomb.o [50]
+_SProut                 0x1008'1863     0xa  Code  Gb  xsprout.o [50]
+__NVIC_ClearPendingIRQ  0x1008'93a9    0x1c  Code  Lc  cy_interrupt_map.o [23]
+__NVIC_ClearPendingIRQ  0x1008'59c5    0x1c  Code  Lc  zf_common_interrupt.o [46]
+__NVIC_EnableIRQ        0x1008'59a9    0x1c  Code  Lc  zf_common_interrupt.o [46]
+__NVIC_SetPriority      0x1008'59e1    0x24  Code  Lc  zf_common_interrupt.o [46]
 __Vectors               0x1008'0000           --   Gb  startup_cm7.o [31]
 __Vectors_End           0x1008'0080          Data  Gb  startup_cm7.o [31]
 __Vectors_Size {Abs}           0x80           --   Gb  startup_cm7.o [31]
-__aeabi_cdcmple         0x1008'2c71          Code  Gb  DblCmpLe.o [51]
-__aeabi_cdrcmple        0x1008'2ca5          Code  Gb  DblCmpGe.o [51]
-__aeabi_d2iz            0x1008'2cd9     0xe  Code  Gb  DblToS32.o [51]
-__aeabi_d2uiz           0x1008'2d19     0xe  Code  Gb  DblToU32.o [51]
-__aeabi_ddiv            0x1008'2d07    0x12  Code  Gb  DblDiv.o [51]
-__aeabi_dmul            0x1008'2d35    0x12  Code  Gb  DblMul.o [51]
-__aeabi_dsub            0x1008'2cf5    0x12  Code  Gb  DblSub.o [51]
-__aeabi_i2d             0x1008'2ce7     0xe  Code  Gb  S32ToDbl.o [51]
-__aeabi_ldiv0           0x1008'2f81          Code  Gb  I64DivZer.o [52]
-__aeabi_memclr4         0x1008'3d7d          Code  Gb  ABImemclr4.o [52]
-__aeabi_memcpy          0x1008'2bc9          Code  Gb  ABImemcpy.o [52]
-__aeabi_memcpy4         0x1008'2be9          Code  Gb  ABImemcpy.o [52]
-__aeabi_memcpy8         0x1008'2be9          Code  Gb  ABImemcpy.o [52]
-__aeabi_memset          0x1008'1765          Code  Gb  ABImemset.o [52]
-__aeabi_ui2d            0x1008'2d27     0xe  Code  Gb  U32ToDbl.o [51]
-__aeabi_uldivmod        0x1008'2d49          Code  Gb  I64DivMod.o [52]
-__cmain                 0x1008'8d61          Code  Gb  cmain.o [52]
+__aeabi_cdcmple         0x1008'28b5          Code  Gb  DblCmpLe.o [51]
+__aeabi_cdrcmple        0x1008'28e9          Code  Gb  DblCmpGe.o [51]
+__aeabi_d2iz            0x1008'291d     0xe  Code  Gb  DblToS32.o [51]
+__aeabi_d2uiz           0x1008'295d     0xe  Code  Gb  DblToU32.o [51]
+__aeabi_ddiv            0x1008'294b    0x12  Code  Gb  DblDiv.o [51]
+__aeabi_dmul            0x1008'2979    0x12  Code  Gb  DblMul.o [51]
+__aeabi_dsub            0x1008'2939    0x12  Code  Gb  DblSub.o [51]
+__aeabi_i2d             0x1008'292b     0xe  Code  Gb  S32ToDbl.o [51]
+__aeabi_ldiv0           0x1008'2bc5          Code  Gb  I64DivZer.o [52]
+__aeabi_memclr4         0x1008'5d89          Code  Gb  ABImemclr4.o [52]
+__aeabi_memcpy          0x1008'280d          Code  Gb  ABImemcpy.o [52]
+__aeabi_memcpy4         0x1008'282d          Code  Gb  ABImemcpy.o [52]
+__aeabi_memcpy8         0x1008'282d          Code  Gb  ABImemcpy.o [52]
+__aeabi_memset          0x1008'1425          Code  Gb  ABImemset.o [52]
+__aeabi_ui2d            0x1008'296b     0xe  Code  Gb  U32ToDbl.o [51]
+__aeabi_uldivmod        0x1008'298d          Code  Gb  I64DivMod.o [52]
+__basic_free            0x1008'5b39    0x16  Code  Gb  heap0.o [50]
+__basic_free_intern     0x1008'5b4f    0x74  Code  Lc  heap0.o [50]
+__basic_malloc          0x1008'5a8d    0x18  Code  Gb  heap0.o [50]
+__basic_malloc_intern   0x1008'5aa5    0x94  Code  Lc  heap0.o [50]
+__cmain                 0x1008'9b81          Code  Gb  cmain.o [52]
+__data_GetMemChunk      0x1008'6149    0x2c  Code  Gb  xgetmemchunk.o [50]
+__data_GetMemChunk::start
+                        0x2803'cd30     0x4  Data  Lc  xgetmemchunk.o [50]
 __ecc_init_dtcm_end_address {Abs}
                         0x2000'3fff           --   Gb  <internal module>
 __ecc_init_dtcm_start_address {Abs}
@@ -1069,67 +1090,64 @@ __ecc_init_sram_end_address {Abs}
                         0x2807'ffff           --   Gb  <internal module>
 __ecc_init_sram_start_address {Abs}
                         0x2802'0000           --   Gb  <internal module>
-__exit                  0x1008'2f85    0x14  Code  Gb  exit.o [53]
-__iar_Fail_s            0x1008'2af9    0x1c  Code  Gb  xfail_s.o [50]
-__iar_Hypot64           0x1008'17f1   0x1d8  Code  Gb  iar_Hypot64.o [51]
-__iar_Memchr            0x1008'2b71          Code  Gb  memchr.o [52]
-__iar_Memset            0x1008'1765          Code  Gb  ABImemset.o [52]
-__iar_Memset4_word      0x1008'4935          Code  Gb  ABImemset48.o [52]
-__iar_Memset8_word      0x1008'4935          Code  Gb  ABImemset48.o [52]
-__iar_Memset_word       0x1008'176d          Code  Gb  ABImemset.o [52]
-__iar_Strchr            0x1008'2ae1          Code  Gb  strchr.o [52]
-__iar_data_init3        0x1008'8cad    0x28  Code  Gb  data_init.o [52]
-__iar_frexp             0x1008'1b21          Code  Gb  frexp.o [51]
-__iar_frexp64           0x1008'1afd          Code  Gb  frexp.o [51]
-__iar_frexpl            0x1008'1b21          Code  Gb  frexp.o [51]
-__iar_hypot64           0x1008'17cb    0x26  Code  Gb  hypot64.o [51]
-__iar_init_vfp          0x1008'8cd5          Code  Gb  fpinit_M.o [51]
-__iar_ldexp64           0x1008'1a0d          Code  Gb  ldexp.o [51]
+__exit                  0x1008'2bc9    0x14  Code  Gb  exit.o [53]
+__iar_Fail_s            0x1008'273d    0x1c  Code  Gb  xfail_s.o [50]
+__iar_Hypot64           0x1008'14b1   0x1d8  Code  Gb  iar_Hypot64.o [51]
+__iar_Memchr            0x1008'27b5          Code  Gb  memchr.o [52]
+__iar_Memset            0x1008'1425          Code  Gb  ABImemset.o [52]
+__iar_Memset4_word      0x1008'6175          Code  Gb  ABImemset48.o [52]
+__iar_Memset8_word      0x1008'6175          Code  Gb  ABImemset48.o [52]
+__iar_Memset_word       0x1008'142d          Code  Gb  ABImemset.o [52]
+__iar_Strchr            0x1008'2725          Code  Gb  strchr.o [52]
+__iar_data_init3        0x1008'9a95    0x28  Code  Gb  data_init.o [52]
+__iar_frexp             0x1008'17e1          Code  Gb  frexp.o [51]
+__iar_frexp64           0x1008'17bd          Code  Gb  frexp.o [51]
+__iar_frexpl            0x1008'17e1          Code  Gb  frexp.o [51]
+__iar_hypot64           0x1008'148b    0x26  Code  Gb  hypot64.o [51]
+__iar_init_vfp          0x1008'9abd          Code  Gb  fpinit_M.o [51]
+__iar_ldexp64           0x1008'16cd          Code  Gb  ldexp.o [51]
 __iar_lz77_init_single3
-                        0x1008'1ba3    0x7e  Code  Gb  lz77_init_single.o [52]
-__iar_program_start     0x1008'8dcd          Code  Gb  cstartup_M.o [52]
-__iar_round64           0x1008'724d          Code  Gb  round.o [51]
-__iar_scalbln64         0x1008'1a0d          Code  Gb  ldexp.o [51]
-__iar_scalbn64          0x1008'1a0d          Code  Gb  ldexp.o [51]
+                        0x1008'13a7    0x7e  Code  Gb  lz77_init_single.o [52]
+__iar_program_start     0x1008'9bed          Code  Gb  cstartup_M.o [52]
+__iar_scalbln64         0x1008'16cd          Code  Gb  ldexp.o [51]
+__iar_scalbn64          0x1008'16cd          Code  Gb  ldexp.o [51]
 __iar_softfp___iar_frexp64
-                        0x1008'1b15          Code  Gb  frexp.o [51]
+                        0x1008'17d5          Code  Gb  frexp.o [51]
 __iar_softfp___iar_ldexp64
-                        0x1008'19f9          Code  Gb  ldexp.o [51]
+                        0x1008'16b9          Code  Gb  ldexp.o [51]
 __iar_softfp___iar_scalbln64
-                        0x1008'19f9          Code  Gb  ldexp.o [51]
+                        0x1008'16b9          Code  Gb  ldexp.o [51]
 __iar_softfp___iar_scalbn64
-                        0x1008'19f9          Code  Gb  ldexp.o [51]
-__iar_softfp_frexp      0x1008'1b15          Code  Gb  frexp.o [51]
-__iar_softfp_frexpl     0x1008'1b15          Code  Gb  frexp.o [51]
-__iar_softfp_ldexp      0x1008'19f9          Code  Gb  ldexp.o [51]
-__iar_softfp_ldexpl     0x1008'19f9          Code  Gb  ldexp.o [51]
-__iar_softfp_scalbln    0x1008'19f9          Code  Gb  ldexp.o [51]
-__iar_softfp_scalblnl   0x1008'19f9          Code  Gb  ldexp.o [51]
-__iar_softfp_scalbn     0x1008'19f9          Code  Gb  ldexp.o [51]
-__iar_softfp_scalbnl    0x1008'19f9          Code  Gb  ldexp.o [51]
-__iar_sqrt64            0x1008'1b85          Code  Gb  sqrt.o [51]
-__iar_vfp___iar_round64
-                        0x1008'723d          Code  Gb  round.o [51]
-__iar_vfp_round         0x1008'723d          Code  Gb  round.o [51]
-__iar_vfp_roundl        0x1008'723d          Code  Gb  round.o [51]
-__iar_zero_init3        0x1008'8c4d    0x38  Code  Gb  zero_init3.o [52]
-__low_level_init        0x1008'8d81          Code  Gb  startup_cm7.o [31]
-__ramVectors            0x2803'cf00          Data  Gb  startup_cm7.o [31]
+                        0x1008'16b9          Code  Gb  ldexp.o [51]
+__iar_softfp_frexp      0x1008'17d5          Code  Gb  frexp.o [51]
+__iar_softfp_frexpl     0x1008'17d5          Code  Gb  frexp.o [51]
+__iar_softfp_ldexp      0x1008'16b9          Code  Gb  ldexp.o [51]
+__iar_softfp_ldexpl     0x1008'16b9          Code  Gb  ldexp.o [51]
+__iar_softfp_scalbln    0x1008'16b9          Code  Gb  ldexp.o [51]
+__iar_softfp_scalblnl   0x1008'16b9          Code  Gb  ldexp.o [51]
+__iar_softfp_scalbn     0x1008'16b9          Code  Gb  ldexp.o [51]
+__iar_softfp_scalbnl    0x1008'16b9          Code  Gb  ldexp.o [51]
+__iar_sqrt64            0x1008'1845          Code  Gb  sqrt.o [51]
+__iar_vla_alloc2        0x1008'43a5    0x12  Code  Gb  vla_alloc.o [50]
+__iar_vla_dealloc2      0x1008'43b7     0x4  Code  Gb  vla_alloc.o [50]
+__iar_zero_init3        0x1008'9a35    0x38  Code  Gb  zero_init3.o [52]
+__low_level_init        0x1008'9ba1          Code  Gb  startup_cm7.o [31]
+__ramVectors            0x2803'cd80          Data  Gb  startup_cm7.o [31]
 __vector_table          0x1008'0000          Data  Gb  startup_cm7.o [31]
 __vector_table_0x1c     0x1008'001c          Data  Gb  startup_cm7.o [31]
-_call_main              0x1008'8d6d          Code  Gb  cmain.o [52]
-_exit                   0x1008'8d89          Code  Gb  cexit.o [52]
-abort                   0x1008'2f79     0x6  Code  Gb  abort.o [50]
-abs                     0x1008'175d     0x8  Code  Wk  abs.o [50]
+__write                 0x1008'4293    0x12  Code  Gb  zf_common_debug.o [46]
+_call_main              0x1008'9b8d          Code  Gb  cmain.o [52]
+_exit                   0x1008'9ba9          Code  Gb  cexit.o [52]
+abort                   0x1008'2bbd     0x6  Code  Gb  abort.o [50]
+abs                     0x1008'139f     0x8  Code  Wk  abs.o [50]
+ascii_font_6x8          0x1008'8f78   0x228  Data  Gb  zf_common_font.o [46]
+ascii_font_8x16         0x1008'8988   0x5f0  Data  Gb  zf_common_font.o [46]
 assert_interrupt_config
-                        0x1008'4295     0xc  Code  Gb  zf_common_interrupt.o [46]
-bin_image               0x2803'183c  0x5820  Data  Gb  camera.o [5]
-ble6a20_fifo            0x2803'cd5c    0x18  Data  Lc  zf_device_ble6a20.o [48]
-ble6a20_read_buffer     0x1008'872d    0x2c  Code  Gb  zf_device_ble6a20.o [48]
-ble6a20_send_buffer     0x1008'86c9    0x64  Code  Gb  zf_device_ble6a20.o [48]
-camera_finish_callback  0x1008'6def    0x44  Code  Gb  zf_device_mt9v03x.o [48]
+                        0x1008'5a3d     0xc  Code  Gb  zf_common_interrupt.o [46]
+bin_image               0x2803'1840  0x5820  Data  Gb  camera.o [5]
+camera_finish_callback  0x1008'8537    0x44  Code  Gb  zf_device_mt9v03x.o [48]
 camera_params           0x2802'b848    0x48  Data  Gb  camera.o [5]
-clock_init              0x1008'70b5    0x16  Code  Gb  zf_common_clock.o [46]
+clock_init              0x1008'80b9    0x16  Code  Gb  zf_common_clock.o [46]
 connected_components    0x1008'0cdd    0x28  Code  Gb  camera.o [5]
 connected_components_bfs
                         0x1008'0925   0x132  Code  Gb  camera.o [5]
@@ -1137,227 +1155,204 @@ connected_components_dfs
                         0x1008'081b   0x10a  Code  Gb  camera.o [5]
 connected_components_twopass
                         0x1008'0a99   0x238  Code  Gb  camera.o [5]
-cs_pin_save             0x2803'ce5c     0x4  Data  Gb  zf_driver_spi.o [49]
-cy_assertFileName       0x2803'cd2c    0x18  Data  Gb  cy_syslib.o [36]
-cy_assertLine           0x2803'cdf8     0x4  Data  Gb  cy_syslib.o [36]
-cy_delay32kMs           0x2803'ce50     0x4  Data  Gb  system_tviibh4m_cm7.o [22]
-cy_delayFreqHz          0x2803'ce44     0x4  Data  Gb  system_tviibh4m_cm7.o [22]
-cy_delayFreqKhz         0x2803'ce48     0x4  Data  Gb  system_tviibh4m_cm7.o [22]
-cy_delayFreqMhz         0x2803'ce4c     0x4  Data  Gb  system_tviibh4m_cm7.o [22]
-cy_faultFrame           0x2803'cc18    0x70  Data  Gb  cy_syslib.o [36]
-debug_assert_handler    0x1008'3c7d    0x3c  Code  Gb  zf_common_debug.o [46]
+cs_pin_save             0x2803'cd14     0x4  Data  Gb  zf_driver_spi.o [49]
+cy_assertFileName       0x2803'cc50    0x18  Data  Gb  cy_syslib.o [36]
+cy_assertLine           0x2803'ccbc     0x4  Data  Gb  cy_syslib.o [36]
+cy_delay32kMs           0x2803'cd08     0x4  Data  Gb  system_tviibh4m_cm7.o [22]
+cy_delayFreqHz          0x2803'ccfc     0x4  Data  Gb  system_tviibh4m_cm7.o [22]
+cy_delayFreqKhz         0x2803'cd00     0x4  Data  Gb  system_tviibh4m_cm7.o [22]
+cy_delayFreqMhz         0x2803'cd04     0x4  Data  Gb  system_tviibh4m_cm7.o [22]
+cy_faultFrame           0x2803'cb88    0x70  Data  Gb  cy_syslib.o [36]
+debug_assert_handler    0x1008'42a5    0x3c  Code  Gb  zf_common_debug.o [46]
 debug_assert_handler::assert_nest_index
-                        0x2803'ce7f     0x1  Data  Lc  zf_common_debug.o [46]
-debug_delay             0x1008'3939    0x36  Code  Lc  zf_common_debug.o [46]
-debug_info_init         0x1008'3d03    0x18  Code  Gb  zf_common_debug.o [46]
-debug_init              0x1008'3d1b    0x2a  Code  Gb  zf_common_debug.o [46]
+                        0x2803'cd3b     0x1  Data  Lc  zf_common_debug.o [46]
+debug_delay             0x1008'3f71    0x36  Code  Lc  zf_common_debug.o [46]
+debug_info_init         0x1008'432b    0x18  Code  Gb  zf_common_debug.o [46]
+debug_init              0x1008'4343    0x2a  Code  Gb  zf_common_debug.o [46]
 debug_interrupr_handler
-                        0x1008'3c5d    0x20  Code  Gb  zf_common_debug.o [46]
-debug_output            0x1008'397b   0x2c0  Code  Lc  zf_common_debug.o [46]
-debug_output_info       0x2803'cdd4    0x14  Data  Lc  zf_common_debug.o [46]
-debug_output_init       0x1008'3cd9    0x2a  Code  Gb  zf_common_debug.o [46]
+                        0x1008'4273    0x20  Code  Gb  zf_common_debug.o [46]
+debug_output            0x1008'3fb3   0x2c0  Code  Lc  zf_common_debug.o [46]
+debug_output_info       0x2803'cc98    0x14  Data  Lc  zf_common_debug.o [46]
+debug_output_init       0x1008'4301    0x2a  Code  Gb  zf_common_debug.o [46]
 debug_output_struct_init
-                        0x1008'3cb9    0x20  Code  Gb  zf_common_debug.o [46]
-debug_read_ring_buffer  0x1008'3c4b    0x12  Code  Gb  zf_common_debug.o [46]
-debug_send_buffer       0x1008'3c3b    0x10  Code  Gb  zf_common_debug.o [46]
-debug_uart_buffer       0x2803'ccd4    0x40  Data  Gb  zf_common_debug.o [46]
-debug_uart_data         0x2803'ce7e     0x1  Data  Gb  zf_common_debug.o [46]
-debug_uart_fifo         0x2803'cd44    0x18  Data  Gb  zf_common_debug.o [46]
-debug_uart_str_output   0x1008'396f     0xc  Code  Lc  zf_common_debug.o [46]
+                        0x1008'42e1    0x20  Code  Gb  zf_common_debug.o [46]
+debug_uart_buffer       0x2803'cbf8    0x40  Data  Gb  zf_common_debug.o [46]
+debug_uart_data         0x2803'cd3a     0x1  Data  Gb  zf_common_debug.o [46]
+debug_uart_fifo         0x2803'cc68    0x18  Data  Gb  zf_common_debug.o [46]
+debug_uart_str_output   0x1008'3fa7     0xc  Code  Lc  zf_common_debug.o [46]
 delay_clk               0x2802'c018     0x2  Data  Lc  zf_driver_delay.o [49]
-divNumLocator           0x1008'8e90     0x8  Data  Gb  cy_sysclk.o [33]
-draw_rects              0x1008'108d    0xdc  Code  Gb  camera.o [5]
-driver_timer_mode       0x2803'ce60     0x4  Data  Lc  zf_driver_timer.o [49]
+divNumLocator           0x1008'9cdc     0x8  Data  Gb  cy_sysclk.o [33]
+draw_corners            0x1008'134d    0x52  Code  Gb  camera.o [5]
+draw_rects              0x1008'1021    0xdc  Code  Gb  camera.o [5]
+driver_timer_mode       0x2803'cd18     0x4  Data  Lc  zf_driver_timer.o [49]
 dx                      0x2802'b890    0x20  Data  Gb  camera.o [5]
 dy                      0x2802'b8b0    0x20  Data  Gb  camera.o [5]
-exit                    0x1008'8d85     0x4  Code  Gb  exit.o [50]
+exit                    0x1008'9ba5     0x4  Code  Gb  exit.o [50]
 extract_roi             0x1008'0d05    0x56  Code  Gb  camera.o [5]
-fifo_clear              0x1008'4359    0x74  Code  Gb  zf_common_fifo.o [46]
-fifo_end_offset         0x1008'433f    0x1a  Code  Lc  zf_common_fifo.o [46]
-fifo_head_offset        0x1008'4325    0x1a  Code  Lc  zf_common_fifo.o [46]
-fifo_init               0x1008'48f5    0x3a  Code  Gb  zf_common_fifo.o [46]
-fifo_read_buffer        0x1008'458f   0x1a0  Code  Gb  zf_common_fifo.o [46]
-fifo_read_tail_buffer   0x1008'472f   0x1c6  Code  Gb  zf_common_fifo.o [46]
-fifo_used               0x1008'43cd    0x22  Code  Gb  zf_common_fifo.o [46]
-fifo_write_buffer       0x1008'43ef   0x1a0  Code  Gb  zf_common_fifo.o [46]
+fifo_clear              0x1008'5595    0x74  Code  Gb  zf_common_fifo.o [46]
+fifo_end_offset         0x1008'557b    0x1a  Code  Lc  zf_common_fifo.o [46]
+fifo_head_offset        0x1008'5561    0x1a  Code  Lc  zf_common_fifo.o [46]
+fifo_init               0x1008'596b    0x3a  Code  Gb  zf_common_fifo.o [46]
+fifo_read_buffer        0x1008'57cb   0x1a0  Code  Gb  zf_common_fifo.o [46]
+fifo_used               0x1008'5609    0x22  Code  Gb  zf_common_fifo.o [46]
+fifo_write_buffer       0x1008'562b   0x1a0  Code  Gb  zf_common_fifo.o [46]
 find                    0x1008'0a57    0x22  Code  Gb  camera.o [5]
-frexp                   0x1008'1afd          Code  Gb  frexp.o [51]
-frexpl                  0x1008'1afd          Code  Gb  frexp.o [51]
-func_int_to_str         0x1008'82b5    0x86  Code  Gb  zf_common_function.o [46]
-get_uart_config         0x1008'3273   0x208  Code  Lc  zf_driver_uart.o [49]
-gnss_flag               0x2803'ce80     0x1  Data  Gb  zf_device_gnss.o [48]
-gnss_gga_state          0x2803'ce82     0x1  Data  Lc  zf_device_gnss.o [48]
-gnss_receiver_fifo      0x2803'cd74    0x18  Data  Lc  zf_device_gnss.o [48]
-gnss_rmc_state          0x2803'ce83     0x1  Data  Lc  zf_device_gnss.o [48]
-gnss_state              0x2803'ce81     0x1  Data  Lc  zf_device_gnss.o [48]
-gnss_ths_state          0x2803'ce84     0x1  Data  Lc  zf_device_gnss.o [48]
-gnss_uart_callback      0x1008'84d9    0xe2  Code  Gb  zf_device_gnss.o [48]
-gpio_get_level          0x1008'6343    0x24  Code  Gb  zf_driver_gpio.o [49]
-gpio_init               0x1008'63b7    0x8c  Code  Gb  zf_driver_gpio.o [49]
-gpio_set_dir            0x1008'6367    0x50  Code  Gb  zf_driver_gpio.o [49]
-gpio_set_level          0x1008'62fb    0x48  Code  Gb  zf_driver_gpio.o [49]
-gps_gga_buffer          0x2803'ca98    0x80  Data  Lc  zf_device_gnss.o [48]
-gps_rmc_buffer          0x2803'cb18    0x80  Data  Lc  zf_device_gnss.o [48]
-gps_ths_buffer          0x2803'cb98    0x80  Data  Lc  zf_device_gnss.o [48]
-hypot                   0x1008'17cb    0x26  Code  Gb  hypot64.o [51]
-hypotl                  0x1008'17cb    0x26  Code  Gb  hypot64.o [51]
-image_copy              0x2802'c01c  0x5820  Data  Gb  camera.o [5]
-intFreqInitialized      0x2803'ce7c     0x1  Data  Gb  cy_sysclk.o [33]
-internalBaseFreqInfo    0x2803'cd14    0x18  Data  Gb  cy_sysclk.o [33]
+free                    0x1008'5bc9     0x4  Code  Gb  heaptramp0.o [50]
+frexp                   0x1008'17bd          Code  Gb  frexp.o [51]
+frexpl                  0x1008'17bd          Code  Gb  frexp.o [51]
+get_uart_config         0x1008'4e5b   0x208  Code  Lc  zf_driver_uart.o [49]
+gnss_flag               0x2803'cd3c     0x1  Data  Gb  zf_device_gnss.o [48]
+gnss_gga_state          0x2803'cd3e     0x1  Data  Lc  zf_device_gnss.o [48]
+gnss_receiver_fifo      0x2803'cc80    0x18  Data  Lc  zf_device_gnss.o [48]
+gnss_rmc_state          0x2803'cd3f     0x1  Data  Lc  zf_device_gnss.o [48]
+gnss_state              0x2803'cd3d     0x1  Data  Lc  zf_device_gnss.o [48]
+gnss_ths_state          0x2803'cd40     0x1  Data  Lc  zf_device_gnss.o [48]
+gnss_uart_callback      0x1008'9541    0xe2  Code  Gb  zf_device_gnss.o [48]
+gpio_get_level          0x1008'443f    0x24  Code  Gb  zf_driver_gpio.o [49]
+gpio_init               0x1008'44b3    0x8c  Code  Gb  zf_driver_gpio.o [49]
+gpio_set_dir            0x1008'4463    0x50  Code  Gb  zf_driver_gpio.o [49]
+gpio_set_level          0x1008'43f7    0x48  Code  Gb  zf_driver_gpio.o [49]
+gps_gga_buffer          0x2803'ca08    0x80  Data  Lc  zf_device_gnss.o [48]
+gps_rmc_buffer          0x2803'ca88    0x80  Data  Lc  zf_device_gnss.o [48]
+gps_ths_buffer          0x2803'cb08    0x80  Data  Lc  zf_device_gnss.o [48]
+hypot                   0x1008'148b    0x26  Code  Gb  hypot64.o [51]
+hypotl                  0x1008'148b    0x26  Code  Gb  hypot64.o [51]
+image_copy              0x2802'c020  0x5820  Data  Gb  camera.o [5]
+intFreqInitialized      0x2803'cd38     0x1  Data  Gb  cy_sysclk.o [33]
+internalBaseFreqInfo    0x2803'cc38    0x18  Data  Gb  cy_sysclk.o [33]
 interrupt_global_disable
-                        0x1008'426d    0x14  Code  Gb  zf_common_interrupt.o [46]
+                        0x1008'5a15    0x14  Code  Gb  zf_common_interrupt.o [46]
 interrupt_global_enable
-                        0x1008'425d    0x10  Code  Gb  zf_common_interrupt.o [46]
-interrupt_global_flag   0x2803'ce58     0x4  Data  Lc  zf_common_interrupt.o [46]
-interrupt_init          0x1008'42ad    0x36  Code  Gb  zf_common_interrupt.o [46]
-interrupt_set_priority  0x1008'42a1     0xc  Code  Gb  zf_common_interrupt.o [46]
-ldexp                   0x1008'1a0d          Code  Gb  ldexp.o [51]
-ldexpl                  0x1008'1a0d          Code  Gb  ldexp.o [51]
+                        0x1008'5a05    0x10  Code  Gb  zf_common_interrupt.o [46]
+interrupt_global_flag   0x2803'cd10     0x4  Data  Lc  zf_common_interrupt.o [46]
+interrupt_init          0x1008'5a55    0x36  Code  Gb  zf_common_interrupt.o [46]
+interrupt_set_priority  0x1008'5a49     0xc  Code  Gb  zf_common_interrupt.o [46]
+ldexp                   0x1008'16cd          Code  Gb  ldexp.o [51]
+ldexpl                  0x1008'16cd          Code  Gb  ldexp.o [51]
 lq_sobel                0x1008'0333   0x228  Code  Gb  camera.o [5]
 lq_sobelAutoThreshold   0x1008'055b   0x2c0  Code  Gb  camera.o [5]
-main                    0x1008'6449   0x4b0  Code  Gb  main_cm7_0.o [45]
-memchr                  0x1008'2b71          Code  Gb  memchr.o [52]
-mt9v03x_auto_exp        0x2803'ce6c     0x4  Data  Lc  zf_device_config_mt9v03x.o [54]
-mt9v03x_exp_time        0x2803'ce70     0x4  Data  Lc  zf_device_config_mt9v03x.o [54]
-mt9v03x_finish_flag     0x2803'ce85     0x1  Data  Gb  zf_device_mt9v03x.o [48]
-mt9v03x_h_blank         0x2803'ce68     0x4  Data  Lc  zf_device_config_mt9v03x.o [54]
+main                    0x1008'7a31   0x688  Code  Gb  main_cm7_0.o [45]
+memchr                  0x1008'27b5          Code  Gb  memchr.o [52]
+mt9v03x_auto_exp        0x2803'cd24     0x4  Data  Lc  zf_device_config_mt9v03x.o [54]
+mt9v03x_exp_time        0x2803'cd28     0x4  Data  Lc  zf_device_config_mt9v03x.o [54]
+mt9v03x_finish_flag     0x2803'cd41     0x1  Data  Gb  zf_device_mt9v03x.o [48]
+mt9v03x_h_blank         0x2803'cd20     0x4  Data  Lc  zf_device_config_mt9v03x.o [54]
 mt9v03x_h_num           0x2800'6bf0     0x2  Data  Wk  zf_device_mt9v03x.o [48]
-mt9v03x_iic_inf_struct  0x2803'cde8    0x10  Data  Lc  zf_device_config_mt9v03x.o [54]
-mt9v03x_image           0x2803'705c  0x5820  Data  Gb  zf_device_mt9v03x.o [48]
+mt9v03x_iic_inf_struct  0x2803'ccac    0x10  Data  Lc  zf_device_config_mt9v03x.o [54]
+mt9v03x_image           0x2803'7060  0x5820  Data  Gb  zf_device_mt9v03x.o [48]
 mt9v03x_image_temp      0x2802'6024  0x5820  Data  Wk  zf_device_mt9v03x.o [48]
-mt9v03x_init            0x1008'6f3d   0x128  Code  Gb  zf_device_mt9v03x.o [48]
-mt9v03x_read_word_sccb  0x1008'54f9    0x28  Code  Lc  zf_device_config_mt9v03x.o [54]
-mt9v03x_row             0x2803'ce74     0x4  Data  Lc  zf_device_config_mt9v03x.o [54]
-mt9v03x_sccb_check_id   0x1008'5521    0x60  Code  Gb  zf_device_config_mt9v03x.o [54]
-mt9v03x_sccb_init       0x1008'6ee3    0x5a  Code  Gb  zf_device_mt9v03x.o [48]
+mt9v03x_init            0x1008'8685   0x128  Code  Gb  zf_device_mt9v03x.o [48]
+mt9v03x_read_word_sccb  0x1008'6c69    0x28  Code  Lc  zf_device_config_mt9v03x.o [54]
+mt9v03x_row             0x2803'cd2c     0x4  Data  Lc  zf_device_config_mt9v03x.o [54]
+mt9v03x_sccb_check_id   0x1008'6c91    0x60  Code  Gb  zf_device_config_mt9v03x.o [54]
+mt9v03x_sccb_init       0x1008'862b    0x5a  Code  Gb  zf_device_mt9v03x.o [48]
 mt9v03x_sccb_set_config
-                        0x1008'5581   0x6f8  Code  Gb  zf_device_config_mt9v03x.o [54]
-mt9v03x_trig_init       0x1008'6e33    0xb0  Code  Lc  zf_device_mt9v03x.o [48]
-mt9v03x_v_blank         0x2803'ce64     0x4  Data  Lc  zf_device_config_mt9v03x.o [54]
+                        0x1008'6cf1   0x6f8  Code  Gb  zf_device_config_mt9v03x.o [54]
+mt9v03x_trig_init       0x1008'857b    0xb0  Code  Lc  zf_device_mt9v03x.o [48]
+mt9v03x_v_blank         0x2803'cd1c     0x4  Data  Lc  zf_device_config_mt9v03x.o [54]
 mt9v03x_w_num           0x2800'6bf2     0x2  Data  Wk  zf_device_mt9v03x.o [48]
 mt9v03x_write_and_check_word_sccb
-                        0x1008'5467    0x92  Code  Lc  zf_device_config_mt9v03x.o [54]
+                        0x1008'6bd7    0x92  Code  Lc  zf_device_config_mt9v03x.o [54]
 mt9v03x_write_word_sccb
-                        0x1008'543d    0x2a  Code  Lc  zf_device_config_mt9v03x.o [54]
-perfect_proportion      0x2803'ce86     0x1  Data  Lc  zf_device_mt9v03x.o [48]
-pwm_all_channel_close   0x1008'4969    0x22  Code  Gb  zf_driver_pwm.o [49]
-real_car_light_delta_x  0x2803'ce00     0x8  Data  Gb  main_cm7_0.o [45]
-real_car_light_delta_y  0x2803'ce08     0x8  Data  Gb  main_cm7_0.o [45]
-real_car_photo_delta_x  0x2803'ce10     0x8  Data  Gb  main_cm7_0.o [45]
-real_car_photo_delta_y  0x2803'ce18     0x8  Data  Gb  main_cm7_0.o [45]
-round                   0x1008'724d          Code  Gb  round.o [51]
-roundl                  0x1008'724d          Code  Gb  round.o [51]
-scalbln                 0x1008'1a0d          Code  Gb  ldexp.o [51]
-scalblnl                0x1008'1a0d          Code  Gb  ldexp.o [51]
-scalbn                  0x1008'1a0d          Code  Gb  ldexp.o [51]
-scalbnl                 0x1008'1a0d          Code  Gb  ldexp.o [51]
-scale                   0x1008'2a09    0x46  Code  Lc  xprintffull_nomb.o [50]
-scb_module              0x2802'bffc    0x1c  Data  Gb  zf_driver_uart.o [49]
-sec_hand                0x2803'ce78     0x4  Data  Lc  xfail_s.o [50]
-seekfree_assistant_camera_buffer
-                        0x2803'cc88    0x4c  Data  Lc  seekfree_assistant.o [47]
-seekfree_assistant_camera_data
-                        0x2803'ce20     0x8  Data  Lc  seekfree_assistant.o [47]
-seekfree_assistant_camera_data_send
-                        0x1008'70d1    0x88  Code  Gb  seekfree_assistant.o [47]
-seekfree_assistant_camera_dot_data
-                        0x2803'ce28     0x8  Data  Lc  seekfree_assistant.o [47]
-seekfree_assistant_camera_dot_send
-                        0x1008'7159    0x70  Code  Gb  seekfree_assistant.o [47]
-seekfree_assistant_camera_information_config
-                        0x1008'71c9    0x1e  Code  Gb  seekfree_assistant.o [47]
-seekfree_assistant_camera_send
-                        0x1008'71e7    0x42  Code  Gb  seekfree_assistant.o [47]
-seekfree_assistant_interface_init
-                        0x1008'6bc9    0x94  Code  Wk  seekfree_assistant_interface.o [47]
-seekfree_assistant_receive
-                        0x1008'8f11     0x4  Code  Wk  seekfree_assistant_interface.o [47]
-seekfree_assistant_receive_callback
-                        0x2802'bfc4     0x4  Data  Gb  seekfree_assistant.o [47]
-seekfree_assistant_transfer
-                        0x1008'8f0d     0x4  Code  Wk  seekfree_assistant_interface.o [47]
-seekfree_assistant_transfer_callback
-                        0x2802'bfc0     0x4  Data  Gb  seekfree_assistant.o [47]
-soft_iic_init           0x1008'6245    0x78  Code  Gb  zf_driver_soft_iic.o [49]
-soft_iic_read_data      0x1008'6069   0x118  Code  Lc  zf_driver_soft_iic.o [49]
+                        0x1008'6bad    0x2a  Code  Lc  zf_device_config_mt9v03x.o [54]
+perfect_proportion      0x2803'cd42     0x1  Data  Lc  zf_device_mt9v03x.o [48]
+printf                  0x1008'87fd    0x28  Code  Gb  printf.o [50]
+putchar                 0x1008'9b41    0x20  Code  Gb  putchar.o [50]
+pwm_all_channel_close   0x1008'6079    0x22  Code  Gb  zf_driver_pwm.o [49]
+real_car_light_delta_x  0x2803'ccc0     0x8  Data  Gb  main_cm7_0.o [45]
+real_car_light_delta_y  0x2803'ccc8     0x8  Data  Gb  main_cm7_0.o [45]
+real_car_photo_delta_x  0x2803'ccd0     0x8  Data  Gb  main_cm7_0.o [45]
+real_car_photo_delta_y  0x2803'ccd8     0x8  Data  Gb  main_cm7_0.o [45]
+scalbln                 0x1008'16cd          Code  Gb  ldexp.o [51]
+scalblnl                0x1008'16cd          Code  Gb  ldexp.o [51]
+scalbn                  0x1008'16cd          Code  Gb  ldexp.o [51]
+scalbnl                 0x1008'16cd          Code  Gb  ldexp.o [51]
+scale                   0x1008'2655    0x46  Code  Lc  xprintffull_nomb.o [50]
+scb_module              0x2802'bff4    0x1c  Data  Gb  zf_driver_uart.o [49]
+sec_hand                0x2803'cd34     0x4  Data  Lc  xfail_s.o [50]
+soft_iic_init           0x1008'79b5    0x78  Code  Gb  zf_driver_soft_iic.o [49]
+soft_iic_read_data      0x1008'77d9   0x118  Code  Lc  zf_driver_soft_iic.o [49]
 soft_iic_sccb_read_register
-                        0x1008'61d9    0x6c  Code  Gb  zf_driver_soft_iic.o [49]
+                        0x1008'7949    0x6c  Code  Gb  zf_driver_soft_iic.o [49]
 soft_iic_sccb_write_register
-                        0x1008'618d    0x4c  Code  Gb  zf_driver_soft_iic.o [49]
-soft_iic_send_ack       0x1008'5de1    0xd0  Code  Lc  zf_driver_soft_iic.o [49]
-soft_iic_send_data      0x1008'5f89    0xe0  Code  Lc  zf_driver_soft_iic.o [49]
-soft_iic_start          0x1008'5c95    0xa6  Code  Lc  zf_driver_soft_iic.o [49]
-soft_iic_stop           0x1008'5d3b    0xa6  Code  Lc  zf_driver_soft_iic.o [49]
-soft_iic_wait_ack       0x1008'5eb1    0xd8  Code  Lc  zf_driver_soft_iic.o [49]
-spi_module              0x2802'bfd0    0x10  Data  Gb  zf_driver_spi.o [49]
-spi_transfer_8bit       0x1008'7b85    0xde  Code  Gb  zf_driver_spi.o [49]
-spi_write_8bit_array    0x1008'7ab7    0xbe  Code  Gb  zf_driver_spi.o [49]
-sprintf                 0x1008'42e5    0x40  Code  Gb  sprintf.o [50]
-sqrt                    0x1008'1b85          Code  Gb  sqrt.o [51]
-sqrtl                   0x1008'1b85          Code  Gb  sqrt.o [51]
-strchr                  0x1008'2ae1          Code  Gb  strchr.o [52]
-strlen                  0x1008'2b39          Code  Gb  strlen.o [52]
-strncmp                 0x1008'85ed    0x2a  Code  Gb  strncmp.o [50]
-strncpy                 0x1008'5321          Code  Gb  strncpy.o [52]
-strstr                  0x1008'8289    0x2c  Code  Gb  strstr.o [50]
+                        0x1008'78fd    0x4c  Code  Gb  zf_driver_soft_iic.o [49]
+soft_iic_send_ack       0x1008'7551    0xd0  Code  Lc  zf_driver_soft_iic.o [49]
+soft_iic_send_data      0x1008'76f9    0xe0  Code  Lc  zf_driver_soft_iic.o [49]
+soft_iic_start          0x1008'7405    0xa6  Code  Lc  zf_driver_soft_iic.o [49]
+soft_iic_stop           0x1008'74ab    0xa6  Code  Lc  zf_driver_soft_iic.o [49]
+soft_iic_wait_ack       0x1008'7621    0xd8  Code  Lc  zf_driver_soft_iic.o [49]
+spi_get_clk_hsiom       0x1008'3921    0x28  Code  Lc  zf_driver_spi.o [49]
+spi_get_clk_pin         0x1008'3865    0x28  Code  Lc  zf_driver_spi.o [49]
+spi_get_cs_hsiom        0x1008'3999    0x44  Code  Lc  zf_driver_spi.o [49]
+spi_get_cs_pin          0x1008'38dd    0x44  Code  Lc  zf_driver_spi.o [49]
+spi_get_miso_hsiom      0x1008'3971    0x28  Code  Lc  zf_driver_spi.o [49]
+spi_get_miso_pin        0x1008'38b5    0x28  Code  Lc  zf_driver_spi.o [49]
+spi_get_mosi_hsiom      0x1008'3949    0x28  Code  Lc  zf_driver_spi.o [49]
+spi_get_mosi_pin        0x1008'388d    0x28  Code  Lc  zf_driver_spi.o [49]
+spi_init                0x1008'3ca1   0x2ba  Code  Gb  zf_driver_spi.o [49]
+spi_module              0x2802'bfc8    0x10  Data  Gb  zf_driver_spi.o [49]
+spi_write_16bit_array   0x1008'3bcb    0xbe  Code  Gb  zf_driver_spi.o [49]
+spi_write_8bit          0x1008'3b19    0xb2  Code  Gb  zf_driver_spi.o [49]
+sprintf                 0x1008'5521    0x40  Code  Gb  sprintf.o [50]
+sqrt                    0x1008'1845          Code  Gb  sqrt.o [51]
+sqrtl                   0x1008'1845          Code  Gb  sqrt.o [51]
+strchr                  0x1008'2725          Code  Gb  strchr.o [52]
+strlen                  0x1008'277d          Code  Gb  strlen.o [52]
+strncmp                 0x1008'9655    0x2a  Code  Gb  strncmp.o [50]
+strncpy                 0x1008'6a91          Code  Gb  strncpy.o [52]
 switch_transition_length
-                        0x1008'797b   0x13c  Code  Lc  zf_driver_spi.o [49]
-system_clock            0x2803'ce54     0x4  Data  Gb  zf_common_clock.o [46]
-system_delay_init       0x1008'7817    0xb6  Code  Gb  zf_driver_delay.o [49]
-system_delay_ms         0x1008'77a5    0x72  Code  Gb  zf_driver_delay.o [49]
-system_delay_us         0x1008'773d    0x68  Code  Gb  zf_driver_delay.o [49]
-timer_ch                0x2802'c01b     0x1  Data  Lc  zf_driver_delay.o [49]
-timer_get               0x1008'6ab3    0x32  Code  Gb  zf_driver_timer.o [49]
-timer_init              0x1008'6ae5    0xd2  Code  Gb  zf_driver_timer.o [49]
-timer_start             0x1008'6a85    0x2e  Code  Gb  zf_driver_timer.o [49]
-transform_distance      0x1008'16c9    0x86  Code  Gb  camera.o [5]
-type_default_callback   0x1008'8f51     0x2  Code  Lc  zf_device_type.o [48]
-uart0_isr               0x1008'87f9    0x12  Code  Gb  cm7_0_isr.o [45]
-uart1_isr               0x1008'880b    0x14  Code  Gb  cm7_0_isr.o [45]
-uart2_isr               0x1008'881f    0x12  Code  Gb  cm7_0_isr.o [45]
-uart3_isr               0x1008'8831     0xa  Code  Gb  cm7_0_isr.o [45]
-uart4_isr               0x1008'883b    0x14  Code  Gb  cm7_0_isr.o [45]
-uart5_isr               0x1008'884f     0xa  Code  Gb  cm7_0_isr.o [45]
-uart6_isr               0x1008'8859     0xa  Code  Gb  cm7_0_isr.o [45]
-uart_context            0x2803'c87c   0x188  Data  Gb  zf_driver_uart.o [49]
-uart_data_buffer        0x2803'ce30     0x8  Data  Lc  zf_driver_uart.o [49]
-uart_data_refresh       0x2803'ce38     0x8  Data  Lc  zf_driver_uart.o [49]
-uart_init               0x1008'3727   0x1cc  Code  Gb  zf_driver_uart.o [49]
-uart_isr_func           0x2802'bfe0    0x1c  Data  Gb  zf_driver_uart.o [49]
-uart_isr_mask           0x1008'31f3    0x80  Code  Gb  zf_driver_uart.o [49]
-uart_query_byte         0x1008'34dd    0x30  Code  Gb  zf_driver_uart.o [49]
-uart_receiver_handler   0x2802'bfcc     0x4  Data  Gb  zf_device_type.o [48]
-uart_rx_interrupt       0x1008'3629    0xfe  Code  Gb  zf_driver_uart.o [49]
-uart_tx_interrupt       0x1008'350d   0x11c  Code  Gb  zf_driver_uart.o [49]
-uart_write_buffer       0x1008'34a3    0x1e  Code  Gb  zf_driver_uart.o [49]
-uart_write_byte         0x1008'347b    0x28  Code  Gb  zf_driver_uart.o [49]
-uart_write_string       0x1008'34c1    0x1c  Code  Gb  zf_driver_uart.o [49]
-undistort_point         0x1008'0f61   0x118  Code  Gb  camera.o [5]
+                        0x1008'39dd   0x13c  Code  Lc  zf_driver_spi.o [49]
+system_clock            0x2803'cd0c     0x4  Data  Gb  zf_common_clock.o [46]
+system_delay_init       0x1008'4743    0xb6  Code  Gb  zf_driver_delay.o [49]
+system_delay_ms         0x1008'46d1    0x72  Code  Gb  zf_driver_delay.o [49]
+tft180_bgcolor          0x2802'c016     0x2  Data  Lc  zf_device_tft180.o [48]
+tft180_clear            0x1008'2dc5    0x7c  Code  Gb  zf_device_tft180.o [48]
+tft180_debug_init       0x1008'2d5b    0x68  Code  Lc  zf_device_tft180.o [48]
+tft180_display_dir      0x2803'cd43     0x1  Data  Lc  zf_device_tft180.o [48]
+tft180_display_font     0x2802'c01b     0x1  Data  Lc  zf_device_tft180.o [48]
+tft180_height_max       0x2802'c012     0x2  Data  Gb  zf_device_tft180.o [48]
+tft180_init             0x1008'32ad   0x356  Code  Gb  zf_device_tft180.o [48]
+tft180_pencolor         0x2802'c014     0x2  Data  Lc  zf_device_tft180.o [48]
+tft180_set_color        0x1008'2e7b     0xe  Code  Gb  zf_device_tft180.o [48]
+tft180_set_dir          0x1008'2e41    0x3a  Code  Gb  zf_device_tft180.o [48]
+tft180_set_region       0x1008'2bfb   0x160  Code  Lc  zf_device_tft180.o [48]
+tft180_show_char        0x1008'2e89   0x1f4  Code  Gb  zf_device_tft180.o [48]
+tft180_show_gray_image  0x1008'3141   0x154  Code  Gb  zf_device_tft180.o [48]
+tft180_show_string      0x1008'307d    0xaa  Code  Gb  zf_device_tft180.o [48]
+tft180_width_max        0x2802'c010     0x2  Data  Gb  zf_device_tft180.o [48]
+tft180_write_index      0x1008'2bdd    0x1e  Code  Lc  zf_device_tft180.o [48]
+timer_ch                0x2802'c01c     0x1  Data  Lc  zf_driver_delay.o [49]
+timer_get               0x1008'828f    0x32  Code  Gb  zf_driver_timer.o [49]
+timer_init              0x1008'82c1    0xd2  Code  Gb  zf_driver_timer.o [49]
+timer_start             0x1008'8261    0x2e  Code  Gb  zf_driver_timer.o [49]
+transform_distance      0x1008'12b9    0x86  Code  Gb  camera.o [5]
+type_default_callback   0x1008'9d95     0x2  Code  Lc  zf_device_type.o [48]
+uart0_isr               0x1008'9731    0x12  Code  Gb  cm7_0_isr.o [45]
+uart1_isr               0x1008'9743    0x14  Code  Gb  cm7_0_isr.o [45]
+uart2_isr               0x1008'9757    0x12  Code  Gb  cm7_0_isr.o [45]
+uart3_isr               0x1008'9769     0xa  Code  Gb  cm7_0_isr.o [45]
+uart4_isr               0x1008'9773    0x14  Code  Gb  cm7_0_isr.o [45]
+uart5_isr               0x1008'9787     0xa  Code  Gb  cm7_0_isr.o [45]
+uart6_isr               0x1008'9791     0xa  Code  Gb  cm7_0_isr.o [45]
+uart_context            0x2803'c880   0x188  Data  Gb  zf_driver_uart.o [49]
+uart_data_buffer        0x2803'cce0     0x8  Data  Lc  zf_driver_uart.o [49]
+uart_data_refresh       0x2803'cce8     0x8  Data  Lc  zf_driver_uart.o [49]
+uart_init               0x1008'530f   0x1cc  Code  Gb  zf_driver_uart.o [49]
+uart_isr_func           0x2802'bfd8    0x1c  Data  Gb  zf_driver_uart.o [49]
+uart_isr_mask           0x1008'4ddb    0x80  Code  Gb  zf_driver_uart.o [49]
+uart_query_byte         0x1008'50c5    0x30  Code  Gb  zf_driver_uart.o [49]
+uart_receiver_handler   0x2802'bfc4     0x4  Data  Gb  zf_device_type.o [48]
+uart_rx_interrupt       0x1008'5211    0xfe  Code  Gb  zf_driver_uart.o [49]
+uart_tx_interrupt       0x1008'50f5   0x11c  Code  Gb  zf_driver_uart.o [49]
+uart_write_buffer       0x1008'508b    0x1e  Code  Gb  zf_driver_uart.o [49]
+uart_write_byte         0x1008'5063    0x28  Code  Gb  zf_driver_uart.o [49]
+uart_write_string       0x1008'50a9    0x1c  Code  Gb  zf_driver_uart.o [49]
+undistort_point         0x1008'0ef1   0x118  Code  Gb  camera.o [5]
 union_set               0x1008'0a79    0x20  Code  Gb  camera.o [5]
-wifi_spi_fifo           0x2803'cd8c    0x18  Data  Lc  zf_device_wifi_spi.o [48]
-wifi_spi_mutex          0x2803'ce87     0x1  Data  Lc  zf_device_wifi_spi.o [48]
-wifi_spi_read_buffer    0x1008'7e11    0x90  Code  Gb  zf_device_wifi_spi.o [48]
-wifi_spi_send_buffer    0x1008'7d49    0xc8  Code  Gb  zf_device_wifi_spi.o [48]
-wifi_spi_transfer_command
-                        0x1008'7ca3    0x3a  Code  Lc  zf_device_wifi_spi.o [48]
-wifi_spi_transfer_data  0x1008'7cdd    0x6c  Code  Lc  zf_device_wifi_spi.o [48]
-wifi_spi_wait_idle      0x1008'7c75    0x2e  Code  Lc  zf_device_wifi_spi.o [48]
-wifi_uart_clear_receive_buffer
-                        0x1008'812b     0xc  Code  Lc  zf_device_wifi_uart.o [48]
-wifi_uart_fifo          0x2803'cda4    0x18  Data  Lc  zf_device_wifi_uart.o [48]
-wifi_uart_information   0x2803'ca04    0x94  Data  Gb  zf_device_wifi_uart.o [48]
-wifi_uart_read_buffer   0x1008'8239    0x2e  Code  Gb  zf_device_wifi_uart.o [48]
-wifi_uart_send_buffer   0x1008'8141    0xf2  Code  Gb  zf_device_wifi_uart.o [48]
-wifi_uart_wait_ack      0x1008'80bd    0x6e  Code  Lc  zf_device_wifi_uart.o [48]
 wireless_module_uart_handler
-                        0x2802'bfc8     0x4  Data  Gb  zf_device_type.o [48]
-wireless_uart_fifo      0x2803'cdbc    0x18  Data  Lc  zf_device_wireless_uart.o [48]
-wireless_uart_read_buffer
-                        0x1008'87c5    0x2c  Code  Gb  zf_device_wireless_uart.o [48]
-wireless_uart_send_buffer
-                        0x1008'8761    0x64  Code  Gb  zf_device_wireless_uart.o [48]
+                        0x2802'bfc0     0x4  Data  Gb  zf_device_type.o [48]
 zf_debug_assert_enable  0x2802'c01a     0x1  Data  Lc  zf_common_debug.o [46]
-zf_debug_init_flag      0x2803'ce7d     0x1  Data  Lc  zf_common_debug.o [46]
+zf_debug_init_flag      0x2803'cd39     0x1  Data  Lc  zf_common_debug.o [46]
 
 
 [1] = C:\Users\chenqi\Desktop\camera_v1.0\project\iar\Debug_m7_0\Obj\adc_11722776235721520015.dir
@@ -1415,9 +1410,9 @@ zf_debug_init_flag      0x2803'ce7d     0x1  Data  Lc  zf_common_debug.o [46]
 [53] = shb_l.a
 [54] = zf_device_config.a
 
-  35'314 bytes of readonly  code memory
-   1'580 bytes of readonly  data memory
-  79'552 bytes of readwrite data memory (+ 22'564 absolute)
+  37'174 bytes of readonly  code memory
+   3'376 bytes of readonly  data memory
+  80'249 bytes of readwrite data memory (+ 22'564 absolute)
 
 Errors: none
 Warnings: none

@@ -52,17 +52,37 @@ double real_car_photo_delta_x, real_car_photo_delta_y; // 摄像头中点相对于车的位
 
 int main(void)
 {
+    clock_init(SYSTEM_CLOCK_250M); // 时钟配置及系统初始化<务必保留>
+    debug_init();                  // 调试串口信息初始化
+
+    // 设置逐飞助手使用DEBUG串口进行收发
+    if (DEBUG_MODE == 0)
+        seekfree_assistant_interface_init(SEEKFREE_ASSISTANT_DEBUG_UART);
+
+    if (DEBUG_MODE == 2)
+    {
+        tft180_set_dir(TFT180_CROSSWISE); // 需要先横屏 不然显示不下
+        tft180_init();
+        tft180_show_string(0, 0, "mt9v03x init.");
+    }
+
     // ===== 定时器初始化 =====
     timer_init(TC_TIME2_CH0, TIMER_US);
     timer_start(TC_TIME2_CH0);
-    // 设置逐飞助手使用DEBUG串口进行收发
-    seekfree_assistant_interface_init(SEEKFREE_ASSISTANT_DEBUG_UART);
-
     // 此处编写用户代码 例如外设初始化代码等
-    while ((mt9v03x_init() != 0) && DEBUG_MODE)
+    while ((mt9v03x_init() != 0))
     {
-        printf("mt9v03x init false\r\n");
+        if (DEBUG_MODE == 1)
+            printf("mt9v03x init false\r\n");
+        if (DEBUG_MODE == 2)
+        {
+
+            tft180_show_string(0, 16, "mt9v03x reinit.");
+        }
     }
+
+    if (DEBUG_MODE == 2)
+        tft180_show_string(0, 16, "init success.");
 
     // ... existing code ...
 
@@ -72,9 +92,11 @@ int main(void)
     Rect_t rect[MAX_RECT_NUM];        // 连通域矩形数组
     uint8 mask[MT9V03X_H][MT9V03X_W]; // 掩膜后图像数组
     uint8 rect_num;                   // 矩形数量
+    uint32 label_area[MAX_LAB];       // 每个标签的面积
     memset(mask, 0, sizeof(uint8) * MT9V03X_H * MT9V03X_W);
-    Corner_df arrow_corners[3];                                                        // 箭头三个点(未去畸变)
-    double delta_x, delta_y;                                                           // 箭头所指方向(已去畸变)
+    Corner_df line_corners[3]; // 箭头三个点(未去畸变)
+    double delta_x, delta_y;
+    Corner_df light_point_detect[30];                                                  // 箭头所指方向(已去畸变)
     Corner_df car_point, light_point, photo_middle_point;                              // 两个物体的坐标以及摄像头中心坐标(已去畸变)
     double car_light_delta_x, car_light_delta_y, car_photo_delta_x, car_photo_delta_y; // 在摄像头坐标下的的两两之间距离(已去畸变)
     // 局部变量定义区
@@ -83,8 +105,7 @@ int main(void)
     photo_middle_point.y = MT9V03X_H / 2.00;
     undistort_point(photo_middle_point, &photo_middle_point); // 对图片中点进行去畸变(即内参的光点)
     // // 此处编写用户代码 例如外设初始化代码等
-    clock_init(SYSTEM_CLOCK_250M); // 时钟配置及系统初始化<务必保留>
-    debug_init();                  // 调试串口信息初始化
+
     // uint32 can_clk = Check_CLK_HF2();
     // printf("CAN Clock: %lu Hz\n", can_clk);
 
@@ -105,72 +126,84 @@ int main(void)
 
             // 图像处理部分
             Get_Bin_Image(0);
-            // morph_open_close(bin_image, bin_image, 0);                     // 开运算
             int current_label = connected_components(bin_image, label, 1); // 连通域检测
-            if (DEBUG_MODE)
+            if (DEBUG_MODE == 1)
                 printf("current_label: %d\r\n", current_label);
-            // 处理
             memset(rect, 0, sizeof(Rect_t) * MAX_LAB);
-            // 处理
 
-            rect_num = Get_Rect_from_label(label, current_label, rect, 25); // 获取框以及面积过滤
-            draw_rects(image_copy, rect, rect_num);
+            rect_num = Get_Rect_from_label(label, current_label, rect, THRESHOLD_AREA, label_area); // 获取框以及面积过滤
+            if (DRAW_FLAG)
+                draw_rects(image_copy, rect, rect_num);
             uint8 acount = 0, bcount = 0;
-            if (rect_num >= 2) // 判断两个以上框
+            if (rect_num >= 1) // 判断两个以上框时才进行处理，避免误处理
             {
                 for (uint8 i = 0; i < rect_num; i++)
                 {
-                    extract_roi(bin_image, rect[i].min_x, rect[i].min_y, (rect[i].max_y - rect[i].min_y), (rect[i].max_x - rect[i].min_x), mask);
+                    extract_roi(bin_image, rect[i].min_x, rect[i].min_y, (rect[i].max_y - rect[i].min_y + 1), (rect[i].max_x - rect[i].min_x + 1), mask);
                     // 对掩膜图像(即每个连通域进行处理)
-                    if (bin_image[(int)rect[i].middle_y][(int)rect[i].middle_x] == 0 && acount == 0) // 中点为黑则为箭头(车位置)，否则为信标
+                    if ((rect[i].max_y - rect[i].min_y) * (rect[i].max_x - rect[i].min_x) == 0) // 避免除零错误
+                    {
+                        continue;
+                    }
+                    float fill_ratio = label_area[i] / (float)((rect[i].max_y - rect[i].min_y + 1) * (rect[i].max_x - rect[i].min_x + 1)); // 求图像中占空比
+                    float aspect_ratio = (float)(rect[i].max_x - rect[i].min_x) / (rect[i].max_y - rect[i].min_y);                         // 求图像长宽比
+                    aspect_ratio = aspect_ratio > 1.00 ? aspect_ratio : 1.00 / aspect_ratio;                                               // 将长宽比调整为大于等于1的数，便于判断(因为长宽比小于1时是长边在竖直方向的情况，此时长宽比的倒数就是长边在水平方向的情况，两者都可以视为直线)
+                    // 直线->fill_ratio与aspect_ratio成反比,实心圆->fill_ratio较大且aspect_ratio大
+                    if (aspect_ratio / fill_ratio > LINE_DETECT_THRESHOLD) // 判断为箭头(车位置)，此处的阈值可以根据实际情况进行调整
                     {
                         // 处理箭头(车位置)
                         car_point.x = rect[i].middle_x;
                         car_point.y = rect[i].middle_y;
                         undistort_point(car_point, &car_point); // 对车位置进行去畸变
-                        uint8 ret = Get_3Point_from_mask(mask, arrow_corners, rect[i]);
-                        if (ret != 3) // arrow_pnum不为3则不视为箭头处理(也可以继续进行处理，这样的话就会把前三个检测到的点作为箭头的三个点)
+                        int8 ret = Get_2Point_from_mask(mask, line_corners, rect[i]);
+                        if (ret == -1)
                         {
-                            if (DEBUG_MODE)
+                            if (DEBUG_MODE == 1)
                             {
-                                printf("ret: %d ,error\r\n", ret);
-                                printf("arrow_找到多个连通域:%d\r\n", rect_num);
+                                printf("err:找到直线但无法确定点/方向,找到多个连通域:%d\r\n", rect_num);
                             }
                         }
-                        else // 如果检测到的角点等于三个则进行处理,如果ret == 0也允许进行处理的话，arrow_corners只接收前三个检测到的角点(具体情况可以用arrow_pnum判断)
+                        else if (ret == 1)
                         {
-                            for (uint8 j = 0; j < 3; j++)
+                            if (acount >= 1)
                             {
-                                Corner_df middle_point = {
-                                    .x = (arrow_corners[j].x + arrow_corners[(j + 1) % 3].x) / 2.00,
-                                    .y = (arrow_corners[j].y + arrow_corners[(j + 1) % 3].y) / 2.00};
-                                if (bin_image[(int)round(middle_point.y)][(int)round(middle_point.x)] == 0)
-                                {
-                                    undistort_point(arrow_corners[(j + 2) % 3], &arrow_corners[(j + 2) % 3]); // 对顶点去畸变,arrow_corners[(j + 2) % 3]为箭头顶点
-                                    undistort_point(middle_point, &middle_point);                             // 对底边中点去畸变
-                                    delta_x = middle_point.x - arrow_corners[(j + 2) % 3].x;
-                                    delta_y = middle_point.y - arrow_corners[(j + 2) % 3].y; // 求得去畸变后的车方向
-                                    acount = 1;
-                                    break; // 跳出找箭头顶点与方向的for循环,但仍然处于处理连通域的for循环(不会再次进入此for循环，哪怕再次有符合中点为黑的连通域)
-                                }
+                                if (DEBUG_MODE == 1)
+                                    printf("err:找到多个直线:%d\r\n", rect_num);
+                                break; // 如果找到多个箭头直接取索引最前一个实心连通域作为车位置并且报错
                             }
+                            if (DRAW_FLAG)
+                            {
+                                draw_corners(image_copy, line_corners[0]);
+                                draw_corners(image_copy, line_corners[1]);
+                            }
+                            image_copy[(int)line_corners[2].y][(int)line_corners[2].x] = 255; // 在图像上标记箭头顶点位置，便于调试
+                            for (uint8 j = 0; j < 3; j++)
+                                undistort_point(line_corners[(j + 2) % 3], &line_corners[(j + 2) % 3]); // 对顶点去畸变,line_corners[(j + 2) % 3]为箭头顶点
+
+                            if (line_corners[0].y > line_corners[1].y) // 判断箭头指向，确定车的方向
+                            {
+                                delta_x = line_corners[0].x - line_corners[1].x;
+                                delta_y = line_corners[0].y - line_corners[1].y;
+                            }
+                            else if (line_corners[1].y > line_corners[0].y)
+                            {
+                                delta_x = line_corners[1].x - line_corners[0].x;
+                                delta_y = line_corners[1].y - line_corners[0].y;
+                            }
+                            // 求得去畸变后的车方向
+                            printf("delta_x: %.2f, delta_y: %.2f\r\n", delta_x, delta_y);
+                            acount = 1;
                         }
                         // 处理箭头(车位置)
                     }
-                    else if (bcount == 0) // 找到一个连通域，但该连通域没有黑点(即为信标点)
+                    else if (aspect_ratio < 1.4 && fill_ratio > 0.7 && bcount <= 29) // 判断为信标，此处的阈值可以根据实际情况进行调整,如果信标数量过多可以适当增加bcount的判断条件
                     {
                         // 处理信标
                         // 此处可进行连通域排查是否为信标连通域
-                        light_point.x = rect[i].middle_x;
-                        light_point.y = rect[i].middle_y;
-                        undistort_point(light_point, &light_point); // 信标坐标去畸变
-                        bcount = 1;
-                        if (rect_num > 2)
-                        {
-                            if (DEBUG_MODE)
-                                printf("light_找到多个连通域:%d\r\n", rect_num);
-                            break; // 如果找到多个连通域直接取索引最前一个实心连通域作为信标
-                        }
+                        light_point_detect[bcount].x = rect[i].middle_x;
+                        light_point_detect[bcount].y = rect[i].middle_y;
+                        undistort_point(light_point_detect[bcount], &light_point_detect[bcount]); // 信标坐标去畸变
+                        bcount++;
                         // 处理信标
                     }
                     memset(mask, 0, sizeof(mask)); // 处理完毕后重置mask数组
@@ -178,48 +211,70 @@ int main(void)
             }
             if (acount >= 1 && bcount >= 1) // 程序运行正常,所有坐标均检测到,可以进行数据后续处理
             {
+                // 如果找到多个信标,进行信标处理,寻找最近信标进行距离判断以及路径规划
+                uint32 min_distance = 1000000; // 初始化一个较大的数
+                uint8 index = 0;               // 记录最近信标的索引
+                for (uint8 i = 0; i < bcount; i++)
+                {
+                    uint32 distance = (int)(car_point.y - light_point_detect[i].y) * (int)(car_point.y - light_point_detect[i].y) + (int)fabs(car_point.x - light_point_detect[i].x) * (int)fabs(car_point.x - light_point_detect[i].x);
+                    if (distance < min_distance)
+                    {
+                        min_distance = distance;
+                        index = i;
+                    }
+                }
+                light_point = light_point_detect[index];
+                // 如果找到多个信标,进行信标处理,寻找最近信标进行距离判断以及路径规划
+
                 car_light_delta_x = car_point.x - light_point.x;
                 car_light_delta_y = car_point.y - light_point.y;
                 car_photo_delta_x = car_point.x - photo_middle_point.x;
                 car_photo_delta_y = car_point.y - photo_middle_point.y;
+                // detal_x/y为车方向,车方向为y轴正方向,顺时针旋转90则为x轴正方向
                 transform_distance(delta_x, delta_y, car_light_delta_x, car_light_delta_y, &real_car_light_delta_x, &real_car_light_delta_y);
-                transform_distance(delta_x, delta_y, car_photo_delta_x, car_photo_delta_y, &real_car_photo_delta_x, &real_car_photo_delta_y);
-                if (DEBUG_MODE)
+                real_car_photo_delta_x = car_photo_delta_x;
+                real_car_photo_delta_y = car_photo_delta_y;
+                // 车灯相对于车的位置进行坐标变换,得到在车的坐标系下的坐标,车相对于摄像头位置不进行坐标变换,因为飞控可以根据车相对于摄像头的位置以及车的方向来判断车相对于飞控的位置
+                if (DEBUG_MODE == 1)
                     printf("car_light_delta_x:%.2f, car_light_delta_y:%.2f, car_photo_delta_x:%.2f, car_photo_delta_y:%.2f\n", real_car_light_delta_x, real_car_light_delta_y, real_car_photo_delta_x, real_car_photo_delta_y);
             }
             else
             {
-                real_car_light_delta_x = real_car_light_delta_y = real_car_photo_delta_x = real_car_photo_delta_y = 0; // 只要全部值均为0，则数据接收方可以认为该帧数据检测失败
-                if (DEBUG_MODE)
+                // real_car_light_delta_x = real_car_light_delta_y = real_car_photo_delta_x = real_car_photo_delta_y = 0; // 只要全部值均为0，则数据接收方可以认为该帧数据检测失败
+                if (DEBUG_MODE == 1)
                     printf("detect error\r\n");
             }
             // 调试信息
             for (int i = 0; i < rect_num; i++)
             {
-                if (DEBUG_MODE)
+                if (DEBUG_MODE == 1)
                     printf("rect[%d]: (%d, %d, %d, %d)\r\n", i, rect[i].min_x, rect[i].min_y, rect[i].max_x, rect[i].max_y);
             }
-            if (DEBUG_MODE)
+            if (DEBUG_MODE == 1)
                 printf("rect_num = %d\r\n", rect_num);
             // 调试信息
 
             // 图像处理部分
             // 发送图像
-            if (!DEBUG_MODE)
+            if (DEBUG_MODE == 0)
             {
                 seekfree_assistant_camera_information_config(SEEKFREE_ASSISTANT_MT9V03X, image_copy[0], MT9V03X_W, MT9V03X_H);
                 seekfree_assistant_camera_send();
             }
+            if (DEBUG_MODE == 2)
+            {
+                tft180_show_gray_image(0, 0, (const uint8 *)image_copy, MT9V03X_W, MT9V03X_H, 160, 128, THRESHOLD_BIN);
+            }
             time = timer_get(TC_TIME2_CH0);
             temp_time = last_time;
             last_time = time;
-            if (DEBUG_MODE)
+            if (DEBUG_MODE == 1)
                 printf("run_fps: %d\r\n\r\n", 1000000 / (time - temp_time));
         }
-        else if (DEBUG_MODE && !mt9v03x_finish_flag)
-        {
-            printf("get image falied\r\n");
-        }
+        // else if (DEBUG_MODE == 1 && !mt9v03x_finish_flag)
+        // {
+        //     printf("get image falied\r\n");
+        // }
     }
     // 此处编写需要循环执行的代码
 }
