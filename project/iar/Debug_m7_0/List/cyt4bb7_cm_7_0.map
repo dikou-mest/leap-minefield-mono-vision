@@ -1,0 +1,1408 @@
+###############################################################################
+#
+# IAR ELF Linker V9.60.3.422/W64 for ARM                  09/Apr/2026  21:22:15
+# Copyright 2007-2024 IAR Systems AB.
+#
+#    Output file  =
+#        C:\Users\chenqi\Desktop\camera_v1.0\leap-over-the-minefield---solo.camera-2026-04-05\project\iar\project_config\Debug_m7_0\Exe\cyt4bb7_cm_7_0.out
+#    Map file     =
+#        C:\Users\chenqi\Desktop\camera_v1.0\leap-over-the-minefield---solo.camera-2026-04-05\project\iar\Debug_m7_0\List\cyt4bb7_cm_7_0.map
+#    Command line =
+#        -f
+#        C:\Users\chenqi\Desktop\camera_v1.0\leap-over-the-minefield---solo.camera-2026-04-05\project\iar\project_config\Debug_m7_0\Exe\cyt4bb7_cm_7_0.out.rsp
+#        (C:\Users\chenqi\Desktop\camera_v1.0\leap-over-the-minefield---solo.camera-2026-04-05\project\iar\Debug_m7_0\Obj\code_17896468042025673432.dir\camera.o
+#        C:\Users\chenqi\Desktop\camera_v1.0\leap-over-the-minefield---solo.camera-2026-04-05\project\iar\Debug_m7_0\Obj\user_8514941877209965082.dir\cm7_0_isr.o
+#        C:\Users\chenqi\Desktop\camera_v1.0\leap-over-the-minefield---solo.camera-2026-04-05\project\iar\Debug_m7_0\Obj\adc_11722776235721520015.dir\cy_adc.o
+#        C:\Users\chenqi\Desktop\camera_v1.0\leap-over-the-minefield---solo.camera-2026-04-05\project\iar\Debug_m7_0\Obj\button_4990804375159372270.dir\cy_button.o
+#        C:\Users\chenqi\Desktop\camera_v1.0\leap-over-the-minefield---solo.camera-2026-04-05\project\iar\Debug_m7_0\Obj\canfd_1800690984773873875.dir\cy_canfd.o
+#        C:\Users\chenqi\Desktop\camera_v1.0\leap-over-the-minefield---solo.camera-2026-04-05\project\iar\Debug_m7_0\Obj\cpu_15938736945165268644.dir\cy_cpu.o
+#        C:\Users\chenqi\Desktop\camera_v1.0\leap-over-the-minefield---solo.camera-2026-04-05\project\iar\Debug_m7_0\Obj\crypto_1190170608956581615.dir\cy_crypto_config.o
+#        C:\Users\chenqi\Desktop\camera_v1.0\leap-over-the-minefield---solo.camera-2026-04-05\project\iar\Debug_m7_0\Obj\eth_phy_18133017486186456677.dir\cy_dp83867.o
+#        C:\Users\chenqi\Desktop\camera_v1.0\leap-over-the-minefield---solo.camera-2026-04-05\project\iar\Debug_m7_0\Obj\ethernet_6029839089178797009.dir\cy_ethif.o
+#        C:\Users\chenqi\Desktop\camera_v1.0\leap-over-the-minefield---solo.camera-2026-04-05\project\iar\Debug_m7_0\Obj\evtgen_3404189088603873129.dir\cy_evtgen.o
+#        C:\Users\chenqi\Desktop\camera_v1.0\leap-over-the-minefield---solo.camera-2026-04-05\project\iar\Debug_m7_0\Obj\flash_8529866181315662935.dir\cy_flash.o
+#        C:\Users\chenqi\Desktop\camera_v1.0\leap-over-the-minefield---solo.camera-2026-04-05\project\iar\Debug_m7_0\Obj\gpio_3999404635324069351.dir\cy_gpio.o
+#        C:\Users\chenqi\Desktop\camera_v1.0\leap-over-the-minefield---solo.camera-2026-04-05\project\iar\Debug_m7_0\Obj\audioss_1346650047966882938.dir\cy_i2s.o
+#        C:\Users\chenqi\Desktop\camera_v1.0\leap-over-the-minefield---solo.camera-2026-04-05\project\iar\Debug_m7_0\Obj\rev_b_6162237342861132223.dir\cy_interrupt_map.o
+#        C:\Users\chenqi\Desktop\camera_v1.0\leap-over-the-minefield---solo.camera-2026-04-05\project\iar\Debug_m7_0\Obj\ipc_10145506163450686023.dir\cy_ipc_drv.o
+#        C:\Users\chenqi\Desktop\camera_v1.0\leap-over-the-minefield---solo.camera-2026-04-05\project\iar\Debug_m7_0\Obj\ipc_10145506163450686023.dir\cy_ipc_pipe.o
+#        C:\Users\chenqi\Desktop\camera_v1.0\leap-over-the-minefield---solo.camera-2026-04-05\project\iar\Debug_m7_0\Obj\ipc_10145506163450686023.dir\cy_ipc_sema.o
+#        C:\Users\chenqi\Desktop\camera_v1.0\leap-over-the-minefield---solo.camera-2026-04-05\project\iar\Debug_m7_0\Obj\lin_18429031207028094880.dir\cy_lin.o
+#        C:\Users\chenqi\Desktop\camera_v1.0\leap-over-the-minefield---solo.camera-2026-04-05\project\iar\Debug_m7_0\Obj\lvd_6353935867039560245.dir\cy_lvd.o
+#        C:\Users\chenqi\Desktop\camera_v1.0\leap-over-the-minefield---solo.camera-2026-04-05\project\iar\Debug_m7_0\Obj\mcwdt_4052485907822033969.dir\cy_mcwdt.o
+#        C:\Users\chenqi\Desktop\camera_v1.0\leap-over-the-minefield---solo.camera-2026-04-05\project\iar\Debug_m7_0\Obj\dma_12106025507578611576.dir\cy_mdma.o
+#        C:\Users\chenqi\Desktop\camera_v1.0\leap-over-the-minefield---solo.camera-2026-04-05\project\iar\Debug_m7_0\Obj\mpu_5663187252346826382.dir\cy_mpu.o
+#        C:\Users\chenqi\Desktop\camera_v1.0\leap-over-the-minefield---solo.camera-2026-04-05\project\iar\Debug_m7_0\Obj\flash_864493325053435817.dir\cy_mw_flash.o
+#        C:\Users\chenqi\Desktop\camera_v1.0\leap-over-the-minefield---solo.camera-2026-04-05\project\iar\Debug_m7_0\Obj\dma_12106025507578611576.dir\cy_pdma.o
+#        C:\Users\chenqi\Desktop\camera_v1.0\leap-over-the-minefield---solo.camera-2026-04-05\project\iar\Debug_m7_0\Obj\power_14453085144426420577.dir\cy_power.o
+#        C:\Users\chenqi\Desktop\camera_v1.0\leap-over-the-minefield---solo.camera-2026-04-05\project\iar\Debug_m7_0\Obj\prot_10722960861768657883.dir\cy_prot.o
+#        C:\Users\chenqi\Desktop\camera_v1.0\leap-over-the-minefield---solo.camera-2026-04-05\project\iar\Debug_m7_0\Obj\scb_15490842639181808494.dir\cy_scb_common.o
+#        C:\Users\chenqi\Desktop\camera_v1.0\leap-over-the-minefield---solo.camera-2026-04-05\project\iar\Debug_m7_0\Obj\scb_15490842639181808494.dir\cy_scb_ezi2c.o
+#        C:\Users\chenqi\Desktop\camera_v1.0\leap-over-the-minefield---solo.camera-2026-04-05\project\iar\Debug_m7_0\Obj\scb_15490842639181808494.dir\cy_scb_i2c.o
+#        C:\Users\chenqi\Desktop\camera_v1.0\leap-over-the-minefield---solo.camera-2026-04-05\project\iar\Debug_m7_0\Obj\scb_15490842639181808494.dir\cy_scb_spi.o
+#        C:\Users\chenqi\Desktop\camera_v1.0\leap-over-the-minefield---solo.camera-2026-04-05\project\iar\Debug_m7_0\Obj\scb_15490842639181808494.dir\cy_scb_uart.o
+#        C:\Users\chenqi\Desktop\camera_v1.0\leap-over-the-minefield---solo.camera-2026-04-05\project\iar\Debug_m7_0\Obj\sd_host_2982766354293506895.dir\cy_sd_host.o
+#        C:\Users\chenqi\Desktop\camera_v1.0\leap-over-the-minefield---solo.camera-2026-04-05\project\iar\Debug_m7_0\Obj\semihosting_143864889731838620.dir\cy_semihosting.o
+#        C:\Users\chenqi\Desktop\camera_v1.0\leap-over-the-minefield---solo.camera-2026-04-05\project\iar\Debug_m7_0\Obj\smartio_5451710003740070188.dir\cy_smartio.o
+#        C:\Users\chenqi\Desktop\camera_v1.0\leap-over-the-minefield---solo.camera-2026-04-05\project\iar\Debug_m7_0\Obj\smif_427648126384146252.dir\cy_smif.o
+#        C:\Users\chenqi\Desktop\camera_v1.0\leap-over-the-minefield---solo.camera-2026-04-05\project\iar\Debug_m7_0\Obj\smif_mem_6470536964353725183.dir\cy_smif_device_common.o
+#        C:\Users\chenqi\Desktop\camera_v1.0\leap-over-the-minefield---solo.camera-2026-04-05\project\iar\Debug_m7_0\Obj\smif_mem_6470536964353725183.dir\cy_smif_hb_flash.o
+#        C:\Users\chenqi\Desktop\camera_v1.0\leap-over-the-minefield---solo.camera-2026-04-05\project\iar\Debug_m7_0\Obj\smif_427648126384146252.dir\cy_smif_memslot.o
+#        C:\Users\chenqi\Desktop\camera_v1.0\leap-over-the-minefield---solo.camera-2026-04-05\project\iar\Debug_m7_0\Obj\smif_mem_6470536964353725183.dir\cy_smif_s25fl.o
+#        C:\Users\chenqi\Desktop\camera_v1.0\leap-over-the-minefield---solo.camera-2026-04-05\project\iar\Debug_m7_0\Obj\smif_mem_6470536964353725183.dir\cy_smif_s25fs.o
+#        C:\Users\chenqi\Desktop\camera_v1.0\leap-over-the-minefield---solo.camera-2026-04-05\project\iar\Debug_m7_0\Obj\smif_mem_6470536964353725183.dir\cy_smif_semp.o
+#        C:\Users\chenqi\Desktop\camera_v1.0\leap-over-the-minefield---solo.camera-2026-04-05\project\iar\Debug_m7_0\Obj\smif_427648126384146252.dir\cy_smif_ver_specific.o
+#        C:\Users\chenqi\Desktop\camera_v1.0\leap-over-the-minefield---solo.camera-2026-04-05\project\iar\Debug_m7_0\Obj\srom_13018798572330080582.dir\cy_srom.o
+#        C:\Users\chenqi\Desktop\camera_v1.0\leap-over-the-minefield---solo.camera-2026-04-05\project\iar\Debug_m7_0\Obj\sw_timer_4215635015939382130.dir\cy_sw_tmr.o
+#        C:\Users\chenqi\Desktop\camera_v1.0\leap-over-the-minefield---solo.camera-2026-04-05\project\iar\Debug_m7_0\Obj\sysclk_16149231235676103872.dir\cy_sysclk.o
+#        C:\Users\chenqi\Desktop\camera_v1.0\leap-over-the-minefield---solo.camera-2026-04-05\project\iar\Debug_m7_0\Obj\sysflt_12293435975120599261.dir\cy_sysflt.o
+#        C:\Users\chenqi\Desktop\camera_v1.0\leap-over-the-minefield---solo.camera-2026-04-05\project\iar\Debug_m7_0\Obj\sysint_7435970359207984181.dir\cy_sysint.o
+#        C:\Users\chenqi\Desktop\camera_v1.0\leap-over-the-minefield---solo.camera-2026-04-05\project\iar\Debug_m7_0\Obj\syslib_16330585751512546975.dir\cy_syslib.o
+#        C:\Users\chenqi\Desktop\camera_v1.0\leap-over-the-minefield---solo.camera-2026-04-05\project\iar\Debug_m7_0\Obj\syslib_16330585751512546975.dir\cy_syslib_iar.o
+#        C:\Users\chenqi\Desktop\camera_v1.0\leap-over-the-minefield---solo.camera-2026-04-05\project\iar\Debug_m7_0\Obj\syspm_10887939769544754770.dir\cy_syspm.o
+#        C:\Users\chenqi\Desktop\camera_v1.0\leap-over-the-minefield---solo.camera-2026-04-05\project\iar\Debug_m7_0\Obj\sysreghc_17676636058511625587.dir\cy_sysreghc.o
+#        C:\Users\chenqi\Desktop\camera_v1.0\leap-over-the-minefield---solo.camera-2026-04-05\project\iar\Debug_m7_0\Obj\sysreset_14586141425677365288.dir\cy_sysreset.o
+#        C:\Users\chenqi\Desktop\camera_v1.0\leap-over-the-minefield---solo.camera-2026-04-05\project\iar\Debug_m7_0\Obj\sysrtc_10747768817563771611.dir\cy_sysrtc.o
+#        C:\Users\chenqi\Desktop\camera_v1.0\leap-over-the-minefield---solo.camera-2026-04-05\project\iar\Debug_m7_0\Obj\systick_16016591671695740695.dir\cy_systick.o
+#        C:\Users\chenqi\Desktop\camera_v1.0\leap-over-the-minefield---solo.camera-2026-04-05\project\iar\Debug_m7_0\Obj\syswdt_9118657615806274156.dir\cy_syswdt.o
+#        C:\Users\chenqi\Desktop\camera_v1.0\leap-over-the-minefield---solo.camera-2026-04-05\project\iar\Debug_m7_0\Obj\tcpwm_422923530147891246.dir\cy_tcpwm.o
+#        C:\Users\chenqi\Desktop\camera_v1.0\leap-over-the-minefield---solo.camera-2026-04-05\project\iar\Debug_m7_0\Obj\tcpwm_422923530147891246.dir\cy_tcpwm_counter.o
+#        C:\Users\chenqi\Desktop\camera_v1.0\leap-over-the-minefield---solo.camera-2026-04-05\project\iar\Debug_m7_0\Obj\tcpwm_422923530147891246.dir\cy_tcpwm_pwm.o
+#        C:\Users\chenqi\Desktop\camera_v1.0\leap-over-the-minefield---solo.camera-2026-04-05\project\iar\Debug_m7_0\Obj\tcpwm_422923530147891246.dir\cy_tcpwm_quaddec.o
+#        C:\Users\chenqi\Desktop\camera_v1.0\leap-over-the-minefield---solo.camera-2026-04-05\project\iar\Debug_m7_0\Obj\tcpwm_422923530147891246.dir\cy_tcpwm_sr.o
+#        C:\Users\chenqi\Desktop\camera_v1.0\leap-over-the-minefield---solo.camera-2026-04-05\project\iar\Debug_m7_0\Obj\trigmux_9729677290734583340.dir\cy_trigmux.o
+#        C:\Users\chenqi\Desktop\camera_v1.0\leap-over-the-minefield---solo.camera-2026-04-05\project\iar\Debug_m7_0\Obj\ethernet_6029839089178797009.dir\edd.o
+#        C:\Users\chenqi\Desktop\camera_v1.0\leap-over-the-minefield---solo.camera-2026-04-05\project\iar\Debug_m7_0\Obj\ethernet_6029839089178797009.dir\edd_rx.o
+#        C:\Users\chenqi\Desktop\camera_v1.0\leap-over-the-minefield---solo.camera-2026-04-05\project\iar\Debug_m7_0\Obj\ethernet_6029839089178797009.dir\edd_tx.o
+#        C:\Users\chenqi\Desktop\camera_v1.0\leap-over-the-minefield---solo.camera-2026-04-05\project\iar\Debug_m7_0\Obj\code_17896468042025673432.dir\hal_can.o
+#        C:\Users\chenqi\Desktop\camera_v1.0\leap-over-the-minefield---solo.camera-2026-04-05\project\iar\Debug_m7_0\Obj\user_8514941877209965082.dir\main_cm7_0.o
+#        C:\Users\chenqi\Desktop\camera_v1.0\leap-over-the-minefield---solo.camera-2026-04-05\project\iar\Debug_m7_0\Obj\zf_components_14936052685886095442.dir\seekfree_assistant.o
+#        C:\Users\chenqi\Desktop\camera_v1.0\leap-over-the-minefield---solo.camera-2026-04-05\project\iar\Debug_m7_0\Obj\zf_components_14936052685886095442.dir\seekfree_assistant_interface.o
+#        C:\Users\chenqi\Desktop\camera_v1.0\leap-over-the-minefield---solo.camera-2026-04-05\project\iar\Debug_m7_0\Obj\startup_479057977785470282.dir\startup.o
+#        C:\Users\chenqi\Desktop\camera_v1.0\leap-over-the-minefield---solo.camera-2026-04-05\project\iar\Debug_m7_0\Obj\startup_479057977785470282.dir\startup_cm7.o
+#        C:\Users\chenqi\Desktop\camera_v1.0\leap-over-the-minefield---solo.camera-2026-04-05\project\iar\Debug_m7_0\Obj\rev_b_4986922561640112550.dir\system_tviibh4m_cm7.o
+#        C:\Users\chenqi\Desktop\camera_v1.0\leap-over-the-minefield---solo.camera-2026-04-05\project\iar\Debug_m7_0\Obj\zf_common_1201165462030747823.dir\zf_common_clock.o
+#        C:\Users\chenqi\Desktop\camera_v1.0\leap-over-the-minefield---solo.camera-2026-04-05\project\iar\Debug_m7_0\Obj\zf_common_1201165462030747823.dir\zf_common_debug.o
+#        C:\Users\chenqi\Desktop\camera_v1.0\leap-over-the-minefield---solo.camera-2026-04-05\project\iar\Debug_m7_0\Obj\zf_common_1201165462030747823.dir\zf_common_fifo.o
+#        C:\Users\chenqi\Desktop\camera_v1.0\leap-over-the-minefield---solo.camera-2026-04-05\project\iar\Debug_m7_0\Obj\zf_common_1201165462030747823.dir\zf_common_font.o
+#        C:\Users\chenqi\Desktop\camera_v1.0\leap-over-the-minefield---solo.camera-2026-04-05\project\iar\Debug_m7_0\Obj\zf_common_1201165462030747823.dir\zf_common_function.o
+#        C:\Users\chenqi\Desktop\camera_v1.0\leap-over-the-minefield---solo.camera-2026-04-05\project\iar\Debug_m7_0\Obj\zf_common_1201165462030747823.dir\zf_common_interrupt.o
+#        C:\Users\chenqi\Desktop\camera_v1.0\leap-over-the-minefield---solo.camera-2026-04-05\project\iar\Debug_m7_0\Obj\zf_device_6570275422786408770.dir\zf_device_ble6a20.o
+#        C:\Users\chenqi\Desktop\camera_v1.0\leap-over-the-minefield---solo.camera-2026-04-05\project\iar\Debug_m7_0\Obj\zf_device_6570275422786408770.dir\zf_device_dl1a.o
+#        C:\Users\chenqi\Desktop\camera_v1.0\leap-over-the-minefield---solo.camera-2026-04-05\project\iar\Debug_m7_0\Obj\zf_device_6570275422786408770.dir\zf_device_dl1b.o
+#        C:\Users\chenqi\Desktop\camera_v1.0\leap-over-the-minefield---solo.camera-2026-04-05\project\iar\Debug_m7_0\Obj\zf_device_6570275422786408770.dir\zf_device_gnss.o
+#        C:\Users\chenqi\Desktop\camera_v1.0\leap-over-the-minefield---solo.camera-2026-04-05\project\iar\Debug_m7_0\Obj\zf_device_6570275422786408770.dir\zf_device_icm20602.o
+#        C:\Users\chenqi\Desktop\camera_v1.0\leap-over-the-minefield---solo.camera-2026-04-05\project\iar\Debug_m7_0\Obj\zf_device_6570275422786408770.dir\zf_device_imu660ra.o
+#        C:\Users\chenqi\Desktop\camera_v1.0\leap-over-the-minefield---solo.camera-2026-04-05\project\iar\Debug_m7_0\Obj\zf_device_6570275422786408770.dir\zf_device_imu660rb.o
+#        C:\Users\chenqi\Desktop\camera_v1.0\leap-over-the-minefield---solo.camera-2026-04-05\project\iar\Debug_m7_0\Obj\zf_device_6570275422786408770.dir\zf_device_imu963ra.o
+#        C:\Users\chenqi\Desktop\camera_v1.0\leap-over-the-minefield---solo.camera-2026-04-05\project\iar\Debug_m7_0\Obj\zf_device_6570275422786408770.dir\zf_device_ips114.o
+#        C:\Users\chenqi\Desktop\camera_v1.0\leap-over-the-minefield---solo.camera-2026-04-05\project\iar\Debug_m7_0\Obj\zf_device_6570275422786408770.dir\zf_device_ips200.o
+#        C:\Users\chenqi\Desktop\camera_v1.0\leap-over-the-minefield---solo.camera-2026-04-05\project\iar\Debug_m7_0\Obj\zf_device_6570275422786408770.dir\zf_device_ips200pro.o
+#        C:\Users\chenqi\Desktop\camera_v1.0\leap-over-the-minefield---solo.camera-2026-04-05\project\iar\Debug_m7_0\Obj\zf_device_6570275422786408770.dir\zf_device_key.o
+#        C:\Users\chenqi\Desktop\camera_v1.0\leap-over-the-minefield---solo.camera-2026-04-05\project\iar\Debug_m7_0\Obj\zf_device_6570275422786408770.dir\zf_device_menc15a.o
+#        C:\Users\chenqi\Desktop\camera_v1.0\leap-over-the-minefield---solo.camera-2026-04-05\project\iar\Debug_m7_0\Obj\zf_device_6570275422786408770.dir\zf_device_mt9v03x.o
+#        C:\Users\chenqi\Desktop\camera_v1.0\leap-over-the-minefield---solo.camera-2026-04-05\project\iar\Debug_m7_0\Obj\zf_device_6570275422786408770.dir\zf_device_oled.o
+#        C:\Users\chenqi\Desktop\camera_v1.0\leap-over-the-minefield---solo.camera-2026-04-05\project\iar\Debug_m7_0\Obj\zf_device_6570275422786408770.dir\zf_device_tft180.o
+#        C:\Users\chenqi\Desktop\camera_v1.0\leap-over-the-minefield---solo.camera-2026-04-05\project\iar\Debug_m7_0\Obj\zf_device_6570275422786408770.dir\zf_device_tsl1401.o
+#        C:\Users\chenqi\Desktop\camera_v1.0\leap-over-the-minefield---solo.camera-2026-04-05\project\iar\Debug_m7_0\Obj\zf_device_6570275422786408770.dir\zf_device_type.o
+#        C:\Users\chenqi\Desktop\camera_v1.0\leap-over-the-minefield---solo.camera-2026-04-05\project\iar\Debug_m7_0\Obj\zf_device_6570275422786408770.dir\zf_device_uart_receiver.o
+#        C:\Users\chenqi\Desktop\camera_v1.0\leap-over-the-minefield---solo.camera-2026-04-05\project\iar\Debug_m7_0\Obj\zf_device_6570275422786408770.dir\zf_device_wifi_spi.o
+#        C:\Users\chenqi\Desktop\camera_v1.0\leap-over-the-minefield---solo.camera-2026-04-05\project\iar\Debug_m7_0\Obj\zf_device_6570275422786408770.dir\zf_device_wifi_uart.o
+#        C:\Users\chenqi\Desktop\camera_v1.0\leap-over-the-minefield---solo.camera-2026-04-05\project\iar\Debug_m7_0\Obj\zf_device_6570275422786408770.dir\zf_device_wireless_uart.o
+#        C:\Users\chenqi\Desktop\camera_v1.0\leap-over-the-minefield---solo.camera-2026-04-05\project\iar\Debug_m7_0\Obj\zf_driver_11922370083829174090.dir\zf_driver_adc.o
+#        C:\Users\chenqi\Desktop\camera_v1.0\leap-over-the-minefield---solo.camera-2026-04-05\project\iar\Debug_m7_0\Obj\zf_driver_11922370083829174090.dir\zf_driver_delay.o
+#        C:\Users\chenqi\Desktop\camera_v1.0\leap-over-the-minefield---solo.camera-2026-04-05\project\iar\Debug_m7_0\Obj\zf_driver_11922370083829174090.dir\zf_driver_dma.o
+#        C:\Users\chenqi\Desktop\camera_v1.0\leap-over-the-minefield---solo.camera-2026-04-05\project\iar\Debug_m7_0\Obj\zf_driver_11922370083829174090.dir\zf_driver_encoder.o
+#        C:\Users\chenqi\Desktop\camera_v1.0\leap-over-the-minefield---solo.camera-2026-04-05\project\iar\Debug_m7_0\Obj\zf_driver_11922370083829174090.dir\zf_driver_exti.o
+#        C:\Users\chenqi\Desktop\camera_v1.0\leap-over-the-minefield---solo.camera-2026-04-05\project\iar\Debug_m7_0\Obj\zf_driver_11922370083829174090.dir\zf_driver_flash.o
+#        C:\Users\chenqi\Desktop\camera_v1.0\leap-over-the-minefield---solo.camera-2026-04-05\project\iar\Debug_m7_0\Obj\zf_driver_11922370083829174090.dir\zf_driver_gpio.o
+#        C:\Users\chenqi\Desktop\camera_v1.0\leap-over-the-minefield---solo.camera-2026-04-05\project\iar\Debug_m7_0\Obj\zf_driver_11922370083829174090.dir\zf_driver_ipc.o
+#        C:\Users\chenqi\Desktop\camera_v1.0\leap-over-the-minefield---solo.camera-2026-04-05\project\iar\Debug_m7_0\Obj\zf_driver_11922370083829174090.dir\zf_driver_pit.o
+#        C:\Users\chenqi\Desktop\camera_v1.0\leap-over-the-minefield---solo.camera-2026-04-05\project\iar\Debug_m7_0\Obj\zf_driver_11922370083829174090.dir\zf_driver_pwm.o
+#        C:\Users\chenqi\Desktop\camera_v1.0\leap-over-the-minefield---solo.camera-2026-04-05\project\iar\Debug_m7_0\Obj\zf_driver_11922370083829174090.dir\zf_driver_soft_iic.o
+#        C:\Users\chenqi\Desktop\camera_v1.0\leap-over-the-minefield---solo.camera-2026-04-05\project\iar\Debug_m7_0\Obj\zf_driver_11922370083829174090.dir\zf_driver_soft_spi.o
+#        C:\Users\chenqi\Desktop\camera_v1.0\leap-over-the-minefield---solo.camera-2026-04-05\project\iar\Debug_m7_0\Obj\zf_driver_11922370083829174090.dir\zf_driver_spi.o
+#        C:\Users\chenqi\Desktop\camera_v1.0\leap-over-the-minefield---solo.camera-2026-04-05\project\iar\Debug_m7_0\Obj\zf_driver_11922370083829174090.dir\zf_driver_timer.o
+#        C:\Users\chenqi\Desktop\camera_v1.0\leap-over-the-minefield---solo.camera-2026-04-05\project\iar\Debug_m7_0\Obj\zf_driver_11922370083829174090.dir\zf_driver_uart.o
+#        --no_out_extension -o
+#        C:\Users\chenqi\Desktop\camera_v1.0\leap-over-the-minefield---solo.camera-2026-04-05\project\iar\project_config\Debug_m7_0\Exe\cyt4bb7_cm_7_0.out
+#        --config_def _CORE_cm7_0_=0 --config_def _LINK_flash_=0 --map
+#        C:\Users\chenqi\Desktop\camera_v1.0\leap-over-the-minefield---solo.camera-2026-04-05\project\iar\Debug_m7_0\List\cyt4bb7_cm_7_0.map
+#        --config
+#        C:\Users\chenqi\Desktop\camera_v1.0\leap-over-the-minefield---solo.camera-2026-04-05\project\iar\project_config\..\icf\linker_directives_tviibh.icf
+#        --semihosting
+#        C:\Users\chenqi\Desktop\camera_v1.0\leap-over-the-minefield---solo.camera-2026-04-05\project\iar\project_config\..\..\..\libraries\sdk\tviibh4m\src\drivers\crypto\libs\libcrypto_server_cm0plus_iar.a
+#        C:\Users\chenqi\Desktop\camera_v1.0\leap-over-the-minefield---solo.camera-2026-04-05\project\iar\project_config\..\..\..\libraries\zf_device\zf_device_config.a
+#        C:\Users\chenqi\Desktop\camera_v1.0\leap-over-the-minefield---solo.camera-2026-04-05\project\iar\project_config\..\..\..\libraries\sdk\common\hdr\cmsis\dsp\iar_cortexM7lf_math.a
+#        --entry __iar_program_start --vfe --text_out locale --cpu=Cortex-M7
+#        --fpu=VFPv5_d16) --dependencies=n
+#        C:\Users\chenqi\Desktop\camera_v1.0\leap-over-the-minefield---solo.camera-2026-04-05\project\iar\project_config\Debug_m7_0\Exe\cyt4bb7_cm_7_0.out.iar_deps
+#
+###############################################################################
+
+*******************************************************************************
+*** RUNTIME MODEL ATTRIBUTES
+***
+
+CppFlavor       = *
+__CPP_Runtime   = 1
+__Heap_Handler  = Basic
+__SystemLibrary = DLib
+__dlib_version  = 6
+
+
+*******************************************************************************
+*** HEAP SELECTION
+***
+
+The basic heap was selected because --advanced_heap
+was not specified and the application did not appear to
+be primarily optimized for speed.
+
+
+*******************************************************************************
+*** PLACEMENT SUMMARY
+***
+
+"A0":  place at start of [from 0x1008'0000 to 0x1027'ffff] { section .intvec };
+"P1":  place in [from 0x1008'0000 to 0x1027'ffff] { ro };
+"P2":  place in [from 0x2802'0000 to 0x2807'ffff] { rw };
+define block HEAP with size = 1K, alignment = 8 { };
+define block CSTACK with size = 8K, alignment = 8 { };
+define block HEAP_STACK { block HEAP, last block CSTACK };
+"A1":  place at end of [from 0x2802'0000 to 0x2807'ffff] { block HEAP_STACK };
+do not initialize { section .intvec_ram };
+initialize by copy { rw };
+
+No sections matched the following patterns:
+
+  ro section .sflash_app_prot  in "P6"
+  ro section .sflash_nar       in "P4"
+  ro section .sflash_pkey      in "P5"
+  ro section .sflash_toc2      in "P7"
+  ro section .sflash_uf_rows   in "P3"
+  ro section .work_flash       in "P8"
+  section .global_ram_data     in "P9"
+
+
+  Section            Kind         Address  Alignment      Size  Object
+  -------            ----         -------  ---------      ----  ------
+"A0":                                                     0x80
+  .intvec            ro code  0x1008'0000        128      0x80  startup_cm7.o [31]
+                            - 0x1008'0080                 0x80
+
+"P1":                                                   0xa1dc
+  .text              ro code  0x1008'0080          4    0x12e8  camera.o [5]
+  .text              ro code  0x1008'1368          2       0x8  abs.o [50]
+  .text              ro code  0x1008'1370          4      0x66  ABImemset.o [52]
+  .text              ro code  0x1008'13d6          2      0x26  hypot64.o [51]
+  .text              ro code  0x1008'13fc          4     0x208  iar_Hypot64.o [51]
+  .text              ro code  0x1008'1604          4     0x104  ldexp.o [51]
+  .text              ro code  0x1008'1708          4      0x88  frexp.o [51]
+  .text              ro code  0x1008'1790          4      0x1e  sqrt.o [51]
+  .text              ro code  0x1008'17ae          2      0x7e  lz77_init_single.o [52]
+  .text              ro code  0x1008'182c          4     0xeb6  xprintffull_nomb.o [50]
+  .text              ro code  0x1008'26e2          2       0xa  xsprout.o [50]
+  .text              ro code  0x1008'26ec          4      0x16  strchr.o [52]
+  .text              ro code  0x1008'2704          4      0x40  xfail_s.o [50]
+  .text              ro code  0x1008'2744          4      0x36  strlen.o [52]
+  .text              ro code  0x1008'277c          4      0x58  memchr.o [52]
+  .text              ro code  0x1008'27d4          4      0xa6  ABImemcpy.o [52]
+  .text              ro code  0x1008'287c          4      0x34  DblCmpLe.o [51]
+  .text              ro code  0x1008'28b0          4      0x34  DblCmpGe.o [51]
+  .text              ro code  0x1008'28e4          2       0xe  DblToS32.o [51]
+  .text              ro code  0x1008'28f2          2       0xe  S32ToDbl.o [51]
+  .text              ro code  0x1008'2900          2      0x12  DblSub.o [51]
+  .text              ro code  0x1008'2912          2      0x12  DblDiv.o [51]
+  .text              ro code  0x1008'2924          2       0xe  DblToU32.o [51]
+  .text              ro code  0x1008'2932          2       0xe  U32ToDbl.o [51]
+  .text              ro code  0x1008'2940          2      0x12  DblMul.o [51]
+  .text              ro code  0x1008'2954          4     0x230  I64DivMod.o [52]
+  .text              ro code  0x1008'2b84          2       0x6  abort.o [50]
+  .text              ro code  0x1008'2b8c          4       0x2  I64DivZer.o [52]
+  .text              ro code  0x1008'2b90          4      0x14  exit.o [53]
+  .text              ro code  0x1008'2ba4          4     0xa4c  zf_device_tft180.o [48]
+  .text              ro code  0x1008'35f0          4     0x948  zf_driver_spi.o [49]
+  .text              ro code  0x1008'3f38          4     0x424  zf_common_debug.o [46]
+  .text              ro code  0x1008'435c          2      0x16  vla_alloc.o [50]
+  .text              ro code  0x1008'4374          4     0x188  zf_driver_gpio.o [49]
+  .text              ro code  0x1008'44fc          4     0x2cc  zf_driver_delay.o [49]
+  .text              ro code  0x1008'47c8          4     0x194  cy_gpio.o [14]
+  .text              ro code  0x1008'495c          4     0x1dc  cy_scb_spi.o [24]
+  .text              ro code  0x1008'4b38          4     0x984  zf_driver_uart.o [49]
+  .text              ro code  0x1008'54bc          4      0x40  sprintf.o [50]
+  .text              ro code  0x1008'54fc          4     0x448  zf_common_fifo.o [46]
+  .text              ro code  0x1008'5944          4      0xe2  zf_common_interrupt.o [46]
+  .text              ro code  0x1008'5a28          4     0x13c  heap0.o [50]
+  .text              ro code  0x1008'5b64          2       0x4  heaptramp0.o [50]
+  .text              ro code  0x1008'5b68          4     0x1b0  cy_tcpwm_counter.o [43]
+  .text              ro code  0x1008'5d18          2       0xc  cy_tcpwm.o [43]
+  .text              ro code  0x1008'5d24          4       0x6  ABImemclr4.o [52]
+  .text              ro code  0x1008'5d2c          4     0x2e8  cy_scb_uart.o [24]
+  .text              ro code  0x1008'6014          4      0x28  zf_driver_pwm.o [49]
+  .text              ro code  0x1008'603c          4      0xa8  cy_sysint.o [35]
+  .text              ro code  0x1008'60e4          4      0x2c  xgetmemchunk.o [50]
+  .text              ro code  0x1008'6110          4      0x32  ABImemset48.o [52]
+  .text              ro code  0x1008'6144          4     0x8e8  cy_sysclk.o [33]
+  .text              ro code  0x1008'6a2c          4      0x70  strncpy.o [52]
+  .text              ro code  0x1008'6a9c          4      0xa8  cy_syslib.o [36]
+  .text              ro code  0x1008'6b44          2       0x2  cy_syslib.o [36]
+  .text              ro code  0x1008'6b48          4     0x858  zf_device_config_mt9v03x.o [54]
+  .text              ro code  0x1008'73a0          4     0x62c  zf_driver_soft_iic.o [49]
+  .text              ro code  0x1008'79cc          4     0x764  main_cm7_0.o [45]
+  .text              ro code  0x1008'8130          4      0x1c  zf_common_clock.o [46]
+  .text              ro code  0x1008'814c          4     0x2d0  zf_driver_timer.o [49]
+  .text              ro code  0x1008'841c          4     0x458  zf_device_mt9v03x.o [48]
+  .text              ro code  0x1008'8874          4     0x154  system_tviibh4m_cm7.o [22]
+  .text              ro code  0x1008'89c8          4       0x8  startup_cm7.o [31]
+  .text              ro code  0x1008'89d0          4       0x6  startup_cm7.o [31]
+  .rodata            const    0x1008'89d8          4     0x5f0  zf_common_font.o [46]
+  .rodata            const    0x1008'8fc8          4     0x228  zf_common_font.o [46]
+  .text              ro code  0x1008'91f0          4     0x208  startup.o [31]
+  .text              ro code  0x1008'93f8          4     0x198  cy_interrupt_map.o [23]
+  .text              ro code  0x1008'9590          4     0x114  zf_device_gnss.o [48]
+  .text              ro code  0x1008'96a4          2      0x2a  strncmp.o [50]
+  .rodata            const    0x1008'96d0          4      0xe0  camera.o [5]
+  .rodata            const    0x1008'97b0          4      0xe0  camera.o [5]
+  .text              ro code  0x1008'9890          4      0xb0  startup_cm7.o [31]
+  .rodata            const    0x1008'9940          4      0x90  system_tviibh4m_cm7.o [22]
+  .rodata            const    0x1008'99d0          4      0x8c  cy_sysclk.o [33]
+  .rodata            const    0x1008'9a5c          4      0x8c  cy_sysclk.o [33]
+  .rodata            const    0x1008'9ae8          4      0x80  zf_driver_soft_iic.o [49]
+  .rodata            const    0x1008'9b68          4      0x7c  zf_common_fifo.o [46]
+  .rodata            const    0x1008'9be4          4      0x7c  zf_device_tft180.o [48]
+  .rodata            const    0x1008'9c60          4      0x7c  zf_driver_spi.o [49]
+  .rodata            const    0x1008'9cdc          4      0x7c  zf_driver_uart.o [49]
+  .text              ro code  0x1008'9d58          4      0x74  cm7_0_isr.o [45]
+  .text              ro code  0x1008'9dcc          2      0x38  zero_init3.o [52]
+  .rodata            const    0x1008'9e04          4      0x28  zf_device_mt9v03x.o [48]
+  .text              ro code  0x1008'9e2c          4      0x28  data_init.o [52]
+  .text              ro code  0x1008'9e54          4      0x22  fpinit_M.o [51]
+  .iar.init_table    const    0x1008'9e78          4      0x20  - Linker created -
+  .text              ro code  0x1008'9e98          4      0x20  startup_cm7.o [31]
+  .text              ro code  0x1008'9ec0         16      0x1e  cy_syslib_iar.o [36]
+  .text              ro code  0x1008'9ee0          4      0x1e  cmain.o [52]
+  .text              ro code  0x1008'9f00          4       0x4  startup_cm7.o [31]
+  .text              ro code  0x1008'9f04          2       0x4  exit.o [50]
+  .text              ro code  0x1008'9f08          4       0xa  cexit.o [52]
+  .rodata            const    0x1008'9f14          4      0x1c  zf_common_debug.o [46]
+  .text              ro code  0x1008'9f30          4      0x1c  startup_cm7.o [31]
+  .text              ro code  0x1008'9f4c          4      0x1c  cstartup_M.o [52]
+  .rodata            const    0x1008'9f68          4      0x18  startup.o [31]
+  .rodata            const    0x1008'9f80          4      0x18  system_tviibh4m_cm7.o [22]
+  .rodata            const    0x1008'9f98          4      0x18  zf_common_debug.o [46]
+  .rodata            const    0x1008'9fb0          4      0x10  main_cm7_0.o [45]
+  .rodata            const    0x1008'9fc0          4      0x10  main_cm7_0.o [45]
+  .rodata            const    0x1008'9fd0          4      0x10  main_cm7_0.o [45]
+  .rodata            const    0x1008'9fe0          4      0x10  zf_common_debug.o [46]
+  .rodata            const    0x1008'9ff0          4      0x10  zf_common_debug.o [46]
+  .rodata            const    0x1008'a000          4       0xc  main_cm7_0.o [45]
+  .rodata            const    0x1008'a00c          4       0xc  zf_common_debug.o [46]
+  .rodata            const    0x1008'a018          4       0xc  zf_common_debug.o [46]
+  .text              ro code  0x1008'a024          2       0xc  cy_syslib.o [36]
+  .rodata            const    0x1008'a030          4       0x8  cy_sysclk.o [33]
+  .rodata            const    0x1008'a038          4       0x4  cy_interrupt_map.o [23]
+  .rodata            const    0x1008'a03c          4       0x4  cy_interrupt_map.o [23]
+  .rodata            const    0x1008'a040          4       0x4  cy_interrupt_map.o [23]
+  .rodata            const    0x1008'a044          4       0x4  cy_interrupt_map.o [23]
+  .rodata            const    0x1008'a048          4       0x4  cy_interrupt_map.o [23]
+  .rodata            const    0x1008'a04c          4       0x4  cy_interrupt_map.o [23]
+  .rodata            const    0x1008'a050          4       0x4  cy_interrupt_map.o [23]
+  .rodata            const    0x1008'a054          4       0x4  cy_interrupt_map.o [23]
+  .rodata            const    0x1008'a058          4       0x4  cy_scb_spi.o [24]
+  .rodata            const    0x1008'a05c          4       0x4  cy_scb_spi.o [24]
+  .rodata            const    0x1008'a060          4       0x4  cy_scb_spi.o [24]
+  .rodata            const    0x1008'a064          4       0x4  cy_scb_spi.o [24]
+  .rodata            const    0x1008'a068          4       0x4  cy_scb_uart.o [24]
+  .rodata            const    0x1008'a06c          4       0x4  cy_scb_uart.o [24]
+  .rodata            const    0x1008'a070          4       0x4  cy_scb_uart.o [24]
+  .rodata            const    0x1008'a074          4       0x4  cy_scb_uart.o [24]
+  .rodata            const    0x1008'a078          4       0x4  cy_scb_uart.o [24]
+  .rodata            const    0x1008'a07c          4       0x4  cy_scb_uart.o [24]
+  .rodata            const    0x1008'a080          4       0x4  cy_scb_uart.o [24]
+  .rodata            const    0x1008'a084          4       0x4  cy_scb_uart.o [24]
+  .rodata            const    0x1008'a088          4       0x4  cy_scb_uart.o [24]
+  .rodata            const    0x1008'a08c          4       0x4  cy_scb_uart.o [24]
+  .rodata            const    0x1008'a090          4       0x4  cy_sysint.o [35]
+  .rodata            const    0x1008'a094          4       0x4  cy_sysint.o [35]
+  .rodata            const    0x1008'a098          4       0x4  cy_tcpwm_counter.o [43]
+  .rodata            const    0x1008'a09c          4       0x4  cy_tcpwm_counter.o [43]
+  .rodata            const    0x1008'a0a0          4       0x4  cy_tcpwm_counter.o [43]
+  .rodata            const    0x1008'a0a4          4       0x4  cy_tcpwm_counter.o [43]
+  .rodata            const    0x1008'a0a8          4       0x4  cy_tcpwm_counter.o [43]
+  .text              ro code  0x1008'a0ac          4       0x4  startup_cm7.o [31]
+  .text              ro code  0x1008'a0b0          4       0x4  startup_cm7.o [31]
+  .text              ro code  0x1008'a0b4          4       0x4  startup_cm7.o [31]
+  .text              ro code  0x1008'a0b8          4       0x4  startup_cm7.o [31]
+  .text              ro code  0x1008'a0bc          4       0x4  startup_cm7.o [31]
+  .text              ro code  0x1008'a0c0          4       0x4  startup_cm7.o [31]
+  .text              ro code  0x1008'a0c4          4       0x4  startup_cm7.o [31]
+  .text              ro code  0x1008'a0c8          4       0x4  startup_cm7.o [31]
+  .text              ro code  0x1008'a0cc          4       0x4  startup_cm7.o [31]
+  .text              ro code  0x1008'a0d0          4       0x4  startup_cm7.o [31]
+  .text              ro code  0x1008'a0d4          4       0x4  startup_cm7.o [31]
+  .text              ro code  0x1008'a0d8          4       0x4  startup_cm7.o [31]
+  .text              ro code  0x1008'a0dc          4       0x4  startup_cm7.o [31]
+  .text              ro code  0x1008'a0e0          4       0x4  startup_cm7.o [31]
+  .text              ro code  0x1008'a0e4          4       0x4  startup_cm7.o [31]
+  .text              ro code  0x1008'a0e8          4       0x2  zf_device_type.o [48]
+  .rodata            const    0x1008'a0ea                  0x0  zero_init3.o [52]
+  .rodata            const    0x1008'a0ea                  0x0  lz77_init_single.o [52]
+  Initializer bytes  const    0x1008'a0ea                 0x87  <for P2-1>
+                            - 0x1008'a171               0xa0f1
+
+Absolute sections, part 1 of 2:                            0x4
+  .noinit            uninit   0x2800'6bf0                  0x2  zf_device_mt9v03x.o [48]
+  .noinit            uninit   0x2800'6bf2                  0x2  zf_device_mt9v03x.o [48]
+                            - 0x2800'6bf4                  0x4
+
+Absolute sections, part 2 of 2:                         0x5820
+  .noinit            uninit   0x2802'6024               0x5820  zf_device_mt9v03x.o [48]
+                            - 0x2802'b844               0x5820
+
+"P2", part 1 of 3:                                       0x78d
+  P2-1                        0x2802'b844                0x78d  <Init block>
+    .data            inited   0x2802'b844          4      0x20  camera.o [5]
+    .data            inited   0x2802'b864          4      0x20  camera.o [5]
+    .data            inited   0x2802'b884          4     0x6ec  cy_interrupt_map.o [23]
+    .data            inited   0x2802'bf70          4       0x4  cy_interrupt_map.o [23]
+    .data            inited   0x2802'bf74          4       0x4  zf_device_type.o [48]
+    .data            inited   0x2802'bf78          4       0x4  zf_device_type.o [48]
+    .data            inited   0x2802'bf7c          4      0x10  zf_driver_spi.o [49]
+    .data            inited   0x2802'bf8c          4      0x1c  zf_driver_uart.o [49]
+    .data            inited   0x2802'bfa8          4      0x1c  zf_driver_uart.o [49]
+    .data            inited   0x2802'bfc4          2       0x2  zf_device_tft180.o [48]
+    .data            inited   0x2802'bfc6          2       0x2  zf_device_tft180.o [48]
+    .data            inited   0x2802'bfc8          2       0x2  zf_device_tft180.o [48]
+    .data            inited   0x2802'bfca          2       0x2  zf_device_tft180.o [48]
+    .data            inited   0x2802'bfcc          2       0x2  zf_driver_delay.o [49]
+    .data            inited   0x2802'bfce                  0x1  zf_common_debug.o [46]
+    .data            inited   0x2802'bfcf                  0x1  zf_device_tft180.o [48]
+    .data            inited   0x2802'bfd0                  0x1  zf_driver_delay.o [49]
+                            - 0x2802'bfd1                0x78d
+
+"P2", part 2 of 3:                                    0x1'0d28
+  .bss               zero     0x2802'bfd4          4    0x5820  camera.o [5]
+  .bss               zero     0x2803'17f4          4    0x5820  camera.o [5]
+  .bss               zero     0x2803'7014          4    0x5820  zf_device_mt9v03x.o [48]
+  .bss               zero     0x2803'c834          4     0x188  zf_driver_uart.o [49]
+  .bss               zero     0x2803'c9bc          4      0x80  zf_device_gnss.o [48]
+  .bss               zero     0x2803'ca3c          4      0x80  zf_device_gnss.o [48]
+  .bss               zero     0x2803'cabc          4      0x80  zf_device_gnss.o [48]
+  .bss               zero     0x2803'cb3c          4      0x70  cy_syslib.o [36]
+  .bss               zero     0x2803'cbac          4      0x40  zf_common_debug.o [46]
+  .bss               zero     0x2803'cbec          4      0x18  cy_sysclk.o [33]
+  .bss               zero     0x2803'cc04          4      0x18  cy_syslib.o [36]
+  .bss               zero     0x2803'cc1c          4      0x18  zf_common_debug.o [46]
+  .bss               zero     0x2803'cc34          4      0x18  zf_device_gnss.o [48]
+  .bss               zero     0x2803'cc4c          4      0x14  zf_common_debug.o [46]
+  .bss               zero     0x2803'cc60          4      0x10  zf_device_config_mt9v03x.o [54]
+  .bss               zero     0x2803'cc70          4       0x4  cy_syslib.o [36]
+  .bss               zero     0x2803'cc78          8       0x8  main_cm7_0.o [45]
+  .bss               zero     0x2803'cc80          8       0x8  main_cm7_0.o [45]
+  .bss               zero     0x2803'cc88          8       0x8  main_cm7_0.o [45]
+  .bss               zero     0x2803'cc90          8       0x8  main_cm7_0.o [45]
+  .bss               zero     0x2803'cc98          4       0x8  zf_driver_uart.o [49]
+  .bss               zero     0x2803'cca0          4       0x8  zf_driver_uart.o [49]
+  .bss               zero     0x2803'cca8          4       0x8  heap0.o [50]
+  .bss               zero     0x2803'ccb0          4       0x4  system_tviibh4m_cm7.o [22]
+  .bss               zero     0x2803'ccb4          4       0x4  system_tviibh4m_cm7.o [22]
+  .bss               zero     0x2803'ccb8          4       0x4  system_tviibh4m_cm7.o [22]
+  .bss               zero     0x2803'ccbc          4       0x4  system_tviibh4m_cm7.o [22]
+  .bss               zero     0x2803'ccc0          4       0x4  system_tviibh4m_cm7.o [22]
+  .bss               zero     0x2803'ccc4          4       0x4  zf_common_clock.o [46]
+  .bss               zero     0x2803'ccc8          4       0x4  zf_common_interrupt.o [46]
+  .bss               zero     0x2803'cccc          4       0x4  zf_driver_spi.o [49]
+  .bss               zero     0x2803'ccd0          4       0x4  zf_driver_timer.o [49]
+  .bss               zero     0x2803'ccd4          4       0x4  zf_device_config_mt9v03x.o [54]
+  .bss               zero     0x2803'ccd8          4       0x4  zf_device_config_mt9v03x.o [54]
+  .bss               zero     0x2803'ccdc          4       0x4  zf_device_config_mt9v03x.o [54]
+  .bss               zero     0x2803'cce0          4       0x4  zf_device_config_mt9v03x.o [54]
+  .bss               zero     0x2803'cce4          4       0x4  zf_device_config_mt9v03x.o [54]
+  .bss               zero     0x2803'cce8          4       0x4  xgetmemchunk.o [50]
+  .bss               zero     0x2803'ccec          4       0x4  xfail_s.o [50]
+  .bss               zero     0x2803'ccf0                  0x1  cy_sysclk.o [33]
+  .bss               zero     0x2803'ccf1                  0x1  zf_common_debug.o [46]
+  .bss               zero     0x2803'ccf2                  0x1  zf_common_debug.o [46]
+  .bss               zero     0x2803'ccf3                  0x1  zf_common_debug.o [46]
+  .bss               zero     0x2803'ccf4                  0x1  zf_device_gnss.o [48]
+  .bss               zero     0x2803'ccf5                  0x1  zf_device_gnss.o [48]
+  .bss               zero     0x2803'ccf6                  0x1  zf_device_gnss.o [48]
+  .bss               zero     0x2803'ccf7                  0x1  zf_device_gnss.o [48]
+  .bss               zero     0x2803'ccf8                  0x1  zf_device_gnss.o [48]
+  .bss               zero     0x2803'ccf9                  0x1  zf_device_mt9v03x.o [48]
+  .bss               zero     0x2803'ccfa                  0x1  zf_device_mt9v03x.o [48]
+  .bss               zero     0x2803'ccfb                  0x1  zf_device_tft180.o [48]
+                            - 0x2803'ccfc             0x1'0d28
+
+"P2", part 3 of 3:                                        0x80
+  .intvec_ram        uninit   0x2803'cd00        128      0x80  startup_cm7.o [31]
+                            - 0x2803'cd80                 0x80
+
+"A1":                                                   0x2400
+  HEAP_STACK                  0x2807'dc00               0x2400  <Block>
+    HEAP                      0x2807'dc00          8     0x400  <Block>
+      HEAP           uninit   0x2807'dc00                0x400  <Block tail>
+    CSTACK                    0x2807'e000          8    0x2000  <Block>
+      CSTACK         uninit   0x2807'e000               0x2000  <Block tail>
+                            - 0x2808'0000               0x2400
+
+Unused ranges:
+
+         From           To       Size
+         ----           --       ----
+  0x1008'a25c  0x1027'ffff  0x1f'5da4
+  0x2802'0000  0x2802'6023     0x6024
+  0x2802'bfd1  0x2802'bfd3        0x3
+  0x2803'ccfc  0x2803'ccff        0x4
+  0x2803'cd80  0x2807'dbff   0x4'0e80
+
+
+*******************************************************************************
+*** INIT TABLE
+***
+
+          Address      Size
+          -------      ----
+Zero (__iar_zero_init3)
+    1 destination range, total size 0x1'0d28:
+          0x2802'bfd4  0x1'0d28
+
+Copy/lz77 (__iar_lz77_init_single3)
+    1 source range, total size 0x87 (6% of destination):
+          0x1008'a0ea      0x87
+    1 destination range, total size 0x78d:
+          0x2802'b844     0x78d
+
+
+
+*******************************************************************************
+*** MODULE SUMMARY
+***
+
+    Module                      ro code  ro data  rw data  rw data
+                                                            (abs)
+    ------                      -------  -------  -------  -------
+command line/config:
+    --------------------------------------------------------------
+    Total:
+
+C:\Users\chenqi\Desktop\camera_v1.0\leap-over-the-minefield---solo.camera-2026-04-05\project\iar\Debug_m7_0\Obj\adc_11722776235721520015.dir: [1]
+    --------------------------------------------------------------
+    Total:
+
+C:\Users\chenqi\Desktop\camera_v1.0\leap-over-the-minefield---solo.camera-2026-04-05\project\iar\Debug_m7_0\Obj\audioss_1346650047966882938.dir: [2]
+    --------------------------------------------------------------
+    Total:
+
+C:\Users\chenqi\Desktop\camera_v1.0\leap-over-the-minefield---solo.camera-2026-04-05\project\iar\Debug_m7_0\Obj\button_4990804375159372270.dir: [3]
+    --------------------------------------------------------------
+    Total:
+
+C:\Users\chenqi\Desktop\camera_v1.0\leap-over-the-minefield---solo.camera-2026-04-05\project\iar\Debug_m7_0\Obj\canfd_1800690984773873875.dir: [4]
+    --------------------------------------------------------------
+    Total:
+
+C:\Users\chenqi\Desktop\camera_v1.0\leap-over-the-minefield---solo.camera-2026-04-05\project\iar\Debug_m7_0\Obj\code_17896468042025673432.dir: [5]
+    camera.o                      4'840      452   45'184
+    --------------------------------------------------------------
+    Total:                        4'840      452   45'184
+
+C:\Users\chenqi\Desktop\camera_v1.0\leap-over-the-minefield---solo.camera-2026-04-05\project\iar\Debug_m7_0\Obj\cpu_15938736945165268644.dir: [6]
+    --------------------------------------------------------------
+    Total:
+
+C:\Users\chenqi\Desktop\camera_v1.0\leap-over-the-minefield---solo.camera-2026-04-05\project\iar\Debug_m7_0\Obj\crypto_1190170608956581615.dir: [7]
+    --------------------------------------------------------------
+    Total:
+
+C:\Users\chenqi\Desktop\camera_v1.0\leap-over-the-minefield---solo.camera-2026-04-05\project\iar\Debug_m7_0\Obj\dma_12106025507578611576.dir: [8]
+    --------------------------------------------------------------
+    Total:
+
+C:\Users\chenqi\Desktop\camera_v1.0\leap-over-the-minefield---solo.camera-2026-04-05\project\iar\Debug_m7_0\Obj\eth_phy_18133017486186456677.dir: [9]
+    --------------------------------------------------------------
+    Total:
+
+C:\Users\chenqi\Desktop\camera_v1.0\leap-over-the-minefield---solo.camera-2026-04-05\project\iar\Debug_m7_0\Obj\ethernet_6029839089178797009.dir: [10]
+    --------------------------------------------------------------
+    Total:
+
+C:\Users\chenqi\Desktop\camera_v1.0\leap-over-the-minefield---solo.camera-2026-04-05\project\iar\Debug_m7_0\Obj\evtgen_3404189088603873129.dir: [11]
+    --------------------------------------------------------------
+    Total:
+
+C:\Users\chenqi\Desktop\camera_v1.0\leap-over-the-minefield---solo.camera-2026-04-05\project\iar\Debug_m7_0\Obj\flash_8529866181315662935.dir: [12]
+    --------------------------------------------------------------
+    Total:
+
+C:\Users\chenqi\Desktop\camera_v1.0\leap-over-the-minefield---solo.camera-2026-04-05\project\iar\Debug_m7_0\Obj\flash_864493325053435817.dir: [13]
+    --------------------------------------------------------------
+    Total:
+
+C:\Users\chenqi\Desktop\camera_v1.0\leap-over-the-minefield---solo.camera-2026-04-05\project\iar\Debug_m7_0\Obj\gpio_3999404635324069351.dir: [14]
+    cy_gpio.o                       404
+    --------------------------------------------------------------
+    Total:                          404
+
+C:\Users\chenqi\Desktop\camera_v1.0\leap-over-the-minefield---solo.camera-2026-04-05\project\iar\Debug_m7_0\Obj\ipc_10145506163450686023.dir: [15]
+    --------------------------------------------------------------
+    Total:
+
+C:\Users\chenqi\Desktop\camera_v1.0\leap-over-the-minefield---solo.camera-2026-04-05\project\iar\Debug_m7_0\Obj\lin_18429031207028094880.dir: [16]
+    --------------------------------------------------------------
+    Total:
+
+C:\Users\chenqi\Desktop\camera_v1.0\leap-over-the-minefield---solo.camera-2026-04-05\project\iar\Debug_m7_0\Obj\lvd_6353935867039560245.dir: [17]
+    --------------------------------------------------------------
+    Total:
+
+C:\Users\chenqi\Desktop\camera_v1.0\leap-over-the-minefield---solo.camera-2026-04-05\project\iar\Debug_m7_0\Obj\mcwdt_4052485907822033969.dir: [18]
+    --------------------------------------------------------------
+    Total:
+
+C:\Users\chenqi\Desktop\camera_v1.0\leap-over-the-minefield---solo.camera-2026-04-05\project\iar\Debug_m7_0\Obj\mpu_5663187252346826382.dir: [19]
+    --------------------------------------------------------------
+    Total:
+
+C:\Users\chenqi\Desktop\camera_v1.0\leap-over-the-minefield---solo.camera-2026-04-05\project\iar\Debug_m7_0\Obj\power_14453085144426420577.dir: [20]
+    --------------------------------------------------------------
+    Total:
+
+C:\Users\chenqi\Desktop\camera_v1.0\leap-over-the-minefield---solo.camera-2026-04-05\project\iar\Debug_m7_0\Obj\prot_10722960861768657883.dir: [21]
+    --------------------------------------------------------------
+    Total:
+
+C:\Users\chenqi\Desktop\camera_v1.0\leap-over-the-minefield---solo.camera-2026-04-05\project\iar\Debug_m7_0\Obj\rev_b_4986922561640112550.dir: [22]
+    system_tviibh4m_cm7.o           340      168       20
+    --------------------------------------------------------------
+    Total:                          340      168       20
+
+C:\Users\chenqi\Desktop\camera_v1.0\leap-over-the-minefield---solo.camera-2026-04-05\project\iar\Debug_m7_0\Obj\rev_b_6162237342861132223.dir: [23]
+    cy_interrupt_map.o              408      156    1'776
+    --------------------------------------------------------------
+    Total:                          408      156    1'776
+
+C:\Users\chenqi\Desktop\camera_v1.0\leap-over-the-minefield---solo.camera-2026-04-05\project\iar\Debug_m7_0\Obj\scb_15490842639181808494.dir: [24]
+    cy_scb_spi.o                    476       16
+    cy_scb_uart.o                   744       40
+    --------------------------------------------------------------
+    Total:                        1'220       56
+
+C:\Users\chenqi\Desktop\camera_v1.0\leap-over-the-minefield---solo.camera-2026-04-05\project\iar\Debug_m7_0\Obj\sd_host_2982766354293506895.dir: [25]
+    --------------------------------------------------------------
+    Total:
+
+C:\Users\chenqi\Desktop\camera_v1.0\leap-over-the-minefield---solo.camera-2026-04-05\project\iar\Debug_m7_0\Obj\semihosting_143864889731838620.dir: [26]
+    --------------------------------------------------------------
+    Total:
+
+C:\Users\chenqi\Desktop\camera_v1.0\leap-over-the-minefield---solo.camera-2026-04-05\project\iar\Debug_m7_0\Obj\smartio_5451710003740070188.dir: [27]
+    --------------------------------------------------------------
+    Total:
+
+C:\Users\chenqi\Desktop\camera_v1.0\leap-over-the-minefield---solo.camera-2026-04-05\project\iar\Debug_m7_0\Obj\smif_427648126384146252.dir: [28]
+    --------------------------------------------------------------
+    Total:
+
+C:\Users\chenqi\Desktop\camera_v1.0\leap-over-the-minefield---solo.camera-2026-04-05\project\iar\Debug_m7_0\Obj\smif_mem_6470536964353725183.dir: [29]
+    --------------------------------------------------------------
+    Total:
+
+C:\Users\chenqi\Desktop\camera_v1.0\leap-over-the-minefield---solo.camera-2026-04-05\project\iar\Debug_m7_0\Obj\srom_13018798572330080582.dir: [30]
+    --------------------------------------------------------------
+    Total:
+
+C:\Users\chenqi\Desktop\camera_v1.0\leap-over-the-minefield---solo.camera-2026-04-05\project\iar\Debug_m7_0\Obj\startup_479057977785470282.dir: [31]
+    startup.o                       520       24
+    startup_cm7.o                   442               128
+    --------------------------------------------------------------
+    Total:                          962       24      128
+
+C:\Users\chenqi\Desktop\camera_v1.0\leap-over-the-minefield---solo.camera-2026-04-05\project\iar\Debug_m7_0\Obj\sw_timer_4215635015939382130.dir: [32]
+    --------------------------------------------------------------
+    Total:
+
+C:\Users\chenqi\Desktop\camera_v1.0\leap-over-the-minefield---solo.camera-2026-04-05\project\iar\Debug_m7_0\Obj\sysclk_16149231235676103872.dir: [33]
+    cy_sysclk.o                   2'280      288       25
+    --------------------------------------------------------------
+    Total:                        2'280      288       25
+
+C:\Users\chenqi\Desktop\camera_v1.0\leap-over-the-minefield---solo.camera-2026-04-05\project\iar\Debug_m7_0\Obj\sysflt_12293435975120599261.dir: [34]
+    --------------------------------------------------------------
+    Total:
+
+C:\Users\chenqi\Desktop\camera_v1.0\leap-over-the-minefield---solo.camera-2026-04-05\project\iar\Debug_m7_0\Obj\sysint_7435970359207984181.dir: [35]
+    cy_sysint.o                     168        8
+    --------------------------------------------------------------
+    Total:                          168        8
+
+C:\Users\chenqi\Desktop\camera_v1.0\leap-over-the-minefield---solo.camera-2026-04-05\project\iar\Debug_m7_0\Obj\syslib_16330585751512546975.dir: [36]
+    cy_syslib.o                     182               140
+    cy_syslib_iar.o                  30
+    --------------------------------------------------------------
+    Total:                          212               140
+
+C:\Users\chenqi\Desktop\camera_v1.0\leap-over-the-minefield---solo.camera-2026-04-05\project\iar\Debug_m7_0\Obj\syspm_10887939769544754770.dir: [37]
+    --------------------------------------------------------------
+    Total:
+
+C:\Users\chenqi\Desktop\camera_v1.0\leap-over-the-minefield---solo.camera-2026-04-05\project\iar\Debug_m7_0\Obj\sysreghc_17676636058511625587.dir: [38]
+    --------------------------------------------------------------
+    Total:
+
+C:\Users\chenqi\Desktop\camera_v1.0\leap-over-the-minefield---solo.camera-2026-04-05\project\iar\Debug_m7_0\Obj\sysreset_14586141425677365288.dir: [39]
+    --------------------------------------------------------------
+    Total:
+
+C:\Users\chenqi\Desktop\camera_v1.0\leap-over-the-minefield---solo.camera-2026-04-05\project\iar\Debug_m7_0\Obj\sysrtc_10747768817563771611.dir: [40]
+    --------------------------------------------------------------
+    Total:
+
+C:\Users\chenqi\Desktop\camera_v1.0\leap-over-the-minefield---solo.camera-2026-04-05\project\iar\Debug_m7_0\Obj\systick_16016591671695740695.dir: [41]
+    --------------------------------------------------------------
+    Total:
+
+C:\Users\chenqi\Desktop\camera_v1.0\leap-over-the-minefield---solo.camera-2026-04-05\project\iar\Debug_m7_0\Obj\syswdt_9118657615806274156.dir: [42]
+    --------------------------------------------------------------
+    Total:
+
+C:\Users\chenqi\Desktop\camera_v1.0\leap-over-the-minefield---solo.camera-2026-04-05\project\iar\Debug_m7_0\Obj\tcpwm_422923530147891246.dir: [43]
+    cy_tcpwm.o                       12
+    cy_tcpwm_counter.o              432       20
+    --------------------------------------------------------------
+    Total:                          444       20
+
+C:\Users\chenqi\Desktop\camera_v1.0\leap-over-the-minefield---solo.camera-2026-04-05\project\iar\Debug_m7_0\Obj\trigmux_9729677290734583340.dir: [44]
+    --------------------------------------------------------------
+    Total:
+
+C:\Users\chenqi\Desktop\camera_v1.0\leap-over-the-minefield---solo.camera-2026-04-05\project\iar\Debug_m7_0\Obj\user_8514941877209965082.dir: [45]
+    cm7_0_isr.o                     116
+    main_cm7_0.o                  1'892       60       32
+    --------------------------------------------------------------
+    Total:                        2'008       60       32
+
+C:\Users\chenqi\Desktop\camera_v1.0\leap-over-the-minefield---solo.camera-2026-04-05\project\iar\Debug_m7_0\Obj\zf_common_1201165462030747823.dir: [46]
+    zf_common_clock.o                28                 4
+    zf_common_debug.o             1'060      108      112
+    zf_common_fifo.o              1'096      124
+    zf_common_font.o                       2'072
+    zf_common_interrupt.o           226                 4
+    --------------------------------------------------------------
+    Total:                        2'410    2'304      120
+
+C:\Users\chenqi\Desktop\camera_v1.0\leap-over-the-minefield---solo.camera-2026-04-05\project\iar\Debug_m7_0\Obj\zf_components_14936052685886095442.dir: [47]
+    --------------------------------------------------------------
+    Total:
+
+C:\Users\chenqi\Desktop\camera_v1.0\leap-over-the-minefield---solo.camera-2026-04-05\project\iar\Debug_m7_0\Obj\zf_device_6570275422786408770.dir: [48]
+    zf_device_gnss.o                276               413
+    zf_device_mt9v03x.o           1'112       40   22'562   22'564
+    zf_device_tft180.o            2'636      124       10
+    zf_device_type.o                  2        1        8
+    --------------------------------------------------------------
+    Total:                        4'026      165   22'993   22'564
+
+C:\Users\chenqi\Desktop\camera_v1.0\leap-over-the-minefield---solo.camera-2026-04-05\project\iar\Debug_m7_0\Obj\zf_driver_11922370083829174090.dir: [49]
+    zf_driver_delay.o               716        1        3
+    zf_driver_gpio.o                392
+    zf_driver_pwm.o                  40
+    zf_driver_soft_iic.o          1'580      128
+    zf_driver_spi.o               2'376      125       20
+    zf_driver_timer.o               720                 4
+    zf_driver_uart.o              2'436      128      464
+    --------------------------------------------------------------
+    Total:                        8'260      382      491
+
+dl7M_tln.a: [50]
+    abort.o                           6
+    abs.o                             8
+    exit.o                            4
+    heap0.o                         316                 8
+    heaptramp0.o                      4
+    sprintf.o                        64
+    strncmp.o                        42
+    vla_alloc.o                      22
+    xfail_s.o                        64                 4
+    xgetmemchunk.o                   44                 4
+    xprintffull_nomb.o            3'766
+    xsprout.o                        10
+    --------------------------------------------------------------
+    Total:                        4'350                16
+
+m7M_tlv.a: [51]
+    DblCmpGe.o                       52
+    DblCmpLe.o                       52
+    DblDiv.o                         18
+    DblMul.o                         18
+    DblSub.o                         18
+    DblToS32.o                       14
+    DblToU32.o                       14
+    S32ToDbl.o                       14
+    U32ToDbl.o                       14
+    fpinit_M.o                       34
+    frexp.o                         136
+    hypot64.o                        38
+    iar_Hypot64.o                   520
+    ldexp.o                         260
+    sqrt.o                           30
+    --------------------------------------------------------------
+    Total:                        1'232
+
+rt7M_tl.a: [52]
+    ABImemclr4.o                      6
+    ABImemcpy.o                     166
+    ABImemset.o                     102
+    ABImemset48.o                    50
+    I64DivMod.o                     560
+    I64DivZer.o                       2
+    cexit.o                          10
+    cmain.o                          30
+    cstartup_M.o                     28
+    data_init.o                      40
+    lz77_init_single.o              126
+    memchr.o                         88
+    strchr.o                         22
+    strlen.o                         54
+    strncpy.o                       112
+    zero_init3.o                     56
+    --------------------------------------------------------------
+    Total:                        1'452
+
+shb_l.a: [53]
+    exit.o                           20
+    --------------------------------------------------------------
+    Total:                           20
+
+zf_device_config.a: [54]
+    zf_device_config_mt9v03x.o    2'136                36
+    --------------------------------------------------------------
+    Total:                        2'136                36
+
+    Gaps                             34        8        4
+    Linker created                            32    9'216
+------------------------------------------------------------------
+    Grand Total:                 37'206    4'123   80'181   22'564
+
+
+*******************************************************************************
+*** ENTRY LIST
+***
+
+Entry                       Address    Size  Type      Object
+-----                       -------    ----  ----      ------
+.iar.init_table$$Base   0x1008'9e78           --   Gb  - Linker created -
+.iar.init_table$$Limit  0x1008'9e98           --   Gb  - Linker created -
+?main                   0x1008'9ee1          Code  Gb  cmain.o [52]
+Aldata                  0x2803'cca8     0x8  Data  Lc  heap0.o [50]
+BusFault_Handler        0x1008'a0b5          Code  Wk  startup_cm7.o [31]
+CSTACK$$Base            0x2807'e000           --   Gb  - Linker created -
+CSTACK$$Limit           0x2808'0000           --   Gb  - Linker created -
+CopyVectorTable         0x1008'9393    0x34  Code  Lc  startup.o [31]
+CpuUserInt0_Handler     0x1008'9417    0x26  Code  Gb  cy_interrupt_map.o [23]
+CpuUserInt10_Handler    0x1008'a0d1          Code  Wk  startup_cm7.o [31]
+CpuUserInt11_Handler    0x1008'a0d5          Code  Wk  startup_cm7.o [31]
+CpuUserInt12_Handler    0x1008'a0d9          Code  Wk  startup_cm7.o [31]
+CpuUserInt13_Handler    0x1008'a0dd          Code  Wk  startup_cm7.o [31]
+CpuUserInt14_Handler    0x1008'a0e1          Code  Wk  startup_cm7.o [31]
+CpuUserInt15_Handler    0x1008'a0e5          Code  Wk  startup_cm7.o [31]
+CpuUserInt1_Handler     0x1008'943d    0x26  Code  Gb  cy_interrupt_map.o [23]
+CpuUserInt2_Handler     0x1008'9463    0x26  Code  Gb  cy_interrupt_map.o [23]
+CpuUserInt3_Handler     0x1008'9489    0x26  Code  Gb  cy_interrupt_map.o [23]
+CpuUserInt4_Handler     0x1008'94af    0x26  Code  Gb  cy_interrupt_map.o [23]
+CpuUserInt5_Handler     0x1008'94d5    0x26  Code  Gb  cy_interrupt_map.o [23]
+CpuUserInt6_Handler     0x1008'94fb    0x26  Code  Gb  cy_interrupt_map.o [23]
+CpuUserInt7_Handler     0x1008'9521    0x26  Code  Gb  cy_interrupt_map.o [23]
+CpuUserInt8_Handler     0x1008'a0c9          Code  Wk  startup_cm7.o [31]
+CpuUserInt9_Handler     0x1008'a0cd          Code  Wk  startup_cm7.o [31]
+Cy_DefaultUserHandler   0x1008'9415     0x2  Code  Gb  cy_interrupt_map.o [23]
+Cy_GPIO_ClearInterrupt  0x1008'489b     0xe  Code  Lc  cy_gpio.o [14]
+Cy_GPIO_Clr             0x1008'4389     0xa  Code  Lc  zf_driver_gpio.o [49]
+Cy_GPIO_Pin_Init        0x1008'48df    0x72  Code  Gb  cy_gpio.o [14]
+Cy_GPIO_Read            0x1008'4375     0xa  Code  Lc  zf_driver_gpio.o [49]
+Cy_GPIO_Set             0x1008'437f     0xa  Code  Lc  zf_driver_gpio.o [49]
+Cy_GPIO_SetDriveSel     0x1008'487d    0x1e  Code  Lc  cy_gpio.o [14]
+Cy_GPIO_SetDrivemode    0x1008'482d    0x1c  Code  Lc  cy_gpio.o [14]
+Cy_GPIO_SetDrivemode    0x1008'4393    0x1c  Code  Lc  zf_driver_gpio.o [49]
+Cy_GPIO_SetHSIOM        0x1008'47c9    0x4c  Code  Lc  cy_gpio.o [14]
+Cy_GPIO_SetInterruptEdge
+                        0x1008'48c3    0x1c  Code  Lc  cy_gpio.o [14]
+Cy_GPIO_SetInterruptMask
+                        0x1008'48a9    0x1a  Code  Lc  cy_gpio.o [14]
+Cy_GPIO_SetSlewRate     0x1008'4863    0x1a  Code  Lc  cy_gpio.o [14]
+Cy_GPIO_SetVtrip        0x1008'4849    0x1a  Code  Lc  cy_gpio.o [14]
+Cy_GPIO_Write           0x1008'4815    0x18  Code  Lc  cy_gpio.o [14]
+Cy_RestoreIRQ           0x1008'89d1          Code  Gb  startup_cm7.o [31]
+Cy_SCB_ClearRxInterrupt
+                        0x1008'4d69     0xa  Code  Lc  zf_driver_uart.o [49]
+Cy_SCB_ClearTxInterrupt
+                        0x1008'4d7f     0xa  Code  Lc  zf_driver_uart.o [49]
+Cy_SCB_GetFifoSize      0x1008'362d    0x12  Code  Lc  zf_driver_spi.o [49]
+Cy_SCB_GetNumInRxFifo   0x1008'4d17     0xa  Code  Lc  zf_driver_uart.o [49]
+Cy_SCB_GetNumInTxFifo   0x1008'35f7     0xa  Code  Lc  zf_driver_spi.o [49]
+Cy_SCB_GetNumInTxFifo   0x1008'4d27     0xa  Code  Lc  zf_driver_uart.o [49]
+Cy_SCB_GetRxInterruptMask
+                        0x1008'4d63     0x6  Code  Lc  zf_driver_uart.o [49]
+Cy_SCB_GetTxInterruptMask
+                        0x1008'4d79     0x6  Code  Lc  zf_driver_uart.o [49]
+Cy_SCB_GetTxSrValid     0x1008'3601     0xa  Code  Lc  zf_driver_spi.o [49]
+Cy_SCB_GetTxSrValid     0x1008'4d31     0xa  Code  Lc  zf_driver_uart.o [49]
+Cy_SCB_IsTxComplete     0x1008'360b    0x22  Code  Lc  zf_driver_spi.o [49]
+Cy_SCB_IsTxComplete     0x1008'4d3b    0x22  Code  Lc  zf_driver_uart.o [49]
+Cy_SCB_ReadRxFifo       0x1008'4d11     0x6  Code  Lc  zf_driver_uart.o [49]
+Cy_SCB_SPI_Enable       0x1008'363f     0xa  Code  Lc  zf_driver_spi.o [49]
+Cy_SCB_SPI_Init         0x1008'495d   0x1c2  Code  Gb  cy_scb_spi.o [24]
+Cy_SCB_SPI_SetActiveSlaveSelect
+                        0x1008'3649     0xc  Code  Lc  zf_driver_spi.o [49]
+Cy_SCB_SetRxInterruptMask
+                        0x1008'4d5d     0x6  Code  Lc  zf_driver_uart.o [49]
+Cy_SCB_SetTxInterruptMask
+                        0x1008'4d73     0x6  Code  Lc  zf_driver_uart.o [49]
+Cy_SCB_UART_DeInit      0x1008'5f83    0x5c  Code  Gb  cy_scb_uart.o [24]
+Cy_SCB_UART_Enable      0x1008'4d89     0xa  Code  Lc  zf_driver_uart.o [49]
+Cy_SCB_UART_Init        0x1008'5d2d   0x256  Code  Gb  cy_scb_uart.o [24]
+Cy_SCB_WriteTxFifo      0x1008'35f1     0x6  Code  Lc  zf_driver_spi.o [49]
+Cy_SCB_WriteTxFifo      0x1008'4d21     0x6  Code  Lc  zf_driver_uart.o [49]
+Cy_SaveIRQ              0x1008'89c9          Code  Gb  startup_cm7.o [31]
+Cy_SysClk_CheckDividerExisting
+                        0x1008'841d    0x2c  Code  Lc  zf_device_mt9v03x.o [48]
+Cy_SysClk_CheckDividerExisting
+                        0x1008'44fd    0x2a  Code  Lc  zf_driver_delay.o [49]
+Cy_SysClk_CheckDividerExisting
+                        0x1008'3655    0x2c  Code  Lc  zf_driver_spi.o [49]
+Cy_SysClk_CheckDividerExisting
+                        0x1008'814d    0x2a  Code  Lc  zf_driver_timer.o [49]
+Cy_SysClk_CheckDividerExisting
+                        0x1008'4b39    0x2c  Code  Lc  zf_driver_uart.o [49]
+Cy_SysClk_ClkPathGetSource
+                        0x1008'62b9    0x54  Code  Gb  cy_sysclk.o [33]
+Cy_SysClk_EcoGetStatus  0x1008'6145    0x1a  Code  Lc  cy_sysclk.o [33]
+Cy_SysClk_Fast0ClkGetDivider
+                        0x1008'628d    0x16  Code  Lc  cy_sysclk.o [33]
+Cy_SysClk_Fast1ClkGetDivider
+                        0x1008'62a3    0x16  Code  Lc  cy_sysclk.o [33]
+Cy_SysClk_FllGetConfiguration
+                        0x1008'6319    0x7e  Code  Gb  cy_sysclk.o [33]
+Cy_SysClk_FllGetLockStatus
+                        0x1008'615f     0xc  Code  Lc  cy_sysclk.o [33]
+Cy_SysClk_GetClockGroup
+                        0x1008'84d7     0x8  Code  Lc  zf_device_mt9v03x.o [48]
+Cy_SysClk_GetClockGroup
+                        0x1008'45b1     0x8  Code  Lc  zf_driver_delay.o [49]
+Cy_SysClk_GetClockGroup
+                        0x1008'3751     0x8  Code  Lc  zf_driver_spi.o [49]
+Cy_SysClk_GetClockGroup
+                        0x1008'8201     0x8  Code  Lc  zf_driver_timer.o [49]
+Cy_SysClk_GetClockGroup
+                        0x1008'4c35     0x8  Code  Lc  zf_driver_uart.o [49]
+Cy_SysClk_GetCoreFrequency
+                        0x1008'69d9    0x2a  Code  Gb  cy_sysclk.o [33]
+Cy_SysClk_GetEcoFrequency
+                        0x1008'64e1    0x32  Code  Gb  cy_sysclk.o [33]
+Cy_SysClk_GetExtFrequency
+                        0x1008'6515    0x1e  Code  Gb  cy_sysclk.o [33]
+Cy_SysClk_GetFast0Frequency
+                        0x1008'692d    0x56  Code  Gb  cy_sysclk.o [33]
+Cy_SysClk_GetFast1Frequency
+                        0x1008'6983    0x56  Code  Gb  cy_sysclk.o [33]
+Cy_SysClk_GetFllInputFrequency
+                        0x1008'6635     0xc  Code  Gb  cy_sysclk.o [33]
+Cy_SysClk_GetFllOutputFrequency
+                        0x1008'665d    0x78  Code  Gb  cy_sysclk.o [33]
+Cy_SysClk_GetHfClkFrequency
+                        0x1008'68af    0x7a  Code  Gb  cy_sysclk.o [33]
+Cy_SysClk_GetIlo0Frequency
+                        0x1008'6533    0x32  Code  Gb  cy_sysclk.o [33]
+Cy_SysClk_GetIlo1Frequency
+                        0x1008'6565    0x32  Code  Gb  cy_sysclk.o [33]
+Cy_SysClk_GetImoFrequency
+                        0x1008'64af    0x32  Code  Gb  cy_sysclk.o [33]
+Cy_SysClk_GetPathFrequency
+                        0x1008'687d    0x32  Code  Gb  cy_sysclk.o [33]
+Cy_SysClk_GetPathSourceFrequency
+                        0x1008'65d1    0x64  Code  Gb  cy_sysclk.o [33]
+Cy_SysClk_GetPll400MNo  0x1008'61a9    0x14  Code  Lc  cy_sysclk.o [33]
+Cy_SysClk_GetPllInputFrequency
+                        0x1008'6641    0x1c  Code  Gb  cy_sysclk.o [33]
+Cy_SysClk_GetPllNo      0x1008'616d    0x12  Code  Lc  cy_sysclk.o [33]
+Cy_SysClk_GetPllOutputFrequency
+                        0x1008'66d9   0x1a0  Code  Gb  cy_sysclk.o [33]
+Cy_SysClk_GetWcoFrequency
+                        0x1008'6597    0x32  Code  Gb  cy_sysclk.o [33]
+Cy_SysClk_HfClockGetDivider
+                        0x1008'624b    0x42  Code  Lc  cy_sysclk.o [33]
+Cy_SysClk_HfClockGetSource
+                        0x1008'61f7    0x54  Code  Lc  cy_sysclk.o [33]
+Cy_SysClk_InitGetFreqParams
+                        0x1008'6495    0x1a  Code  Gb  cy_sysclk.o [33]
+Cy_SysClk_PeriphAssignDivider
+                        0x1008'84df    0x74  Code  Lc  zf_device_mt9v03x.o [48]
+Cy_SysClk_PeriphAssignDivider
+                        0x1008'45b9    0x74  Code  Lc  zf_driver_delay.o [49]
+Cy_SysClk_PeriphAssignDivider
+                        0x1008'3759    0x76  Code  Lc  zf_driver_spi.o [49]
+Cy_SysClk_PeriphAssignDivider
+                        0x1008'8209    0x74  Code  Lc  zf_driver_timer.o [49]
+Cy_SysClk_PeriphAssignDivider
+                        0x1008'4c3d    0x76  Code  Lc  zf_driver_uart.o [49]
+Cy_SysClk_PeriphEnableDivider
+                        0x1008'8553    0x5c  Code  Lc  zf_device_mt9v03x.o [48]
+Cy_SysClk_PeriphEnableDivider
+                        0x1008'462d    0x5c  Code  Lc  zf_driver_delay.o [49]
+Cy_SysClk_PeriphEnableDivider
+                        0x1008'37cf    0x5e  Code  Lc  zf_driver_spi.o [49]
+Cy_SysClk_PeriphEnableDivider
+                        0x1008'827d    0x5c  Code  Lc  zf_driver_timer.o [49]
+Cy_SysClk_PeriphEnableDivider
+                        0x1008'4cb3    0x5e  Code  Lc  zf_driver_uart.o [49]
+Cy_SysClk_PeriphSetDivider
+                        0x1008'8449    0x8e  Code  Lc  zf_device_mt9v03x.o [48]
+Cy_SysClk_PeriphSetDivider
+                        0x1008'4527    0x8a  Code  Lc  zf_driver_delay.o [49]
+Cy_SysClk_PeriphSetDivider
+                        0x1008'8177    0x8a  Code  Lc  zf_driver_timer.o [49]
+Cy_SysClk_PeriphSetFracDivider
+                        0x1008'3681    0xd0  Code  Lc  zf_driver_spi.o [49]
+Cy_SysClk_PeriphSetFracDivider
+                        0x1008'4b65    0xd0  Code  Lc  zf_driver_uart.o [49]
+Cy_SysClk_Pll400MGetConfiguration
+                        0x1008'6401    0x84  Code  Gb  cy_sysclk.o [33]
+Cy_SysClk_Pll400MGetLockStatus
+                        0x1008'61bd    0x2a  Code  Lc  cy_sysclk.o [33]
+Cy_SysClk_PllGetConfiguration
+                        0x1008'63ad    0x48  Code  Gb  cy_sysclk.o [33]
+Cy_SysClk_PllGetLockStatus
+                        0x1008'617f    0x28  Code  Lc  cy_sysclk.o [33]
+Cy_SysClk_WcoOkay       0x1008'61e9     0xe  Code  Lc  cy_sysclk.o [33]
+Cy_SysInt_InitIRQ       0x1008'603d    0x7a  Code  Gb  cy_sysint.o [35]
+Cy_SysInt_SetSystemIrqVector
+                        0x1008'60b7    0x12  Code  Gb  cy_sysint.o [35]
+Cy_SysInt_SystemIrqUserTableRamPointer
+                        0x2802'bf70     0x4  Data  Gb  cy_interrupt_map.o [23]
+Cy_SysLib_DelayCycles   0x1008'9ec1          Code  Gb  cy_syslib_iar.o [36]
+Cy_SysLib_EnterCriticalSection
+                        0x1008'9ed1          Code  Gb  cy_syslib_iar.o [36]
+Cy_SysLib_ExitCriticalSection
+                        0x1008'9ed9          Code  Gb  cy_syslib_iar.o [36]
+Cy_SysLib_FaultHandler  0x1008'6aa1    0x90  Code  Gb  cy_syslib.o [36]
+Cy_SysLib_Halt          0x1008'6a9d     0x4  Code  Gb  cy_syslib.o [36]
+Cy_SysLib_ProcessingFault
+                        0x1008'6b45     0x2  Code  Wk  cy_syslib.o [36]
+Cy_SysLib_SvcHandler    0x1008'a025     0xc  Code  Wk  cy_syslib.o [36]
+Cy_SystemInitFpuEnable  0x1008'8969    0x1e  Code  Gb  system_tviibh4m_cm7.o [22]
+Cy_SystemIrqUserTable   0x2802'b884   0x6ec  Data  Gb  cy_interrupt_map.o [23]
+Cy_Tcpwm_Counter_ClearTC_Intr
+                        0x1008'5d09    0x10  Code  Gb  cy_tcpwm_counter.o [43]
+Cy_Tcpwm_Counter_Disable
+                        0x1008'5ceb     0xa  Code  Gb  cy_tcpwm_counter.o [43]
+Cy_Tcpwm_Counter_Enable
+                        0x1008'5ce1     0xa  Code  Gb  cy_tcpwm_counter.o [43]
+Cy_Tcpwm_Counter_GetCounter
+                        0x1008'5cf9     0x4  Code  Gb  cy_tcpwm_counter.o [43]
+Cy_Tcpwm_Counter_Init   0x1008'5b69   0x164  Code  Gb  cy_tcpwm_counter.o [43]
+Cy_Tcpwm_Counter_SetCounter
+                        0x1008'5cf5     0x4  Code  Gb  cy_tcpwm_counter.o [43]
+Cy_Tcpwm_Counter_SetTC_IntrMask
+                        0x1008'5cfd     0xc  Code  Gb  cy_tcpwm_counter.o [43]
+Cy_Tcpwm_TriggerStart   0x1008'5d19     0xc  Code  Gb  cy_tcpwm.o [43]
+Cy_u32StartupStackEndAddress
+                        0x1008'993c          Data  Gb  startup_cm7.o [31]
+Cy_u32StartupStackStartAddress
+                        0x1008'9938          Data  Gb  startup_cm7.o [31]
+DebugMon_Handler        0x1008'a0bd          Code  Wk  startup_cm7.o [31]
+GetOSTU                 0x1008'014b   0x1e8  Code  Gb  camera.o [5]
+Get_2Point_from_mask    0x1008'0fdd   0x1bc  Code  Gb  camera.o [5]
+Get_Bin_Image           0x1008'0081    0xca  Code  Gb  camera.o [5]
+Get_Rect_from_label     0x1008'0d5b   0x196  Code  Gb  camera.o [5]
+HEAP$$Base              0x2807'dc00           --   Gb  - Linker created -
+HEAP$$Limit             0x2807'e000           --   Gb  - Linker created -
+HEAP_STACK$$Base        0x2807'dc00           --   Gb  - Linker created -
+HEAP_STACK$$Limit       0x2808'0000           --   Gb  - Linker created -
+HardFault_Handler       0x1008'9e99          Code  Wk  startup_cm7.o [31]
+InitRamEcc              0x1008'9281   0x100  Code  Lc  startup.o [31]
+InitRamEccClearArea     0x1008'9381    0x12  Code  Lc  startup.o [31]
+MemManage_Handler       0x1008'a0b1          Code  Wk  startup_cm7.o [31]
+NMI_Handler             0x1008'a0ad          Code  Wk  startup_cm7.o [31]
+PendSV_Handler          0x1008'a0c1          Code  Wk  startup_cm7.o [31]
+Region$$Table$$Base     0x1008'9e78           --   Gb  - Linker created -
+Region$$Table$$Limit    0x1008'9e98           --   Gb  - Linker created -
+Reset_Handler           0x1008'9891          Code  Wk  startup_cm7.o [31]
+SVC_Handler             0x1008'9f31          Code  Wk  startup_cm7.o [31]
+Startup_Init            0x1008'91f1    0x90  Code  Gb  startup.o [31]
+SysTick_Handler         0x1008'a0c5          Code  Wk  startup_cm7.o [31]
+SystemCoreClock         0x2803'ccb0     0x4  Data  Gb  system_tviibh4m_cm7.o [22]
+SystemCoreClockUpdate   0x1008'88d1    0x98  Code  Gb  system_tviibh4m_cm7.o [22]
+SystemInit              0x1008'8875    0x5c  Code  Gb  system_tviibh4m_cm7.o [22]
+UsageFault_Handler      0x1008'a0b9          Code  Wk  startup_cm7.o [31]
+_LC                     0x1008'182d     0x6  Code  Lc  xprintffull_nomb.o [50]
+_LitobFullNoMb          0x1008'2501   0x114  Code  Lc  xprintffull_nomb.o [50]
+_PrintfFullNoMb         0x1008'1833   0xc9e  Code  Gb  xprintffull_nomb.o [50]
+_PutcharsFullNoMb       0x1008'266d    0x2e  Code  Lc  xprintffull_nomb.o [50]
+_SProut                 0x1008'26e3     0xa  Code  Gb  xsprout.o [50]
+__NVIC_ClearPendingIRQ  0x1008'93f9    0x1c  Code  Lc  cy_interrupt_map.o [23]
+__NVIC_ClearPendingIRQ  0x1008'5961    0x1c  Code  Lc  zf_common_interrupt.o [46]
+__NVIC_EnableIRQ        0x1008'5945    0x1c  Code  Lc  zf_common_interrupt.o [46]
+__NVIC_SetPriority      0x1008'597d    0x24  Code  Lc  zf_common_interrupt.o [46]
+__Vectors               0x1008'0000           --   Gb  startup_cm7.o [31]
+__Vectors_End           0x1008'0080          Data  Gb  startup_cm7.o [31]
+__Vectors_Size {Abs}           0x80           --   Gb  startup_cm7.o [31]
+__aeabi_cdcmple         0x1008'287d          Code  Gb  DblCmpLe.o [51]
+__aeabi_cdrcmple        0x1008'28b1          Code  Gb  DblCmpGe.o [51]
+__aeabi_d2iz            0x1008'28e5     0xe  Code  Gb  DblToS32.o [51]
+__aeabi_d2uiz           0x1008'2925     0xe  Code  Gb  DblToU32.o [51]
+__aeabi_ddiv            0x1008'2913    0x12  Code  Gb  DblDiv.o [51]
+__aeabi_dmul            0x1008'2941    0x12  Code  Gb  DblMul.o [51]
+__aeabi_dsub            0x1008'2901    0x12  Code  Gb  DblSub.o [51]
+__aeabi_i2d             0x1008'28f3     0xe  Code  Gb  S32ToDbl.o [51]
+__aeabi_ldiv0           0x1008'2b8d          Code  Gb  I64DivZer.o [52]
+__aeabi_memclr4         0x1008'5d25          Code  Gb  ABImemclr4.o [52]
+__aeabi_memcpy          0x1008'27d5          Code  Gb  ABImemcpy.o [52]
+__aeabi_memcpy4         0x1008'27f5          Code  Gb  ABImemcpy.o [52]
+__aeabi_memcpy8         0x1008'27f5          Code  Gb  ABImemcpy.o [52]
+__aeabi_memset          0x1008'1371          Code  Gb  ABImemset.o [52]
+__aeabi_ui2d            0x1008'2933     0xe  Code  Gb  U32ToDbl.o [51]
+__aeabi_uldivmod        0x1008'2955          Code  Gb  I64DivMod.o [52]
+__basic_free            0x1008'5ad5    0x16  Code  Gb  heap0.o [50]
+__basic_free_intern     0x1008'5aeb    0x74  Code  Lc  heap0.o [50]
+__basic_malloc          0x1008'5a29    0x18  Code  Gb  heap0.o [50]
+__basic_malloc_intern   0x1008'5a41    0x94  Code  Lc  heap0.o [50]
+__cmain                 0x1008'9ee1          Code  Gb  cmain.o [52]
+__data_GetMemChunk      0x1008'60e5    0x2c  Code  Gb  xgetmemchunk.o [50]
+__data_GetMemChunk::start
+                        0x2803'cce8     0x4  Data  Lc  xgetmemchunk.o [50]
+__ecc_init_dtcm_end_address {Abs}
+                        0x2000'3fff           --   Gb  <internal module>
+__ecc_init_dtcm_start_address {Abs}
+                        0x2000'0000           --   Gb  <internal module>
+__ecc_init_itcm_end_address {Abs}
+                             0x3fff           --   Gb  <internal module>
+__ecc_init_itcm_start_address {Abs}
+                                0x0           --   Gb  <internal module>
+__ecc_init_sram_end_address {Abs}
+                        0x2807'ffff           --   Gb  <internal module>
+__ecc_init_sram_start_address {Abs}
+                        0x2802'0000           --   Gb  <internal module>
+__exit                  0x1008'2b91    0x14  Code  Gb  exit.o [53]
+__iar_Fail_s            0x1008'2705    0x1c  Code  Gb  xfail_s.o [50]
+__iar_Hypot64           0x1008'13fd   0x1d8  Code  Gb  iar_Hypot64.o [51]
+__iar_Memchr            0x1008'277d          Code  Gb  memchr.o [52]
+__iar_Memset            0x1008'1371          Code  Gb  ABImemset.o [52]
+__iar_Memset4_word      0x1008'6111          Code  Gb  ABImemset48.o [52]
+__iar_Memset8_word      0x1008'6111          Code  Gb  ABImemset48.o [52]
+__iar_Memset_word       0x1008'1379          Code  Gb  ABImemset.o [52]
+__iar_Strchr            0x1008'26ed          Code  Gb  strchr.o [52]
+__iar_data_init3        0x1008'9e2d    0x28  Code  Gb  data_init.o [52]
+__iar_frexp             0x1008'172d          Code  Gb  frexp.o [51]
+__iar_frexp64           0x1008'1709          Code  Gb  frexp.o [51]
+__iar_frexpl            0x1008'172d          Code  Gb  frexp.o [51]
+__iar_hypot64           0x1008'13d7    0x26  Code  Gb  hypot64.o [51]
+__iar_init_vfp          0x1008'9e55          Code  Gb  fpinit_M.o [51]
+__iar_ldexp64           0x1008'1619          Code  Gb  ldexp.o [51]
+__iar_lz77_init_single3
+                        0x1008'17af    0x7e  Code  Gb  lz77_init_single.o [52]
+__iar_program_start     0x1008'9f4d          Code  Gb  cstartup_M.o [52]
+__iar_scalbln64         0x1008'1619          Code  Gb  ldexp.o [51]
+__iar_scalbn64          0x1008'1619          Code  Gb  ldexp.o [51]
+__iar_softfp___iar_frexp64
+                        0x1008'1721          Code  Gb  frexp.o [51]
+__iar_softfp___iar_ldexp64
+                        0x1008'1605          Code  Gb  ldexp.o [51]
+__iar_softfp___iar_scalbln64
+                        0x1008'1605          Code  Gb  ldexp.o [51]
+__iar_softfp___iar_scalbn64
+                        0x1008'1605          Code  Gb  ldexp.o [51]
+__iar_softfp_frexp      0x1008'1721          Code  Gb  frexp.o [51]
+__iar_softfp_frexpl     0x1008'1721          Code  Gb  frexp.o [51]
+__iar_softfp_ldexp      0x1008'1605          Code  Gb  ldexp.o [51]
+__iar_softfp_ldexpl     0x1008'1605          Code  Gb  ldexp.o [51]
+__iar_softfp_scalbln    0x1008'1605          Code  Gb  ldexp.o [51]
+__iar_softfp_scalblnl   0x1008'1605          Code  Gb  ldexp.o [51]
+__iar_softfp_scalbn     0x1008'1605          Code  Gb  ldexp.o [51]
+__iar_softfp_scalbnl    0x1008'1605          Code  Gb  ldexp.o [51]
+__iar_sqrt64            0x1008'1791          Code  Gb  sqrt.o [51]
+__iar_vla_alloc2        0x1008'435d    0x12  Code  Gb  vla_alloc.o [50]
+__iar_vla_dealloc2      0x1008'436f     0x4  Code  Gb  vla_alloc.o [50]
+__iar_zero_init3        0x1008'9dcd    0x38  Code  Gb  zero_init3.o [52]
+__low_level_init        0x1008'9f01          Code  Gb  startup_cm7.o [31]
+__ramVectors            0x2803'cd00          Data  Gb  startup_cm7.o [31]
+__vector_table          0x1008'0000          Data  Gb  startup_cm7.o [31]
+__vector_table_0x1c     0x1008'001c          Data  Gb  startup_cm7.o [31]
+_call_main              0x1008'9eed          Code  Gb  cmain.o [52]
+_exit                   0x1008'9f09          Code  Gb  cexit.o [52]
+abort                   0x1008'2b85     0x6  Code  Gb  abort.o [50]
+abs                     0x1008'1369     0x8  Code  Wk  abs.o [50]
+ascii_font_6x8          0x1008'8fc8   0x228  Data  Gb  zf_common_font.o [46]
+ascii_font_8x16         0x1008'89d8   0x5f0  Data  Gb  zf_common_font.o [46]
+assert_interrupt_config
+                        0x1008'59d9     0xc  Code  Gb  zf_common_interrupt.o [46]
+bin_image               0x2803'17f4  0x5820  Data  Gb  camera.o [5]
+camera_finish_callback  0x1008'85af    0x44  Code  Gb  zf_device_mt9v03x.o [48]
+clock_init              0x1008'8131    0x16  Code  Gb  zf_common_clock.o [46]
+connected_components    0x1008'0cdd    0x28  Code  Gb  camera.o [5]
+connected_components_bfs
+                        0x1008'0925   0x132  Code  Gb  camera.o [5]
+connected_components_dfs
+                        0x1008'081b   0x10a  Code  Gb  camera.o [5]
+connected_components_twopass
+                        0x1008'0a99   0x238  Code  Gb  camera.o [5]
+cs_pin_save             0x2803'cccc     0x4  Data  Gb  zf_driver_spi.o [49]
+cy_assertFileName       0x2803'cc04    0x18  Data  Gb  cy_syslib.o [36]
+cy_assertLine           0x2803'cc70     0x4  Data  Gb  cy_syslib.o [36]
+cy_delay32kMs           0x2803'ccc0     0x4  Data  Gb  system_tviibh4m_cm7.o [22]
+cy_delayFreqHz          0x2803'ccb4     0x4  Data  Gb  system_tviibh4m_cm7.o [22]
+cy_delayFreqKhz         0x2803'ccb8     0x4  Data  Gb  system_tviibh4m_cm7.o [22]
+cy_delayFreqMhz         0x2803'ccbc     0x4  Data  Gb  system_tviibh4m_cm7.o [22]
+cy_faultFrame           0x2803'cb3c    0x70  Data  Gb  cy_syslib.o [36]
+debug_assert_handler    0x1008'425b    0x3c  Code  Gb  zf_common_debug.o [46]
+debug_assert_handler::assert_nest_index
+                        0x2803'ccf3     0x1  Data  Lc  zf_common_debug.o [46]
+debug_delay             0x1008'3f39    0x36  Code  Lc  zf_common_debug.o [46]
+debug_info_init         0x1008'42e1    0x18  Code  Gb  zf_common_debug.o [46]
+debug_init              0x1008'42f9    0x2a  Code  Gb  zf_common_debug.o [46]
+debug_interrupr_handler
+                        0x1008'423b    0x20  Code  Gb  zf_common_debug.o [46]
+debug_output            0x1008'3f7b   0x2c0  Code  Lc  zf_common_debug.o [46]
+debug_output_info       0x2803'cc4c    0x14  Data  Lc  zf_common_debug.o [46]
+debug_output_init       0x1008'42b7    0x2a  Code  Gb  zf_common_debug.o [46]
+debug_output_struct_init
+                        0x1008'4297    0x20  Code  Gb  zf_common_debug.o [46]
+debug_uart_buffer       0x2803'cbac    0x40  Data  Gb  zf_common_debug.o [46]
+debug_uart_data         0x2803'ccf2     0x1  Data  Gb  zf_common_debug.o [46]
+debug_uart_fifo         0x2803'cc1c    0x18  Data  Gb  zf_common_debug.o [46]
+debug_uart_str_output   0x1008'3f6f     0xc  Code  Lc  zf_common_debug.o [46]
+def_line                0x1008'1271    0xd0  Code  Gb  camera.o [5]
+delay_clk               0x2802'bfcc     0x2  Data  Lc  zf_driver_delay.o [49]
+divNumLocator           0x1008'a030     0x8  Data  Gb  cy_sysclk.o [33]
+draw_corners            0x1008'121f    0x52  Code  Gb  camera.o [5]
+draw_rects              0x1008'0f01    0xdc  Code  Gb  camera.o [5]
+driver_timer_mode       0x2803'ccd0     0x4  Data  Lc  zf_driver_timer.o [49]
+dx                      0x2802'b844    0x20  Data  Gb  camera.o [5]
+dy                      0x2802'b864    0x20  Data  Gb  camera.o [5]
+exit                    0x1008'9f05     0x4  Code  Gb  exit.o [50]
+extract_roi             0x1008'0d05    0x56  Code  Gb  camera.o [5]
+fifo_clear              0x1008'5531    0x74  Code  Gb  zf_common_fifo.o [46]
+fifo_end_offset         0x1008'5517    0x1a  Code  Lc  zf_common_fifo.o [46]
+fifo_head_offset        0x1008'54fd    0x1a  Code  Lc  zf_common_fifo.o [46]
+fifo_init               0x1008'5907    0x3a  Code  Gb  zf_common_fifo.o [46]
+fifo_read_buffer        0x1008'5767   0x1a0  Code  Gb  zf_common_fifo.o [46]
+fifo_used               0x1008'55a5    0x22  Code  Gb  zf_common_fifo.o [46]
+fifo_write_buffer       0x1008'55c7   0x1a0  Code  Gb  zf_common_fifo.o [46]
+find                    0x1008'0a57    0x22  Code  Gb  camera.o [5]
+free                    0x1008'5b65     0x4  Code  Gb  heaptramp0.o [50]
+frexp                   0x1008'1709          Code  Gb  frexp.o [51]
+frexpl                  0x1008'1709          Code  Gb  frexp.o [51]
+get_uart_config         0x1008'4e13   0x208  Code  Lc  zf_driver_uart.o [49]
+gnss_flag               0x2803'ccf4     0x1  Data  Gb  zf_device_gnss.o [48]
+gnss_gga_state          0x2803'ccf6     0x1  Data  Lc  zf_device_gnss.o [48]
+gnss_receiver_fifo      0x2803'cc34    0x18  Data  Lc  zf_device_gnss.o [48]
+gnss_rmc_state          0x2803'ccf7     0x1  Data  Lc  zf_device_gnss.o [48]
+gnss_state              0x2803'ccf5     0x1  Data  Lc  zf_device_gnss.o [48]
+gnss_ths_state          0x2803'ccf8     0x1  Data  Lc  zf_device_gnss.o [48]
+gnss_uart_callback      0x1008'9591    0xe2  Code  Gb  zf_device_gnss.o [48]
+gpio_get_level          0x1008'43f7    0x24  Code  Gb  zf_driver_gpio.o [49]
+gpio_init               0x1008'446b    0x8c  Code  Gb  zf_driver_gpio.o [49]
+gpio_set_dir            0x1008'441b    0x50  Code  Gb  zf_driver_gpio.o [49]
+gpio_set_level          0x1008'43af    0x48  Code  Gb  zf_driver_gpio.o [49]
+gps_gga_buffer          0x2803'c9bc    0x80  Data  Lc  zf_device_gnss.o [48]
+gps_rmc_buffer          0x2803'ca3c    0x80  Data  Lc  zf_device_gnss.o [48]
+gps_ths_buffer          0x2803'cabc    0x80  Data  Lc  zf_device_gnss.o [48]
+hypot                   0x1008'13d7    0x26  Code  Gb  hypot64.o [51]
+hypotl                  0x1008'13d7    0x26  Code  Gb  hypot64.o [51]
+image_copy              0x2802'bfd4  0x5820  Data  Gb  camera.o [5]
+intFreqInitialized      0x2803'ccf0     0x1  Data  Gb  cy_sysclk.o [33]
+internalBaseFreqInfo    0x2803'cbec    0x18  Data  Gb  cy_sysclk.o [33]
+interrupt_global_disable
+                        0x1008'59b1    0x14  Code  Gb  zf_common_interrupt.o [46]
+interrupt_global_enable
+                        0x1008'59a1    0x10  Code  Gb  zf_common_interrupt.o [46]
+interrupt_global_flag   0x2803'ccc8     0x4  Data  Lc  zf_common_interrupt.o [46]
+interrupt_init          0x1008'59f1    0x36  Code  Gb  zf_common_interrupt.o [46]
+interrupt_set_priority  0x1008'59e5     0xc  Code  Gb  zf_common_interrupt.o [46]
+ldexp                   0x1008'1619          Code  Gb  ldexp.o [51]
+ldexpl                  0x1008'1619          Code  Gb  ldexp.o [51]
+lq_sobel                0x1008'0333   0x228  Code  Gb  camera.o [5]
+lq_sobelAutoThreshold   0x1008'055b   0x2c0  Code  Gb  camera.o [5]
+main                    0x1008'79cd   0x764  Code  Gb  main_cm7_0.o [45]
+memchr                  0x1008'277d          Code  Gb  memchr.o [52]
+mt9v03x_auto_exp        0x2803'ccdc     0x4  Data  Lc  zf_device_config_mt9v03x.o [54]
+mt9v03x_exp_time        0x2803'cce0     0x4  Data  Lc  zf_device_config_mt9v03x.o [54]
+mt9v03x_finish_flag     0x2803'ccf9     0x1  Data  Gb  zf_device_mt9v03x.o [48]
+mt9v03x_h_blank         0x2803'ccd8     0x4  Data  Lc  zf_device_config_mt9v03x.o [54]
+mt9v03x_h_num           0x2800'6bf0     0x2  Data  Wk  zf_device_mt9v03x.o [48]
+mt9v03x_iic_inf_struct  0x2803'cc60    0x10  Data  Lc  zf_device_config_mt9v03x.o [54]
+mt9v03x_image           0x2803'7014  0x5820  Data  Gb  zf_device_mt9v03x.o [48]
+mt9v03x_image_temp      0x2802'6024  0x5820  Data  Wk  zf_device_mt9v03x.o [48]
+mt9v03x_init            0x1008'86fd   0x128  Code  Gb  zf_device_mt9v03x.o [48]
+mt9v03x_read_word_sccb  0x1008'6c05    0x28  Code  Lc  zf_device_config_mt9v03x.o [54]
+mt9v03x_row             0x2803'cce4     0x4  Data  Lc  zf_device_config_mt9v03x.o [54]
+mt9v03x_sccb_check_id   0x1008'6c2d    0x60  Code  Gb  zf_device_config_mt9v03x.o [54]
+mt9v03x_sccb_init       0x1008'86a3    0x5a  Code  Gb  zf_device_mt9v03x.o [48]
+mt9v03x_sccb_set_config
+                        0x1008'6c8d   0x6f8  Code  Gb  zf_device_config_mt9v03x.o [54]
+mt9v03x_trig_init       0x1008'85f3    0xb0  Code  Lc  zf_device_mt9v03x.o [48]
+mt9v03x_v_blank         0x2803'ccd4     0x4  Data  Lc  zf_device_config_mt9v03x.o [54]
+mt9v03x_w_num           0x2800'6bf2     0x2  Data  Wk  zf_device_mt9v03x.o [48]
+mt9v03x_write_and_check_word_sccb
+                        0x1008'6b73    0x92  Code  Lc  zf_device_config_mt9v03x.o [54]
+mt9v03x_write_word_sccb
+                        0x1008'6b49    0x2a  Code  Lc  zf_device_config_mt9v03x.o [54]
+perfect_proportion      0x2803'ccfa     0x1  Data  Lc  zf_device_mt9v03x.o [48]
+pwm_all_channel_close   0x1008'6015    0x22  Code  Gb  zf_driver_pwm.o [49]
+real_car_light_delta_x  0x2803'cc78     0x8  Data  Gb  main_cm7_0.o [45]
+real_car_light_delta_y  0x2803'cc80     0x8  Data  Gb  main_cm7_0.o [45]
+real_car_photo_delta_x  0x2803'cc88     0x8  Data  Gb  main_cm7_0.o [45]
+real_car_photo_delta_y  0x2803'cc90     0x8  Data  Gb  main_cm7_0.o [45]
+scalbln                 0x1008'1619          Code  Gb  ldexp.o [51]
+scalblnl                0x1008'1619          Code  Gb  ldexp.o [51]
+scalbn                  0x1008'1619          Code  Gb  ldexp.o [51]
+scalbnl                 0x1008'1619          Code  Gb  ldexp.o [51]
+scale                   0x1008'2615    0x46  Code  Lc  xprintffull_nomb.o [50]
+scb_module              0x2802'bfa8    0x1c  Data  Gb  zf_driver_uart.o [49]
+sec_hand                0x2803'ccec     0x4  Data  Lc  xfail_s.o [50]
+soft_iic_init           0x1008'7951    0x78  Code  Gb  zf_driver_soft_iic.o [49]
+soft_iic_read_data      0x1008'7775   0x118  Code  Lc  zf_driver_soft_iic.o [49]
+soft_iic_sccb_read_register
+                        0x1008'78e5    0x6c  Code  Gb  zf_driver_soft_iic.o [49]
+soft_iic_sccb_write_register
+                        0x1008'7899    0x4c  Code  Gb  zf_driver_soft_iic.o [49]
+soft_iic_send_ack       0x1008'74ed    0xd0  Code  Lc  zf_driver_soft_iic.o [49]
+soft_iic_send_data      0x1008'7695    0xe0  Code  Lc  zf_driver_soft_iic.o [49]
+soft_iic_start          0x1008'73a1    0xa6  Code  Lc  zf_driver_soft_iic.o [49]
+soft_iic_stop           0x1008'7447    0xa6  Code  Lc  zf_driver_soft_iic.o [49]
+soft_iic_wait_ack       0x1008'75bd    0xd8  Code  Lc  zf_driver_soft_iic.o [49]
+spi_get_clk_hsiom       0x1008'38e9    0x28  Code  Lc  zf_driver_spi.o [49]
+spi_get_clk_pin         0x1008'382d    0x28  Code  Lc  zf_driver_spi.o [49]
+spi_get_cs_hsiom        0x1008'3961    0x44  Code  Lc  zf_driver_spi.o [49]
+spi_get_cs_pin          0x1008'38a5    0x44  Code  Lc  zf_driver_spi.o [49]
+spi_get_miso_hsiom      0x1008'3939    0x28  Code  Lc  zf_driver_spi.o [49]
+spi_get_miso_pin        0x1008'387d    0x28  Code  Lc  zf_driver_spi.o [49]
+spi_get_mosi_hsiom      0x1008'3911    0x28  Code  Lc  zf_driver_spi.o [49]
+spi_get_mosi_pin        0x1008'3855    0x28  Code  Lc  zf_driver_spi.o [49]
+spi_init                0x1008'3c69   0x2ba  Code  Gb  zf_driver_spi.o [49]
+spi_module              0x2802'bf7c    0x10  Data  Gb  zf_driver_spi.o [49]
+spi_write_16bit_array   0x1008'3b93    0xbe  Code  Gb  zf_driver_spi.o [49]
+spi_write_8bit          0x1008'3ae1    0xb2  Code  Gb  zf_driver_spi.o [49]
+sprintf                 0x1008'54bd    0x40  Code  Gb  sprintf.o [50]
+sqrt                    0x1008'1791          Code  Gb  sqrt.o [51]
+sqrtl                   0x1008'1791          Code  Gb  sqrt.o [51]
+strchr                  0x1008'26ed          Code  Gb  strchr.o [52]
+strlen                  0x1008'2745          Code  Gb  strlen.o [52]
+strncmp                 0x1008'96a5    0x2a  Code  Gb  strncmp.o [50]
+strncpy                 0x1008'6a2d          Code  Gb  strncpy.o [52]
+switch_transition_length
+                        0x1008'39a5   0x13c  Code  Lc  zf_driver_spi.o [49]
+system_clock            0x2803'ccc4     0x4  Data  Gb  zf_common_clock.o [46]
+system_delay_init       0x1008'46fb    0xb6  Code  Gb  zf_driver_delay.o [49]
+system_delay_ms         0x1008'4689    0x72  Code  Gb  zf_driver_delay.o [49]
+tft180_bgcolor          0x2802'bfca     0x2  Data  Lc  zf_device_tft180.o [48]
+tft180_clear            0x1008'2d8d    0x7c  Code  Gb  zf_device_tft180.o [48]
+tft180_debug_init       0x1008'2d23    0x68  Code  Lc  zf_device_tft180.o [48]
+tft180_display_dir      0x2803'ccfb     0x1  Data  Lc  zf_device_tft180.o [48]
+tft180_display_font     0x2802'bfcf     0x1  Data  Lc  zf_device_tft180.o [48]
+tft180_height_max       0x2802'bfc6     0x2  Data  Gb  zf_device_tft180.o [48]
+tft180_init             0x1008'3275   0x356  Code  Gb  zf_device_tft180.o [48]
+tft180_pencolor         0x2802'bfc8     0x2  Data  Lc  zf_device_tft180.o [48]
+tft180_set_color        0x1008'2e43     0xe  Code  Gb  zf_device_tft180.o [48]
+tft180_set_dir          0x1008'2e09    0x3a  Code  Gb  zf_device_tft180.o [48]
+tft180_set_region       0x1008'2bc3   0x160  Code  Lc  zf_device_tft180.o [48]
+tft180_show_char        0x1008'2e51   0x1f4  Code  Gb  zf_device_tft180.o [48]
+tft180_show_gray_image  0x1008'3109   0x154  Code  Gb  zf_device_tft180.o [48]
+tft180_show_string      0x1008'3045    0xaa  Code  Gb  zf_device_tft180.o [48]
+tft180_width_max        0x2802'bfc4     0x2  Data  Gb  zf_device_tft180.o [48]
+tft180_write_index      0x1008'2ba5    0x1e  Code  Lc  zf_device_tft180.o [48]
+timer_ch                0x2802'bfd0     0x1  Data  Lc  zf_driver_delay.o [49]
+timer_get               0x1008'8307    0x32  Code  Gb  zf_driver_timer.o [49]
+timer_init              0x1008'8339    0xd2  Code  Gb  zf_driver_timer.o [49]
+timer_start             0x1008'82d9    0x2e  Code  Gb  zf_driver_timer.o [49]
+transform_distance      0x1008'1199    0x86  Code  Gb  camera.o [5]
+type_default_callback   0x1008'a0e9     0x2  Code  Lc  zf_device_type.o [48]
+uart0_isr               0x1008'9d59    0x12  Code  Gb  cm7_0_isr.o [45]
+uart1_isr               0x1008'9d6b    0x14  Code  Gb  cm7_0_isr.o [45]
+uart2_isr               0x1008'9d7f    0x12  Code  Gb  cm7_0_isr.o [45]
+uart3_isr               0x1008'9d91     0xa  Code  Gb  cm7_0_isr.o [45]
+uart4_isr               0x1008'9d9b    0x14  Code  Gb  cm7_0_isr.o [45]
+uart5_isr               0x1008'9daf     0xa  Code  Gb  cm7_0_isr.o [45]
+uart6_isr               0x1008'9db9     0xa  Code  Gb  cm7_0_isr.o [45]
+uart_context            0x2803'c834   0x188  Data  Gb  zf_driver_uart.o [49]
+uart_data_buffer        0x2803'cc98     0x8  Data  Lc  zf_driver_uart.o [49]
+uart_data_refresh       0x2803'cca0     0x8  Data  Lc  zf_driver_uart.o [49]
+uart_init               0x1008'52a9   0x1cc  Code  Gb  zf_driver_uart.o [49]
+uart_isr_func           0x2802'bf8c    0x1c  Data  Gb  zf_driver_uart.o [49]
+uart_isr_mask           0x1008'4d93    0x80  Code  Gb  zf_driver_uart.o [49]
+uart_query_byte         0x1008'505f    0x30  Code  Gb  zf_driver_uart.o [49]
+uart_receiver_handler   0x2802'bf78     0x4  Data  Gb  zf_device_type.o [48]
+uart_rx_interrupt       0x1008'51ab    0xfe  Code  Gb  zf_driver_uart.o [49]
+uart_tx_interrupt       0x1008'508f   0x11c  Code  Gb  zf_driver_uart.o [49]
+uart_write_byte         0x1008'501b    0x28  Code  Gb  zf_driver_uart.o [49]
+uart_write_string       0x1008'5043    0x1c  Code  Gb  zf_driver_uart.o [49]
+union_set               0x1008'0a79    0x20  Code  Gb  camera.o [5]
+wireless_module_uart_handler
+                        0x2802'bf74     0x4  Data  Gb  zf_device_type.o [48]
+y_max_lut               0x1008'97b0    0xe0  Data  Gb  camera.o [5]
+y_min_lut               0x1008'96d0    0xe0  Data  Gb  camera.o [5]
+zf_debug_assert_enable  0x2802'bfce     0x1  Data  Lc  zf_common_debug.o [46]
+zf_debug_init_flag      0x2803'ccf1     0x1  Data  Lc  zf_common_debug.o [46]
+
+
+[1] = C:\Users\chenqi\Desktop\camera_v1.0\leap-over-the-minefield---solo.camera-2026-04-05\project\iar\Debug_m7_0\Obj\adc_11722776235721520015.dir
+[2] = C:\Users\chenqi\Desktop\camera_v1.0\leap-over-the-minefield---solo.camera-2026-04-05\project\iar\Debug_m7_0\Obj\audioss_1346650047966882938.dir
+[3] = C:\Users\chenqi\Desktop\camera_v1.0\leap-over-the-minefield---solo.camera-2026-04-05\project\iar\Debug_m7_0\Obj\button_4990804375159372270.dir
+[4] = C:\Users\chenqi\Desktop\camera_v1.0\leap-over-the-minefield---solo.camera-2026-04-05\project\iar\Debug_m7_0\Obj\canfd_1800690984773873875.dir
+[5] = C:\Users\chenqi\Desktop\camera_v1.0\leap-over-the-minefield---solo.camera-2026-04-05\project\iar\Debug_m7_0\Obj\code_17896468042025673432.dir
+[6] = C:\Users\chenqi\Desktop\camera_v1.0\leap-over-the-minefield---solo.camera-2026-04-05\project\iar\Debug_m7_0\Obj\cpu_15938736945165268644.dir
+[7] = C:\Users\chenqi\Desktop\camera_v1.0\leap-over-the-minefield---solo.camera-2026-04-05\project\iar\Debug_m7_0\Obj\crypto_1190170608956581615.dir
+[8] = C:\Users\chenqi\Desktop\camera_v1.0\leap-over-the-minefield---solo.camera-2026-04-05\project\iar\Debug_m7_0\Obj\dma_12106025507578611576.dir
+[9] = C:\Users\chenqi\Desktop\camera_v1.0\leap-over-the-minefield---solo.camera-2026-04-05\project\iar\Debug_m7_0\Obj\eth_phy_18133017486186456677.dir
+[10] = C:\Users\chenqi\Desktop\camera_v1.0\leap-over-the-minefield---solo.camera-2026-04-05\project\iar\Debug_m7_0\Obj\ethernet_6029839089178797009.dir
+[11] = C:\Users\chenqi\Desktop\camera_v1.0\leap-over-the-minefield---solo.camera-2026-04-05\project\iar\Debug_m7_0\Obj\evtgen_3404189088603873129.dir
+[12] = C:\Users\chenqi\Desktop\camera_v1.0\leap-over-the-minefield---solo.camera-2026-04-05\project\iar\Debug_m7_0\Obj\flash_8529866181315662935.dir
+[13] = C:\Users\chenqi\Desktop\camera_v1.0\leap-over-the-minefield---solo.camera-2026-04-05\project\iar\Debug_m7_0\Obj\flash_864493325053435817.dir
+[14] = C:\Users\chenqi\Desktop\camera_v1.0\leap-over-the-minefield---solo.camera-2026-04-05\project\iar\Debug_m7_0\Obj\gpio_3999404635324069351.dir
+[15] = C:\Users\chenqi\Desktop\camera_v1.0\leap-over-the-minefield---solo.camera-2026-04-05\project\iar\Debug_m7_0\Obj\ipc_10145506163450686023.dir
+[16] = C:\Users\chenqi\Desktop\camera_v1.0\leap-over-the-minefield---solo.camera-2026-04-05\project\iar\Debug_m7_0\Obj\lin_18429031207028094880.dir
+[17] = C:\Users\chenqi\Desktop\camera_v1.0\leap-over-the-minefield---solo.camera-2026-04-05\project\iar\Debug_m7_0\Obj\lvd_6353935867039560245.dir
+[18] = C:\Users\chenqi\Desktop\camera_v1.0\leap-over-the-minefield---solo.camera-2026-04-05\project\iar\Debug_m7_0\Obj\mcwdt_4052485907822033969.dir
+[19] = C:\Users\chenqi\Desktop\camera_v1.0\leap-over-the-minefield---solo.camera-2026-04-05\project\iar\Debug_m7_0\Obj\mpu_5663187252346826382.dir
+[20] = C:\Users\chenqi\Desktop\camera_v1.0\leap-over-the-minefield---solo.camera-2026-04-05\project\iar\Debug_m7_0\Obj\power_14453085144426420577.dir
+[21] = C:\Users\chenqi\Desktop\camera_v1.0\leap-over-the-minefield---solo.camera-2026-04-05\project\iar\Debug_m7_0\Obj\prot_10722960861768657883.dir
+[22] = C:\Users\chenqi\Desktop\camera_v1.0\leap-over-the-minefield---solo.camera-2026-04-05\project\iar\Debug_m7_0\Obj\rev_b_4986922561640112550.dir
+[23] = C:\Users\chenqi\Desktop\camera_v1.0\leap-over-the-minefield---solo.camera-2026-04-05\project\iar\Debug_m7_0\Obj\rev_b_6162237342861132223.dir
+[24] = C:\Users\chenqi\Desktop\camera_v1.0\leap-over-the-minefield---solo.camera-2026-04-05\project\iar\Debug_m7_0\Obj\scb_15490842639181808494.dir
+[25] = C:\Users\chenqi\Desktop\camera_v1.0\leap-over-the-minefield---solo.camera-2026-04-05\project\iar\Debug_m7_0\Obj\sd_host_2982766354293506895.dir
+[26] = C:\Users\chenqi\Desktop\camera_v1.0\leap-over-the-minefield---solo.camera-2026-04-05\project\iar\Debug_m7_0\Obj\semihosting_143864889731838620.dir
+[27] = C:\Users\chenqi\Desktop\camera_v1.0\leap-over-the-minefield---solo.camera-2026-04-05\project\iar\Debug_m7_0\Obj\smartio_5451710003740070188.dir
+[28] = C:\Users\chenqi\Desktop\camera_v1.0\leap-over-the-minefield---solo.camera-2026-04-05\project\iar\Debug_m7_0\Obj\smif_427648126384146252.dir
+[29] = C:\Users\chenqi\Desktop\camera_v1.0\leap-over-the-minefield---solo.camera-2026-04-05\project\iar\Debug_m7_0\Obj\smif_mem_6470536964353725183.dir
+[30] = C:\Users\chenqi\Desktop\camera_v1.0\leap-over-the-minefield---solo.camera-2026-04-05\project\iar\Debug_m7_0\Obj\srom_13018798572330080582.dir
+[31] = C:\Users\chenqi\Desktop\camera_v1.0\leap-over-the-minefield---solo.camera-2026-04-05\project\iar\Debug_m7_0\Obj\startup_479057977785470282.dir
+[32] = C:\Users\chenqi\Desktop\camera_v1.0\leap-over-the-minefield---solo.camera-2026-04-05\project\iar\Debug_m7_0\Obj\sw_timer_4215635015939382130.dir
+[33] = C:\Users\chenqi\Desktop\camera_v1.0\leap-over-the-minefield---solo.camera-2026-04-05\project\iar\Debug_m7_0\Obj\sysclk_16149231235676103872.dir
+[34] = C:\Users\chenqi\Desktop\camera_v1.0\leap-over-the-minefield---solo.camera-2026-04-05\project\iar\Debug_m7_0\Obj\sysflt_12293435975120599261.dir
+[35] = C:\Users\chenqi\Desktop\camera_v1.0\leap-over-the-minefield---solo.camera-2026-04-05\project\iar\Debug_m7_0\Obj\sysint_7435970359207984181.dir
+[36] = C:\Users\chenqi\Desktop\camera_v1.0\leap-over-the-minefield---solo.camera-2026-04-05\project\iar\Debug_m7_0\Obj\syslib_16330585751512546975.dir
+[37] = C:\Users\chenqi\Desktop\camera_v1.0\leap-over-the-minefield---solo.camera-2026-04-05\project\iar\Debug_m7_0\Obj\syspm_10887939769544754770.dir
+[38] = C:\Users\chenqi\Desktop\camera_v1.0\leap-over-the-minefield---solo.camera-2026-04-05\project\iar\Debug_m7_0\Obj\sysreghc_17676636058511625587.dir
+[39] = C:\Users\chenqi\Desktop\camera_v1.0\leap-over-the-minefield---solo.camera-2026-04-05\project\iar\Debug_m7_0\Obj\sysreset_14586141425677365288.dir
+[40] = C:\Users\chenqi\Desktop\camera_v1.0\leap-over-the-minefield---solo.camera-2026-04-05\project\iar\Debug_m7_0\Obj\sysrtc_10747768817563771611.dir
+[41] = C:\Users\chenqi\Desktop\camera_v1.0\leap-over-the-minefield---solo.camera-2026-04-05\project\iar\Debug_m7_0\Obj\systick_16016591671695740695.dir
+[42] = C:\Users\chenqi\Desktop\camera_v1.0\leap-over-the-minefield---solo.camera-2026-04-05\project\iar\Debug_m7_0\Obj\syswdt_9118657615806274156.dir
+[43] = C:\Users\chenqi\Desktop\camera_v1.0\leap-over-the-minefield---solo.camera-2026-04-05\project\iar\Debug_m7_0\Obj\tcpwm_422923530147891246.dir
+[44] = C:\Users\chenqi\Desktop\camera_v1.0\leap-over-the-minefield---solo.camera-2026-04-05\project\iar\Debug_m7_0\Obj\trigmux_9729677290734583340.dir
+[45] = C:\Users\chenqi\Desktop\camera_v1.0\leap-over-the-minefield---solo.camera-2026-04-05\project\iar\Debug_m7_0\Obj\user_8514941877209965082.dir
+[46] = C:\Users\chenqi\Desktop\camera_v1.0\leap-over-the-minefield---solo.camera-2026-04-05\project\iar\Debug_m7_0\Obj\zf_common_1201165462030747823.dir
+[47] = C:\Users\chenqi\Desktop\camera_v1.0\leap-over-the-minefield---solo.camera-2026-04-05\project\iar\Debug_m7_0\Obj\zf_components_14936052685886095442.dir
+[48] = C:\Users\chenqi\Desktop\camera_v1.0\leap-over-the-minefield---solo.camera-2026-04-05\project\iar\Debug_m7_0\Obj\zf_device_6570275422786408770.dir
+[49] = C:\Users\chenqi\Desktop\camera_v1.0\leap-over-the-minefield---solo.camera-2026-04-05\project\iar\Debug_m7_0\Obj\zf_driver_11922370083829174090.dir
+[50] = dl7M_tln.a
+[51] = m7M_tlv.a
+[52] = rt7M_tl.a
+[53] = shb_l.a
+[54] = zf_device_config.a
+
+  37'206 bytes of readonly  code memory
+   4'123 bytes of readonly  data memory
+  80'181 bytes of readwrite data memory (+ 22'564 absolute)
+
+Errors: none
+Warnings: none
