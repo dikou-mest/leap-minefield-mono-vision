@@ -6,6 +6,7 @@
 #define __HAL_CAN_H__
 
 #include "zf_common_headfile.h"
+#define CAN_DEBUG_PRINTF 1 // 1为开启CAN调试信息输出，0为关闭
 // ================================ CAN 消息定义 ================================
 
 typedef struct
@@ -48,7 +49,7 @@ void hal_can_clear_rx_buffer(void);
 // 测量HFCLK2频率的函数，单位Hz，can总线频率一般即为HFCLK2的频率
 uint32_t Check_CLK_HF2(void);
 
-uint8 can_send_motion(uint8 distance_x, uint8 distance_y);
+uint8 can_send_motion(int16 distance_x, int16 distance_y);
 
 void hal_canfd_rx_callback(bool bRxFifoMsg, uint8_t u8MsgBufOrRxFifoNum, cy_stc_canfd_msg_t *pstcCanFDmsg);
 

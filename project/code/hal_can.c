@@ -189,15 +189,17 @@ int32_t hal_can_send(can_frame_t *frame)
 
     // »ñÈ¡ÕıÈ·µÄ»º³åÇøµØÖ·
     uint32_t *tx_buf = Cy_CANFD_CalcTxBufAdrs(CAN_PORT, buf);
-
-    printf("Buffer address: 0x%08lX\n", (uint32_t)tx_buf); // µ±Ç°»º´æÇøµØÖ·Î»ÖÃ
-    printf("Before: Data0=0x%08lX, Data1=0x%08lX\n", ((uint32_t *)tx_buf)[2], ((uint32_t *)tx_buf)[3]);
-
+    if (CAN_DEBUG_PRINTF)
+    {
+        printf("Buffer address: 0x%08lX\n", (uint32_t)tx_buf); // µ±Ç°»º´æÇøµØÖ·Î»ÖÃ
+        printf("Before: Data0=0x%08lX, Data1=0x%08lX\n", ((uint32_t *)tx_buf)[2], ((uint32_t *)tx_buf)[3]);
+    }
     // Ê¹ÓÃ SDK º¯ÊıĞ´Èë²¢·¢ËÍ
     status = Cy_CANFD_UpdateAndTransmitMsgBuffer(CAN_PORT, buf, &txMsg);
 
     // Á¢¼´¶ÁÈ¡ÑéÖ¤
-    printf("After: Data0=0x%08lX, Data1=0x%08lX\n", ((uint32_t *)tx_buf)[2], ((uint32_t *)tx_buf)[3]);
+    if (CAN_DEBUG_PRINTF)
+        printf("After: Data0=0x%08lX, Data1=0x%08lX\n", ((uint32_t *)tx_buf)[2], ((uint32_t *)tx_buf)[3]);
     buf = (buf + 1) % 8; // txÎª8»º´æÇø(0-7)
     /*
     tx»º´æÇø¸ñÊ½:
@@ -210,17 +212,20 @@ int32_t hal_can_send(can_frame_t *frame)
 
     // ¼ì²é TXBRP ÊÇ·ñ±»ÉèÖÃ
     uint32_t txbrp_after = CAN_PORT->M_TTCAN.unTXBRP.u32Register;
-    printf("TXBRP after: 0x%08lX\n", txbrp_after); // txbrp_afterÖÃ1±íÊ¾µÈ´ı·¢ËÍ¼´Ğ´Èë³É¹¦,ÖÃ0Ôò±íÊ¾¿ÕÏĞ,¼´Ğ´ÈëÊ§°Ü
+    if (CAN_DEBUG_PRINTF)
+        printf("TXBRP after: 0x%08lX\n", txbrp_after); // txbrp_afterÖÃ1±íÊ¾µÈ´ı·¢ËÍ¼´Ğ´Èë³É¹¦,ÖÃ0Ôò±íÊ¾¿ÕÏĞ,¼´Ğ´ÈëÊ§°Ü
 
     if (status == CY_CANFD_SUCCESS && (txbrp_after != 0))
     {
-        printf("Buffer %d TX request successful!\n", buf);
+        if (CAN_DEBUG_PRINTF)
+            printf("Buffer %d TX request successful!\n", buf);
         return 0;
     }
     else
     {
-        printf("Buffer %d TX request FAILED! (status=%d, TXBRP bit=%lu)\n",
-               buf, status, (txbrp_after >> 0) & 1UL); // stateÎª0ÔòÎª·¢ËÍ³É¹¦
+        if (CAN_DEBUG_PRINTF)
+            printf("Buffer %d TX request FAILED! (status=%d, TXBRP bit=%lu)\n",
+                   buf, status, (txbrp_after >> 0) & 1UL); // stateÎª0ÔòÎª·¢ËÍ³É¹¦
         return -1;
     }
 }
@@ -368,15 +373,33 @@ uint32_t Check_CLK_HF2(void) // ²âÁ¿HFCLK2ÆµÂÊµÄº¯Êı£¬µ¥Î»Hz£¬can×ÜÏßÆµÂÊÒ»°ã¼´Î
 //     }
 // }
 
-uint8 can_send_motion(uint8 distance_x, uint8 distance_y)
+uint8 can_send_motion(int16 distance_x, int16 distance_y)
 {
-    char str_distance_x[4] = {0}, str_distance_y[4] = {0};
+    char str_distance_x[3] = {0}, str_distance_y[3] = {0};
+    uint8 send_date[8] = {0};
+
+    if (distance_x < 0)
+    {
+        send_date[0] = '1';
+        distance_x = -distance_x;
+    }
+    else if (distance_x >= 0)
+    {
+        send_date[0] = '0';
+    }
+
+    if (distance_y < 0)
+    {
+        send_date[4] = '1';
+        distance_y = -distance_y;
+    }
+    else if (distance_y >= 0)
+    {
+        send_date[4] = '0';
+    }
+
     func_uint_to_str(str_distance_x, distance_x);
     func_uint_to_str(str_distance_y, distance_y);
-
-    uint8 send_date[8] = {0};
-    send_date[0] = '@';
-    send_date[7] = '!';
 
     if (distance_x < 10)
     {
@@ -399,23 +422,23 @@ uint8 can_send_motion(uint8 distance_x, uint8 distance_y)
 
     if (distance_y < 10)
     {
-        send_date[4] = '0';
         send_date[5] = '0';
-        send_date[6] = str_distance_y[0];
+        send_date[6] = '0';
+        send_date[7] = str_distance_y[0];
     }
     else if (distance_y >= 10 && distance_y < 100)
     {
-        send_date[4] = '0';
-        send_date[5] = str_distance_y[0];
-        send_date[6] = str_distance_y[1];
+        send_date[5] = '0';
+        send_date[6] = str_distance_y[0];
+        send_date[7] = str_distance_y[1];
     }
     else
     {
-        send_date[4] = str_distance_y[0];
-        send_date[5] = str_distance_y[1];
-        send_date[6] = str_distance_y[2];
+        send_date[5] = str_distance_y[0];
+        send_date[6] = str_distance_y[1];
+        send_date[7] = str_distance_y[2];
     }
-    printf("send_date:%s\r\n", send_date);
+    // printf("send_date:%s\r\n", send_date);
 
     can_frame_t can_tx_frame = {
         .id = CAN_MSG_ID_MOTION_CMD,

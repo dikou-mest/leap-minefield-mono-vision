@@ -18,7 +18,7 @@
 // can 驱动使用的通道(查阅数据手册,p12.0,p12.1对应can0_channel2)
 #define CAN_PORT CY_CANFD0_2_TYPE
 #define CAN_GPIO_PRT12 GPIO_PRT12 // 用于GPIO初始化
-#define CAN_TX_PIN 0              // 表示在基地址CY_CANFD0_2_TYPE上的P3 端口(即P3_0)
+#define CAN_TX_PIN 0           
 #define CAN_RX_PIN 1
 #define CAN_TX_HSIOM HSIOM_SEL_ACT_9        // CAN TX 引脚的 HSIOM 选择 (ACT#9 num:21)查阅芯片手册可得
 #define CAN_RX_HSIOM HSIOM_SEL_ACT_9        // CAN RX 引脚的 HSIOM 选择 ,选择引脚复用功能

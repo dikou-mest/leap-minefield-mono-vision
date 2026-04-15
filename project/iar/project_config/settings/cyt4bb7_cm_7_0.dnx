@@ -4,11 +4,11 @@
         <JetConnSerialNo>Horco CMSIS-DAP v2:031305621360</JetConnSerialNo>
         <JetConnFoundProbes>Horco CMSIS-DAP v1:031305621360:Horco CMSIS-DAP v2:031305621360:</JetConnFoundProbes>
         <PrevWtdReset>Reset and halt after bootloader</PrevWtdReset>
+        <OnlineReset>Software</OnlineReset>
         <DisableInterrupts>0</DisableInterrupts>
         <LeaveRunning>0</LeaveRunning>
         <MultiCoreRunAll>0</MultiCoreRunAll>
         <CpuHaltOnBreakpointSet>0</CpuHaltOnBreakpointSet>
-        <OnlineReset>Software</OnlineReset>
     </Jet>
     <PlDriver>
         <FirstRun>0</FirstRun>

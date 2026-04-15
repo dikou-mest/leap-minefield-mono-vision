@@ -57,7 +57,8 @@ int main(void)
     debug_init();                  // 调试串口信息初始化
 
     uart_init(UART_2, 115200, UART2_TX_P10_1, UART2_RX_P10_0); // 无人机通信串口初始化
-
+    if (hal_can_init() < 0)
+        printf("CAN init failed\n");
     // 设置逐飞助手使用DEBUG串口进行收发
     if (DEBUG_MODE == 0)
         seekfree_assistant_interface_init(SEEKFREE_ASSISTANT_DEBUG_UART);
@@ -117,18 +118,18 @@ int main(void)
     photo_middle_point.y = MT9V03X_H / 2.00;
     if (UNDISTORT)
         undistort_point(photo_middle_point, &photo_middle_point); // 对图片中点进行去畸变(即内参的光点)
-    // // 此处编写用户代码 例如外设初始化代码等
+                                                                  // // 此处编写用户代码 例如外设初始化代码等
 
     // uint32 can_clk = Check_CLK_HF2();
     // printf("CAN Clock: %lu Hz\n", can_clk);
 
     // if (hal_can_init() < 0)
-    //     printf("CAN init failed\n");
+    printf("CAN init failed\n");
 
     while (true)
     {
-        // can_send_motion(125, 20);
-        // system_delay(15);
+        // can_send_motion(125, -20);
+        // system_delay_ms(15);
         // 此处编写需要循环执行的代码
         if (mt9v03x_finish_flag)
         {
@@ -139,7 +140,7 @@ int main(void)
 
             // 图像处理部分
             Get_Bin_Image(0);
-            int current_label = connected_components(bin_image, label, 1); // 连通域检测
+            int current_label = connected_components(bin_image, label, 3); // 连通域检测
             if (DEBUG_MODE == 1)
                 printf("current_label: %d\r\n", current_label);
             if (BLE_SEND)
@@ -155,7 +156,6 @@ int main(void)
 
             for (uint8 i = 0; i < rect_num; i++)
             {
-                bcount = 0;
                 extract_roi(bin_image, rect[i].min_x, rect[i].min_y, (rect[i].max_y - rect[i].min_y + 1), (rect[i].max_x - rect[i].min_x + 1), mask);
                 // 对掩膜图像(即每个连通域进行处理)
                 if ((rect[i].max_y - rect[i].min_y) * (rect[i].max_x - rect[i].min_x) == 0) // 避免除零错误
@@ -165,8 +165,10 @@ int main(void)
                 float fill_ratio = label_area[i] / (float)((rect[i].max_y - rect[i].min_y + 1) * (rect[i].max_x - rect[i].min_x + 1)); // 求图像中占空比
                 float aspect_ratio = (float)(rect[i].max_x - rect[i].min_x) / (rect[i].max_y - rect[i].min_y);                         // 求图像长宽比
                 aspect_ratio = aspect_ratio > 1.00 ? aspect_ratio : 1.00 / aspect_ratio;                                               // 将长宽比调整为大于等于1的数，便于判断(因为长宽比小于1时是长边在竖直方向的情况，此时长宽比的倒数就是长边在水平方向的情况，两者都可以视为直线)
-                // 直线->fill_ratio与aspect_ratio成反比,实心圆->fill_ratio较大且aspect_ratio大
-                if (def_line(fill_ratio, aspect_ratio)) // 判断为箭头(车位置)，此处的阈值可以根据实际情况进行调整
+                                                                                                                                       // 直线->fill_ratio与aspect_ratio成反比,实心圆->fill_ratio较大且aspect_ratio大
+                if (DEBUG_MODE == 1)
+                    printf("label_area[i]: %d\r\n", label_area[i]);
+                if (def_line(fill_ratio, aspect_ratio) == 1 && label_area[i] >= 45) // 判断为箭头(车位置)，此处的阈值可以根据实际情况进行调整
                 {
                     // 处理箭头(车位置)
                     car_point.x = rect[i].middle_x;
@@ -219,12 +221,23 @@ int main(void)
                             delta_x = line_corners[1].x - line_corners[0].x;
                             delta_y = line_corners[1].y - line_corners[0].y;
                         }
-                        // 求得去畸变后的车方向
+                        if (delta_x >= 0)
+                        {
+                            double temp = delta_x;
+                            delta_x = -delta_y;
+                            delta_y = temp; // 将delta_x/y进行坐标变换,得到车的方向,车的方向为y轴正方向,顺时针旋转90则为x轴正方向
+                        } // 求得去畸变后的车方向
+                        else if (delta_x < 0)
+                        {
+                            double temp = delta_x;
+                            delta_x = delta_y;
+                            delta_y = -temp; // 将delta_x/y进行坐标变换,得到车的方向,车的方向为y轴正方向,逆时针旋转90则为x轴正方向
+                        } // 求得去畸变后的车方向
                         acount = 1;
                     }
                     // 处理箭头(车位置)
                 }
-                else if (aspect_ratio < 1.3 && fill_ratio > 0.7 && bcount <= 29) // 判断为信标，此处的阈值可以根据实际情况进行调整,如果信标数量过多可以适当增加bcount的判断条件
+                else if (aspect_ratio < 2.5 && bcount <= 29) // 判断为信标，此处的阈值可以根据实际情况进行调整,如果信标数量过多可以适当增加bcount的判断条件
                 {
                     // 处理信标
                     // 此处可进行连通域排查是否为信标连通域
@@ -258,12 +271,15 @@ int main(void)
                 light_point = light_point_detect[index];
 
                 // 如果找到多个信标,进行信标处理,寻找最近信标进行距离判断以及路径规划
-
-                car_light_delta_x = car_point.x - light_point.x;
-                car_light_delta_y = car_point.y - light_point.y;
+                if (acount >= 1 && bcount >= 1)
+                {
+                    car_light_delta_x = car_point.x - light_point.x;
+                    car_light_delta_y = car_point.y - light_point.y;
+                }
                 car_photo_delta_x = car_point.x - photo_middle_point.x;
                 car_photo_delta_y = car_point.y - photo_middle_point.y;
                 // detal_x/y为车方向,车方向为y轴正方向,顺时针旋转90则为x轴正方向
+                printf("delta_x:%.2f, delta_y:%.2f\n", delta_x, delta_y);
                 transform_distance(delta_x, delta_y, car_light_delta_x, car_light_delta_y, &real_car_light_delta_x, &real_car_light_delta_y);
                 real_car_photo_delta_x = car_photo_delta_x;
                 real_car_photo_delta_y = car_photo_delta_y;
@@ -359,35 +375,24 @@ int main(void)
                 ble6a20_send_string("@99999999!");
         }
         //==================== 无人机通信 ====================//
+        // ==================== 车通信 ====================//
+        if (DEBUG_MODE == 1)
+            printf("a:%d, b:%d\r\n", acount, bcount);
+        if (bcount >= 1 && acount >= 1) // 检测到了坐标
+        {
+            if (DEBUG_MODE == 1)
+                printf("car_light_delta_x:%.2f, car_light_delta_y:%.2f\r\n", real_car_light_delta_x, real_car_light_delta_y);
+            if (real_car_light_delta_x < 1000 && real_car_light_delta_y < 1000 && real_car_light_delta_x > -1000 && real_car_light_delta_y > -1000) // 距离过大可能是检测错误，可以根据实际情况调整阈值
+                can_send_motion((int16)real_car_light_delta_y, (int16)real_car_light_delta_x);                                                      // 通信协议
+            else
+                can_send_motion(999, 999);
+        }
+        else
+        {
+            can_send_motion(999, 999);
+        }
+        // ==================== 车通信 ====================//
         acount = bcount = 0; // 每帧数据发送完毕后重置acount和bcount
     }
     // 此处编写需要循环执行的代码
 }
-
-// **************************** 代码区域 ****************************
-
-// 点畸变校正测试代码
-// Corner_df output_point = {0};
-// Corner_df input_point = {
-//     .x = 72.00,
-//     .y = 23.00};
-// if (UNDISTORT)
-// undistort_point(input_point, &output_point);
-// printf("输入: (%.2f, %.2f)\n", input_point.x, input_point.y);
-// printf("C语言计算结果: (%.2f, %.2f)\n", output_point.x, output_point.y);
-// printf("Python目标值:  (64.10, 15.13)\n");
-
-// 连通域检测测试代码
-//  Get_Bin_Image(0);
-//  morph_open_close(bin_image, bin_image, 0);                     // 开运算
-//  int current_label = connected_components(bin_image, label, 1); // 连通域检测
-//  for (int i = 0; i < MT9V03X_H; i++)
-//  {
-//      for (int j = 0; j < MT9V03X_W; j++)
-//      {
-//          if (label[i][j] > 0)
-//              printf("%d ,%d = %d\r\n", i, j, label[i][j]); // 用于验证连通域检测是否正确
-//      }
-//  }
-//  printf("current_label: %d\r\n", current_label);
-//  draw_rects(image_copy, rect, rect_num);

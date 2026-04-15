@@ -4,7 +4,7 @@
 #define CAMEAR_H
 
 #define THRESHOLD_SOBEL 80 // 使用手动调节边缘检测阈值，可修改该参数来确定阈值(mode2)
-#define THRESHOLD_BIN 135  // 使用手动调节阈值时，可修改该参数来确定阈值
+#define THRESHOLD_BIN 80   // 使用手动调节阈值时，可修改该参数来确定阈值
 #define SENGMENT_LEN 9     // 在使用fast进行角点检测时候，要求连续的角点个数应该取的值(值越大角点检测越严格，取值在9-15之间，建议为9-12)
 #define NBR_RADIUS 3       // 角点非极大值抑制时的邻域大小(3表示3x3邻域，修改时要为奇数)
 #define MAX_LAB 50         // 连通域检测时上限标签数，该值过大会导致内存占用过大无法运行
@@ -12,7 +12,7 @@
 #define DEBUG_MODE 2       // 0为开启图传，1为开启调试模式，2为在tft180上显示
 #define BLE_SEND 0         // 1为开启蓝牙发送数据，0为不开启蓝牙发送数据
 #define DRAW_FLAG 1        // 1为在图像上绘制相关信息，0为不绘制(在DEBUG_MODE为1时生效)
-#define THRESHOLD_AREA 7   // 连通域面积过滤阈值，单位为像素数量，建议取值在5-15之间
+#define THRESHOLD_AREA 10  // 连通域面积过滤阈值，单位为像素数量，建议取值在5-15之间
 #define UNDISTORT 0        // 1为开启去畸变，0为不开启去畸变
 #include "zf_common_headfile.h"
 
