@@ -1,0 +1,21 @@
+"D:\IAR for ARM\arm\bin\armPROC.dll"
+
+ "D:\IAR for ARM\arm\bin\armJET.dll"
+
+ C:\Users\chenqi\Desktop\leap-over-the-minefield---solo.camera-2026-04-15\leap-over-the-minefield---solo.camera-2026-04-15\project\iar\project_config\Debug_m7_0\Exe\cyt4bb7_cm_7_0.out
+
+ "--plugin=D:\IAR for ARM\arm\bin\armLibSupportUniversal.dll"
+
+ "--device_macro=D:\IAR for ARM\arm/config/debugger/Infineon/CYT4BB_M7.dmac"
+
+ "--device_macro=D:\IAR for ARM\arm/config/debugger/Infineon/CYTVII_M7.dmac"
+
+ "--device_macro=D:\IAR for ARM\arm/config/debugger/Infineon/CYTVII_Trace.dmac"
+
+ "--device_macro=D:\IAR for ARM\arm/config/debugger/Infineon/CYTVII_Common.dmac"
+
+ "--flash_loader=D:\IAR for ARM\arm/config/flashloader/Infineon/FlashCYT4_CF4M_WF256K.board"
+
+ 
+
+
