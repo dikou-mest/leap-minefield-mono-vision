@@ -2,13 +2,13 @@
 
 ## 📖 项目概述
 
-本项目是一个基于 **CYT4BB** 微控制器的嵌入式视觉处理系统，主要用于车辆定位和通信。系统通过 MT9V03X 全局快门摄像头采集图像，运用图像处理算法检测车辆位置和标识点，并通过 CAN FD 总线与上位机进行实时数据交换。
+本项目是一个基于 **CYT4BB** 微控制器的嵌入式视觉处理系统，主要用于车辆定位和通信。系统通过 MT9V03X 全局快门摄像头采集图像，运用图像处理算法检测车辆位置和标识点，并通过 CAN 总线（CAN FD 外设，经典模式，500 kbps）与上位机进行实时数据交换。
 
 ### 主要功能
 - ✅ MT9V03X 摄像头图像采集
 - ✅ 实时图像处理（二值化、连通域分析、特征提取）
 - ✅ 车辆位置识别与坐标计算
-- ✅ CAN FD 通信协议
+- ✅ CAN 通信协议（CAN FD 外设经典模式，500 kbps）
 - ✅ SeekFree 助理数据上传
 - ✅ 相机畸变校正
 - ✅ 性能监控（FPS 实时统计）
@@ -340,7 +340,7 @@ typedef struct {
 ##### 初始化和基本操作
 ```c
 int32_t hal_can_init(void);
-// 功能：初始化 CAN FD 硬件
+// 功能：初始化 CAN 外设（FD 控制器，经典模式）
 // 返回：0-成功，-1-失败
 
 int32_t hal_can_send(can_frame_t *frame);
@@ -372,7 +372,7 @@ uint8 can_send_motion(uint8 distance_x, uint8 distance_y);
 void hal_canfd_rx_callback(bool bRxFifoMsg, 
                            uint8_t u8MsgBufOrRxFifoNum, 
                            cy_stc_canfd_msg_t *pstcCanFDmsg);
-// 功能：CAN FD 接收中断回调函数
+// 功能：CAN 接收中断回调函数
 // 说明：在中断上下文中调用
 ```
 
@@ -385,7 +385,7 @@ void hal_canfd_rx_callback(bool bRxFifoMsg,
 |------|-----------|------|
 | MCU | **CYT4BB** (Traveo II) | 双核 Cortex-M7，250MHz |
 | 摄像头 | **MT9V03X** | 全局快门，752×480 |
-| 通信 | **CAN FD** | 500kbps |
+| 通信 | **CAN**（FD 控制器经典模式） | 500 kbps |
 | 调试 | UART | 串口调试输出 |
 
 ### 软件要求
@@ -447,7 +447,7 @@ project/iar/your_project.eww
 ### 通信性能
 | 参数 | 数值 | 说明 |
 |------|------|------|
-| CAN 波特率 | 500kbps | 标准 CAN FD |
+| CAN 波特率 | 500 kbps | CAN FD 控制器，经典模式 |
 | 数据格式 | 11 位标准 ID | 或 29 位扩展帧 |
 | 更新频率 | 取决于 FPS | 每帧更新一次 |
 
